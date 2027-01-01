@@ -1,0 +1,93 @@
+{
+  "generated_at": "2027-01-01T22:27:45.356702Z",
+  "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
+  "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
+  "active_flights": [
+    {
+      "icao24": "3b7753",
+      "registration": "F-RARF",
+      "country": "France",
+      "country_code": "FR",
+      "aircraft_type": "Airbus A330-223",
+      "operator": "Republic of France (ET 60)",
+      "lat": 50.901,
+      "lon": 4.484,
+      "altitude_ft": 0,
+      "speed_kt": 0,
+      "matched_events": [
+        "eu-council-2027-01-01"
+      ]
+    },
+    {
+      "icao24": "3b770d",
+      "registration": "F-RAFA",
+      "country": "France",
+      "country_code": "FR",
+      "aircraft_type": "Dassault Falcon 7X",
+      "operator": "Republic of France (ET 60)",
+      "lat": 50.895,
+      "lon": 4.479,
+      "altitude_ft": 1200,
+      "speed_kt": 140,
+      "matched_events": [
+        "eu-council-2027-01-01"
+      ]
+    },
+    {
+      "icao24": "3b76b3",
+      "registration": "F-RAFB",
+      "country": "France",
+      "country_code": "FR",
+      "aircraft_type": "Dassault Falcon 7X",
+      "operator": "Republic of France (ET 60)",
+      "lat": 46.238,
+      "lon": 6.109,
+      "altitude_ft": 0,
+      "speed_kt": 0,
+      "matched_events": []
+    },
+    {
+      "icao24": "3b77e5",
+      "registration": "F-RAFP",
+      "country": "France",
+      "country_code": "FR",
+      "aircraft_type": "Dassault Falcon 900",
+      "operator": "Republic of France (ET 60)",
+      "lat": 46.232,
+      "lon": 6.102,
+      "altitude_ft": 0,
+      "speed_kt": 0,
+      "matched_events": []
+    }
+  ],
+  "matches_and_anomalies": [
+    {
+      "id": "match-eu-council-2027-01-01",
+      "type": "summit_match",
+      "city": "Brussels",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "aircraft_count": 2,
+      "countries": [
+        "FR"
+      ],
+      "event_id": "eu-council-2027-01-01",
+      "title": "EU Policy Coordination Meeting (Test Event)",
+      "source_url": "https://www.consilium.europa.eu/"
+    }
+  ],
+  "active_events": [
+    {
+      "id": "eu-council-2027-01-01",
+      "title": "EU Policy Coordination Meeting (Test Event)",
+      "organization": "Council of the EU",
+      "city": "Brussels",
+      "country_code": "BE",
+      "lat": 50.8503,
+      "lon": 4.3517,
+      "date_start": "2027-01-01T00:00:00Z",
+      "date_end": "2027-01-03T23:59:59Z",
+      "source_url": "https://www.consilium.europa.eu/"
+    }
+  ]
+}

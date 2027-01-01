@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radar Diplomático — Live Official Aviation</title>
+    <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <style>
+        :root {
+            --bg-dark: #0d1117;
+            --bg-panel: #161b22;
+            --bg-card: #1f2630;
+            --border: #30363d;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --accent-blue: #58a6ff;
+            --accent-green: #2ea043;
+            --accent-red: #f85149;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-main);
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .app-layout {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .sidebar {
+            width: 360px;
+            min-width: 320px;
+            background: var(--bg-panel);
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            padding: 16px;
+            overflow-y: auto;
+            z-index: 10;
+        }
+
+        .sidebar-header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+            margin-bottom: 14px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .pulse-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent-green);
+            box-shadow: 0 0 8px var(--accent-green);
+        }
+
+        .sidebar-header h1 {
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .badge {
+            background: rgba(88, 166, 255, 0.15);
+            color: var(--accent-blue);
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        .filters {
+            margin-bottom: 16px;
+        }
+
+        .filters label {
+            display: block;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+
+        .filters select {
+            width: 100%;
+            padding: 8px 10px;
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+
+        .panel-section {
+            margin-bottom: 18px;
+        }
+
+        .panel-section h2 {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 6px;
+            padding: 10px 12px;
+            cursor: pointer;
+            transition: transform 0.12s ease, border-color 0.12s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-1px);
+            border-color: #484f58;
+        }
+
+        .card.summit_match {
+            border-left-color: var(--accent-green);
+        }
+
+        .card.anomaly {
+            border-left-color: var(--accent-red);
+        }
+
+        .card-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .card-meta {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .card-actions {
+            margin-top: 8px;
+            display: flex;
+            gap: 6px;
+        }
+
+        .btn-copy {
+            background: #21262d;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.72rem;
+            cursor: pointer;
+        }
+
+        .btn-copy:hover {
+            background: #30363d;
+        }
+
+        .empty-state {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .sidebar-footer {
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px solid var(--border);
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .disclaimer {
+            margin-top: 4px;
+            opacity: 0.85;
+        }
+
+        .map-container {
+            flex: 1;
+            position: relative;
+        }
+
+        #map {
+            width: 100%;
+            height: 100%;
+        }
+
+        .marker-plane {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--accent-blue);
+            border: 2px solid #ffffff;
+            box-shadow: 0 0 8px rgba(88, 166, 255, 0.8);
+            cursor: pointer;
+        }
+
+        .marker-plane.matched {
+            background: var(--accent-green);
+            box-shadow: 0 0 10px rgba(46, 160, 67, 0.9);
+        }
+
+        .marker-alert {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 2px solid #ffffff;
+            cursor: pointer;
+            animation: pulse 2s infinite;
+        }
+
+        .marker-alert.summit_match {
+            background: rgba(46, 160, 67, 0.35);
+            border-color: var(--accent-green);
+        }
+
+        .marker-alert.anomaly {
+            background: rgba(248, 81, 73, 0.4);
+            border-color: var(--accent-red);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.95);
+                opacity: 0.9;
+            }
+
+            50% {
+                transform: scale(1.2);
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: scale(0.95);
+                opacity: 0.9;
+            }
+        }
+
+        .maplibregl-popup-content {
+            background: var(--bg-panel) !important;
+            color: var(--text-main) !important;
+            border: 1px solid var(--border);
+            border-radius: 8px !important;
+            padding: 10px 12px !important;
+            font-size: 0.8rem;
+        }
+
+        .maplibregl-popup-tip {
+            border-top-color: var(--bg-panel) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <header class="sidebar-header">
+                <div class="brand">
+                    <span class="pulse-dot"></span>
+                    <h1>Radar Diplomático</h1>
+                </div>
+                <p class="subtitle">Flotas gubernamentales y anomalías geopolíticas</p>
+                <div class="meta-bar">
+                    <span id="last-updated">Cargando...</span>
+                    <span id="flight-count" class="badge">0 vuelos</span>
+                </div>
+            </header>
+
+            <div class="filters">
+                <label for="filter-select">Filtro de alertas</label>
+                <select id="filter-select">
+                    <option value="all">Todas (Matches + Anomalías)</option>
+                    <option value="summit_match">Solo Summit Matches</option>
+                    <option value="anomaly">Solo Anomalías</option>
+                </select>
+            </div>
+
+            <section class="panel-section">
+                <h2>Alertas Detectadas</h2>
+                <div id="alerts-list" class="card-list">
+                    <p class="empty-state">Cargando datos...</p>
+                </div>
+            </section>
+
+            <section class="panel-section">
+                <h2>Aeronaves Activas</h2>
+                <div id="flights-list" class="card-list"></div>
+            </section>
+
+            <footer class="sidebar-footer">
+                <p id="attribution">Flight positions via ADSB.lol (ODbL 1.0)</p>
+                <p class="disclaimer" id="disclaimer">
+                    Official aircraft presence does not confirm the identity of passengers on board.
+                </p>
+            </footer>
+        </aside>
+
+        <main class="map-container">
+            <div id="map"></div>
+        </main>
+    </div>
+
+    <script>
+        const STATE_URL = "./data/state.json";
+
+        const map = new maplibregl.Map({
+            container: "map",
+            style: "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
+            center: [10.0, 48.0],
+            zoom: 3.8,
+        });
+
+        map.addControl(new maplibregl.NavigationControl(), "top-right");
+
+        let currentState = null;
+        let activeMarkers = [];
+
+        function clearMarkers() {
+            activeMarkers.forEach((m) => m.remove());
+            activeMarkers = [];
+        }
+
+        function formatTime(isoString) {
+            if (!isoString) return "Desconocido";
+            const d = new Date(isoString);
+            return d.toLocaleString("es-ES", {
+                day: "2-digit",
+                month: "2-digit",
+                hour: "2-digit",
+                minute: "2-digit",
+            });
+        }
+
+        function buildCitation(item, generatedAt) {
+            const countries = (item.countries || []).join(", ");
+            const dateStr = generatedAt ? generatedAt.slice(0, 10) : "N/A";
+            if (item.type === "summit_match") {
+                return `[Summit Match] ${item.title} (${item.city}) — ${item.aircraft_count} official aircraft (${countries}) detected on ${dateStr}. Source: ADSB.lol (ODbL 1.0) & ${item.source_url || "Official Agenda"}.`;
+            }
+            return `[Anomaly] Unscheduled convergence in ${item.city} — ${item.aircraft_count} official aircraft (${countries}) within 50km on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Official aircraft presence does not confirm passenger identity.`;
+        }
+
+        function render(state, filterType = "all") {
+            clearMarkers();
+
+            document.getElementById("last-updated").textContent = `Actualizado: ${formatTime(state.generated_at)}`;
+            document.getElementById("flight-count").textContent = `${state.active_flights.length} vuelos`;
+            document.getElementById("attribution").textContent = state.attribution || "ADSB.lol (ODbL 1.0)";
+            document.getElementById("disclaimer").textContent = state.disclaimer || "";
+
+            const alertsContainer = document.getElementById("alerts-list");
+            alertsContainer.innerHTML = "";
+
+            const alerts = (state.matches_and_anomalies || []).filter((item) =>
+                filterType === "all" ? true : item.type === filterType
+            );
+
+            if (alerts.length === 0) {
+                alertsContainer.innerHTML = `<p class="empty-state">No hay alertas para este filtro.</p>`;
+            } else {
+                alerts.forEach((item) => {
+                    const el = document.createElement("div");
+                    el.className = `marker-alert ${item.type}`;
+
+                    const popupHtml = `
+            <strong>${item.type === "summit_match" ? "Summit Match" : "Anomalía"}</strong><br/>
+            <b>${item.title || item.city}</b><br/>
+            Aviones: ${item.aircraft_count} (${(item.countries || []).join(", ")})
+          `;
+
+                    const marker = new maplibregl.Marker({ element: el })
+                        .setLngLat([item.lon, item.lat])
+                        .setPopup(new maplibregl.Popup({ offset: 16 }).setHTML(popupHtml))
+                        .addTo(map);
+                    activeMarkers.push(marker);
+
+                    const card = document.createElement("div");
+                    card.className = `card ${item.type}`;
+                    card.innerHTML = `
+            <div class="card-title">${item.type === "summit_match" ? "🟢 " : "🔴 "}${item.title || item.city}</div>
+            <div class="card-meta">
+              ${item.city} · ${item.aircraft_count} aeronave(s)<br/>
+              Países: ${(item.countries || []).join(", ")}
+            </div>
+            <div class="card-actions">
+              <button class="btn-copy">Copy Citation</button>
+            </div>
+          `;
+
+                    card.addEventListener("click", (e) => {
+                        if (e.target.classList.contains("btn-copy")) return;
+                        map.flyTo({ center: [item.lon, item.lat], zoom: 8.5, speed: 1.2 });
+                        marker.togglePopup();
+                    });
+
+                    card.querySelector(".btn-copy").addEventListener("click", () => {
+                        const text = buildCitation(item, state.generated_at);
+                        navigator.clipboard.writeText(text).then(() => {
+                            const btn = card.querySelector(".btn-copy");
+                            btn.textContent = "¡Copiado!";
+                            setTimeout(() => (btn.textContent = "Copy Citation"), 1500);
+                        });
+                    });
+
+                    alertsContainer.appendChild(card);
+                });
+            }
+
+            const flightsContainer = document.getElementById("flights-list");
+            flightsContainer.innerHTML = "";
+
+            if (state.active_flights.length === 0) {
+                flightsContainer.innerHTML = `<p class="empty-state">No hay aeronaves en el aire ahora mismo.</p>`;
+            } else {
+                state.active_flights.forEach((f) => {
+                    const isMatched = f.matched_events && f.matched_events.length > 0;
+                    const el = document.createElement("div");
+                    el.className = `marker-plane ${isMatched ? "matched" : ""}`;
+
+                    const popupHtml = `
+            <strong>${f.registration} (${f.country_code})</strong><br/>
+            ${f.aircraft_type}<br/>
+            ${f.operator}<br/>
+            Alt: ${f.altitude_ft} ft · Vel: ${f.speed_kt} kt
+          `;
+
+                    const marker = new maplibregl.Marker({ element: el })
+                        .setLngLat([f.lon, f.lat])
+                        .setPopup(new maplibregl.Popup({ offset: 12 }).setHTML(popupHtml))
+                        .addTo(map);
+                    activeMarkers.push(marker);
+
+                    const card = document.createElement("div");
+                    card.className = `card ${isMatched ? "summit_match" : ""}`;
+                    card.innerHTML = `
+            <div class="card-title">${f.registration} · ${f.country}</div>
+            <div class="card-meta">
+              ${f.aircraft_type}<br/>
+              Alt: ${f.altitude_ft} ft | Vel: ${f.speed_kt} kt
+            </div>
+          `;
+                    card.addEventListener("click", () => {
+                        map.flyTo({ center: [f.lon, f.lat], zoom: 9, speed: 1.2 });
+                        marker.togglePopup();
+                    });
+                    flightsContainer.appendChild(card);
+                });
+            }
+        }
+
+        async function loadState() {
+            try {
+                const res = await fetch(`${STATE_URL}?t=${Date.now()}`);
+                if (!res.ok) throw new Error("No se pudo leer data/state.json");
+                currentState = await res.json();
+                const filter = document.getElementById("filter-select").value;
+                render(currentState, filter);
+            } catch (err) {
+                document.getElementById("alerts-list").innerHTML =
+                    `<p class="empty-state">Error cargando datos: ${err.message}</p>`;
+            }
+        }
+
+        document.getElementById("filter-select").addEventListener("change", (e) => {
+            if (currentState) render(currentState, e.target.value);
+        });
+
+        map.on("load", loadState);
+    </script>
+</body>
+
+</html>

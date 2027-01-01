@@ -1,0 +1,732 @@
+[
+  {
+    "icao24": "3b7753",
+    "registration": "F-RARF",
+    "country": "France",
+    "country_code": "FR",
+    "aircraft_type": "Airbus A330-223",
+    "operator": "Republic of France (ET 60)",
+    "callsign_prefix": "COTAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3b770d",
+    "registration": "F-RAFA",
+    "country": "France",
+    "country_code": "FR",
+    "aircraft_type": "Dassault Falcon 7X",
+    "operator": "Republic of France (ET 60)",
+    "callsign_prefix": "COTAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3b76b3",
+    "registration": "F-RAFB",
+    "country": "France",
+    "country_code": "FR",
+    "aircraft_type": "Dassault Falcon 7X",
+    "operator": "Republic of France (ET 60)",
+    "callsign_prefix": "COTAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3b77e5",
+    "registration": "F-RAFP",
+    "country": "France",
+    "country_code": "FR",
+    "aircraft_type": "Dassault Falcon 900",
+    "operator": "Republic of France (ET 60)",
+    "callsign_prefix": "COTAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3b76a5",
+    "registration": "F-RAFC",
+    "country": "France",
+    "country_code": "FR",
+    "aircraft_type": "Dassault Falcon 2000LX",
+    "operator": "Republic of France (ET 60)",
+    "callsign_prefix": "COTAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3ea12c",
+    "registration": "10+01",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A350-900",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3e854f",
+    "registration": "10+03",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A350-900",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f58ae",
+    "registration": "14+01",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 5000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f4e27",
+    "registration": "14+02",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 5000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f6533",
+    "registration": "14+03",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 5000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f7b3c",
+    "registration": "14+04",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 5000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3e95ca",
+    "registration": "14+05",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 6000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3ebd41",
+    "registration": "14+06",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 6000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3ebe12",
+    "registration": "14+07",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Bombardier Global 6000",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "341010",
+    "registration": "T.22-1",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Airbus A310-304",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "33fff9",
+    "registration": "MM62174",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "33ffc1",
+    "registration": "MM62209",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "33ffaf",
+    "registration": "MM62243",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "33ffc0",
+    "registration": "MM62210",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Dassault Falcon 900EX",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "33ffae",
+    "registration": "MM62244",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Dassault Falcon 900EX",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "33ffad",
+    "registration": "MM62245",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Dassault Falcon 900EX",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "callsign_prefix": "IAM",
+    "status": "active"
+  },
+  {
+    "icao24": "485920",
+    "registration": "PH-GOV",
+    "country": "Netherlands",
+    "country_code": "NL",
+    "aircraft_type": "Boeing 737 BBJ",
+    "operator": "Government of the Netherlands",
+    "callsign_prefix": "GOV",
+    "status": "active"
+  },
+  {
+    "icao24": "adfdf8",
+    "registration": "82-8000",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing VC-25A",
+    "operator": "US Air Force (Air Force One)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "adfdf9",
+    "registration": "92-9000",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing VC-25A",
+    "operator": "US Air Force (Air Force One)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae4ae6",
+    "registration": "98-0001",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb8",
+    "registration": "98-0002",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb9",
+    "registration": "99-0003",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeba",
+    "registration": "99-0004",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae4ae6",
+    "registration": "09-0015",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae4ae8",
+    "registration": "09-0016",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae4aea",
+    "registration": "09-0017",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-32A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae0945",
+    "registration": "01-0040",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-40B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae11f7",
+    "registration": "01-0041",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-40B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae11f8",
+    "registration": "02-0042",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-40B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae17ef",
+    "registration": "05-0730",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-40C",
+    "operator": "US Air Force (VIP)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae189c",
+    "registration": "05-0932",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing C-40C",
+    "operator": "US Air Force (VIP)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "43c6f9",
+    "registration": "ZZ336",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "aircraft_type": "Airbus A330 Voyager",
+    "operator": "Royal Air Force (Vespina)",
+    "callsign_prefix": "KRH",
+    "status": "active"
+  },
+  {
+    "icao24": "407a3e",
+    "registration": "G-XATW",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "aircraft_type": "Airbus A321neo",
+    "operator": "UK Government",
+    "callsign_prefix": "KRH",
+    "status": "active"
+  },
+  {
+    "icao24": "407a3f",
+    "registration": "G-GBNI",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "aircraft_type": "Airbus A321neo",
+    "operator": "UK Government",
+    "callsign_prefix": "KRH",
+    "status": "active"
+  },
+  {
+    "icao24": "407d8f",
+    "registration": "G-ZAHS",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "aircraft_type": "Dassault Falcon 900LX",
+    "operator": "Royal Air Force",
+    "callsign_prefix": "KRH",
+    "status": "active"
+  },
+  {
+    "icao24": "407d90",
+    "registration": "G-ZABH",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "aircraft_type": "Dassault Falcon 900LX",
+    "operator": "Royal Air Force",
+    "callsign_prefix": "KRH",
+    "status": "active"
+  },
+  {
+    "icao24": "4b7fd4",
+    "registration": "T-784",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "aircraft_type": "Cessna 560XL",
+    "operator": "Swiss Air Force",
+    "callsign_prefix": "SUI",
+    "status": "active"
+  },
+  {
+    "icao24": "4b7f4c",
+    "registration": "T-785",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "aircraft_type": "Dassault Falcon 900EX",
+    "operator": "Swiss Air Force",
+    "callsign_prefix": "SUI",
+    "status": "active"
+  },
+  {
+    "icao24": "4b7f45",
+    "registration": "T-786",
+    "country": "Switzerland",
+    "country_code": "CH",
+    "aircraft_type": "Bombardier Challenger 604",
+    "operator": "Swiss Air Force",
+    "callsign_prefix": "SUI",
+    "status": "active"
+  },
+  {
+    "icao24": "4bd24b",
+    "registration": "TC-TRK",
+    "country": "Turkey",
+    "country_code": "TR",
+    "aircraft_type": "Boeing 747-8i",
+    "operator": "Presidency of Turkey",
+    "callsign_prefix": "TRK",
+    "status": "active"
+  },
+  {
+    "icao24": "4bd2b2",
+    "registration": "TC-TUR",
+    "country": "Turkey",
+    "country_code": "TR",
+    "aircraft_type": "Airbus A330-243",
+    "operator": "Presidency of Turkey",
+    "callsign_prefix": "TRK",
+    "status": "active"
+  },
+  {
+    "icao24": "4b8c2e",
+    "registration": "TC-CAN",
+    "country": "Turkey",
+    "country_code": "TR",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Government of Turkey",
+    "callsign_prefix": "TRK",
+    "status": "active"
+  },
+  {
+    "icao24": "4ba674",
+    "registration": "TC-IST",
+    "country": "Turkey",
+    "country_code": "TR",
+    "aircraft_type": "Airbus A320CJ",
+    "operator": "Government of Turkey",
+    "callsign_prefix": "TRK",
+    "status": "active"
+  },
+  {
+    "icao24": "4b85c1",
+    "registration": "TC-ANA",
+    "country": "Turkey",
+    "country_code": "TR",
+    "aircraft_type": "Gulfstream G550",
+    "operator": "Government of Turkey",
+    "callsign_prefix": "TRK",
+    "status": "active"
+  },
+  {
+    "icao24": "7386c0",
+    "registration": "4X-ISR",
+    "country": "Israel",
+    "country_code": "IL",
+    "aircraft_type": "Boeing 767-338ER",
+    "operator": "State of Israel (Wing of Zion)",
+    "callsign_prefix": "IAF",
+    "status": "active"
+  },
+  {
+    "icao24": "06a038",
+    "registration": "A7-HHM",
+    "country": "Qatar",
+    "country_code": "QA",
+    "aircraft_type": "Airbus A340-500",
+    "operator": "Qatar Amiri Flight",
+    "callsign_prefix": "QAF",
+    "status": "active"
+  },
+  {
+    "icao24": "06a0a2",
+    "registration": "A7-HHE",
+    "country": "Qatar",
+    "country_code": "QA",
+    "aircraft_type": "Boeing 747-8i",
+    "operator": "Qatar Amiri Flight",
+    "callsign_prefix": "QAF",
+    "status": "active"
+  },
+  {
+    "icao24": "710333",
+    "registration": "HZ-HM1",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "aircraft_type": "Boeing 747-400",
+    "operator": "Saudi Royal Flight",
+    "callsign_prefix": "SVA",
+    "status": "active"
+  },
+  {
+    "icao24": "c2b355",
+    "registration": "15001",
+    "country": "Canada",
+    "country_code": "CA",
+    "aircraft_type": "Airbus CC-150 Polaris",
+    "operator": "Royal Canadian Air Force",
+    "callsign_prefix": "CFC",
+    "status": "active"
+  },
+  {
+    "icao24": "87c002",
+    "registration": "80-1111",
+    "country": "Japan",
+    "country_code": "JP",
+    "aircraft_type": "Boeing 777-300ER",
+    "operator": "Japan Air Self-Defense Force",
+    "callsign_prefix": "JAF",
+    "status": "active"
+  },
+  {
+    "icao24": "87c003",
+    "registration": "80-1112",
+    "country": "Japan",
+    "country_code": "JP",
+    "aircraft_type": "Boeing 777-300ER",
+    "operator": "Japan Air Self-Defense Force",
+    "callsign_prefix": "JAF",
+    "status": "active"
+  },
+  {
+    "icao24": "48d960",
+    "registration": "0001",
+    "country": "Poland",
+    "country_code": "PL",
+    "aircraft_type": "Boeing 737-800 BBJ",
+    "operator": "Polish Air Force",
+    "callsign_prefix": "PLF",
+    "status": "active"
+  },
+  {
+    "icao24": "48d961",
+    "registration": "0002",
+    "country": "Poland",
+    "country_code": "PL",
+    "aircraft_type": "Boeing 737-800 BBJ",
+    "operator": "Polish Air Force",
+    "callsign_prefix": "PLF",
+    "status": "active"
+  },
+  {
+    "icao24": "44b2ad",
+    "registration": "OO-LUM",
+    "country": "Belgium",
+    "country_code": "BE",
+    "aircraft_type": "Dassault Falcon 7X",
+    "operator": "Belgian Air Force",
+    "callsign_prefix": "BAF",
+    "status": "active"
+  },
+  {
+    "icao24": "498422",
+    "registration": "2801",
+    "country": "Czech Republic",
+    "country_code": "CZ",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Czech Air Force",
+    "callsign_prefix": "CEF",
+    "status": "active"
+  },
+  {
+    "icao24": "498421",
+    "registration": "3085",
+    "country": "Czech Republic",
+    "country_code": "CZ",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Czech Air Force",
+    "callsign_prefix": "CEF",
+    "status": "active"
+  },
+  {
+    "icao24": "ae010d",
+    "registration": "97-0400",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae010e",
+    "registration": "97-0401",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae0406",
+    "registration": "99-0402",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae04f9",
+    "registration": "99-0404",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae087e",
+    "registration": "01-0028",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae087f",
+    "registration": "01-0029",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae115e",
+    "registration": "01-0030",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae10b3",
+    "registration": "01-0065",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae0978",
+    "registration": "01-0076",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37A",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae206d",
+    "registration": "06-0500",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae4a81",
+    "registration": "09-0525",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "ae64cd",
+    "registration": "11-0550",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Gulfstream C-37B",
+    "operator": "US Air Force (89th AW)",
+    "callsign_prefix": "SAM",
+    "status": "active"
+  }
+]
