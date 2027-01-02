@@ -34,6 +34,10 @@ def run_tests():
     assert parsed_es[0]["lang"] == "es"
     assert next(f for f in sync_intel.RSS_FEEDS if f["name"].startswith("Spain Ministry"))["lang"] == "es"
     assert sync_intel.parse_pubdate("") == ""
+    history_feeds = sync_intel.build_meeting_history_feeds()
+    assert len(history_feeds) == 3
+    assert all(feed["source_type"] == "historical_search" for feed in history_feeds)
+    assert any(feed["search_since"] == "1979-01-01" for feed in history_feeds)
 
     items = [
         {
@@ -76,6 +80,282 @@ def run_tests():
     assert recent_score == 10.5 and old_score == 2.1
     assert context["headlines"][0]["score"] == recent_score
     assert context["active_country_pairs"][0]["score"] == 21.6
+
+    candidate_context = sync_intel.build_crisis_context(
+        [
+            {
+                "title": "United States and Iran resume mediation talks in Doha",
+                "description": "",
+                "url": "https://example.com/iran-doha-talks",
+                "source": "Test News",
+                "source_type": "news",
+                "published_at": recent,
+            },
+            {
+                "title": "US and Cuba discuss diplomatic talks in Havana",
+                "description": "",
+                "url": "https://example.com/us-cuba-talks",
+                "source": "Test News",
+                "source_type": "news",
+                "published_at": recent,
+            },
+        ],
+        ["Test News"],
+        now=now,
+    )
+    iran_candidates = [
+        candidate
+        for candidate in candidate_context["meeting_candidates"]
+        if candidate["pair"] == ["IR", "US"]
+    ]
+    assert any(candidate["hub"] == "Doha" for candidate in iran_candidates)
+    assert any(
+        candidate["hub"] == "Doha"
+        and candidate["confidence"] == "medium"
+        and "venue_mentioned" in candidate["signals"]
+        for candidate in iran_candidates
+    )
+    cuba_candidates = [
+        candidate
+        for candidate in candidate_context["meeting_candidates"]
+        if candidate["pair"] == ["CU", "US"]
+    ]
+    assert any(candidate["hub"] == "Havana" for candidate in cuba_candidates)
+    assert "CU" in sync_intel.extract_countries("Cuba and Cuban officials meet in Havana")
+    assert any(feed["name"] == "Google News Cuba-US Diplomacy" for feed in sync_intel.RSS_FEEDS)
+
+    history_context = sync_intel.build_crisis_context(
+        [
+            {
+                "title": "Iran and United States resume mediation talks",
+                "description": "",
+                "url": "https://example.com/current-iran-talks",
+                "source": "Current News",
+                "source_type": "news",
+                "published_at": recent,
+            },
+            {
+                "title": "Iran and United States held negotiations in Doha",
+                "description": "",
+                "url": "https://example.com/archive-doha",
+                "source": "Archive Search",
+                "source_type": "historical_search",
+                "history_pair": ["IR", "US"],
+                "history_since": "1979-01-01",
+                "published_at": recent,
+            },
+            {
+                "title": "Iran and United States deny talks in Doha",
+                "description": "",
+                "url": "https://example.com/denied-doha",
+                "source": "Archive Search",
+                "source_type": "historical_search",
+                "history_pair": ["IR", "US"],
+                "history_since": "1979-01-01",
+                "published_at": recent,
+            },
+            {
+                "title": "Ukraine and Russia talks in Ankara",
+                "description": "",
+                "url": "https://example.com/archive-ankara",
+                "source": "Archive Search",
+                "source_type": "historical_search",
+                "history_pair": ["RU", "UA"],
+                "history_since": "2014-01-01",
+                "published_at": recent,
+            },
+        ],
+        ["Current News", "Archive Search"],
+        now=now,
+    )
+    doha = next(
+        candidate
+        for candidate in history_context["meeting_candidates"]
+        if candidate["pair"] == ["IR", "US"] and candidate["hub"] == "Doha"
+    )
+    assert len(history_context["historical_search_results"]) == 3
+    assert {
+        tuple(result["pair"])
+        for result in history_context["historical_search_results"]
+    } == {("IR", "US"), ("RU", "UA")}
+    assert doha["archive_hit_count"] == 1
+    assert doha["archive_score"] == 1
+    assert any(
+        item["relation"] == "archive_search" and item["verified"] is False
+        for item in doha["historical_evidence"]
+    )
+    assert doha["history_since"] == "1979-01-01"
+
+    curated_precedents = [
+        {
+            "id": "direct-doha",
+            "pair": ["IR", "US"],
+            "venue": "Doha",
+            "venue_country": "QA",
+            "date": "2015-07-14",
+            "status": "held",
+            "source_title": "Verified Iran-US talks in Doha",
+            "source": "Example Archive",
+            "source_url": "https://example.com/verified-doha",
+            "analogy_tags": ["nuclear_negotiation"],
+        },
+        {
+            "id": "same-country",
+            "pair": ["IR", "US"],
+            "venue": "Tehran",
+            "venue_country": "QA",
+            "date": "2016-01-01",
+            "status": "held",
+            "source_title": "Verified talks in Qatar",
+            "source": "Example Archive",
+            "source_url": "https://example.com/verified-qatar",
+            "analogy_tags": ["nuclear_negotiation"],
+        },
+        {
+            "id": "analogy-doha",
+            "pair": ["EG", "IL"],
+            "venue": "Doha",
+            "venue_country": "QA",
+            "date": "2012-01-01",
+            "status": "held",
+            "source_title": "Comparable bilateral talks in Doha",
+            "source": "Example Archive",
+            "source_url": "https://example.com/analogy-doha",
+            "analogy_tags": ["bilateral_backchannel"],
+        },
+        {
+            "id": "proposed-only",
+            "pair": ["IR", "US"],
+            "venue": "Doha",
+            "venue_country": "QA",
+            "date": "2020-01-01",
+            "status": "proposed",
+            "source_title": "Proposed talks, not held",
+            "source": "Example Archive",
+            "source_url": "https://example.com/proposed-doha",
+            "analogy_tags": ["nuclear_negotiation"],
+        },
+    ]
+    history_candidates = sync_intel.build_meeting_candidates(
+        history_context["active_country_pairs"],
+        history_context["headlines"],
+        history_context["official_statements"],
+        now,
+        historical_search_results=history_context["historical_search_results"],
+        precedents=curated_precedents,
+    )
+    doha_with_precedents = next(
+        candidate
+        for candidate in history_candidates
+        if candidate["pair"] == ["IR", "US"] and candidate["hub"] == "Doha"
+    )
+    doha_without_precedents = next(
+        candidate
+        for candidate in history_context["meeting_candidates"]
+        if candidate["pair"] == ["IR", "US"] and candidate["hub"] == "Doha"
+    )
+    assert doha_with_precedents["direct_precedent_count"] == 1
+    assert doha_with_precedents["same_country_precedent_count"] == 1
+    assert doha_with_precedents["analogous_precedent_count"] == 1
+    assert doha_with_precedents["signal_score"] == doha_without_precedents["signal_score"]
+    assert doha_with_precedents["confidence"] == doha_without_precedents["confidence"]
+    assert doha_with_precedents["precedent_score"] > 0
+    assert doha_with_precedents["archive_score"] == 1
+    assert doha_with_precedents["score"] > doha_with_precedents["signal_score"]
+
+    many_archive_results = [
+        {
+            "pair": ["IR", "US"],
+            "venue_matches": ["Doha"],
+            "meeting_language": True,
+            "denial_language": False,
+            "title": f"Distinct Iran-US talks in Doha report {index}",
+            "url": f"https://example.com/archive-doha-{index}",
+            "reported_at": recent,
+        }
+        for index in range(12)
+    ]
+    many_archive_candidates = sync_intel.build_meeting_candidates(
+        history_context["active_country_pairs"],
+        history_context["headlines"],
+        history_context["official_statements"],
+        now,
+        historical_search_results=many_archive_results,
+        precedents=[],
+    )
+    doha_many_archive_hits = next(
+        candidate
+        for candidate in many_archive_candidates
+        if candidate["pair"] == ["IR", "US"] and candidate["hub"] == "Doha"
+    )
+    assert doha_many_archive_hits["archive_hit_count"] == 12
+    assert doha_many_archive_hits["archive_score"] == 5
+    assert doha_many_archive_hits["precedent_score"] == 0
+
+    non_diplomatic_hub_context = sync_intel.build_crisis_context(
+        [
+            {
+                "title": "Iran and United States escalate conflict near Doha",
+                "description": "",
+                "url": "https://example.com/doha-conflict",
+                "source": "Test News",
+                "source_type": "news",
+                "published_at": recent,
+            }
+        ],
+        ["Test News"],
+        now=now,
+    )
+    non_diplomatic_doha = next(
+        candidate
+        for candidate in non_diplomatic_hub_context["meeting_candidates"]
+        if candidate["pair"] == ["IR", "US"] and candidate["hub"] == "Doha"
+    )
+    assert "mediator_country_mentioned" not in non_diplomatic_doha["signals"]
+    assert "venue_mentioned" not in non_diplomatic_doha["signals"]
+    assert non_diplomatic_doha["confidence"] == "low"
+
+    conflict_only_context = sync_intel.build_crisis_context(
+        [
+            {
+                "title": "Russia and Ukraine accuse each other of ceasefire violations",
+                "description": "",
+                "url": "https://example.com/ceasefire-violations",
+                "source": "Test News",
+                "source_type": "news",
+                "published_at": recent,
+            }
+        ],
+        ["Test News"],
+        now=now,
+    )
+    conflict_candidates = [
+        candidate
+        for candidate in conflict_only_context["meeting_candidates"]
+        if candidate["pair"] == ["RU", "UA"]
+    ]
+    assert conflict_candidates
+    assert all(
+        candidate["confidence"] == "low"
+        and "diplomatic_language" not in candidate["signals"]
+        for candidate in conflict_candidates
+    )
+
+    stale_candidate_context = sync_intel.build_crisis_context(
+        [
+            {
+                "title": "Russia and Ukraine conduct mediation talks",
+                "description": "",
+                "url": "https://example.com/stale-talks",
+                "source": "Test News",
+                "source_type": "news",
+                "published_at": (now - timedelta(hours=80)).isoformat(),
+            }
+        ],
+        ["Test News"],
+        now=now,
+    )
+    assert stale_candidate_context["meeting_candidates"] == []
 
     corroboration_context = sync_intel.build_crisis_context(
         [

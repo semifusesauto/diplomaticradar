@@ -309,6 +309,23 @@
             background: linear-gradient(90deg, rgba(163, 113, 247, 0.1) 0%, var(--bg-card) 48%);
         }
 
+        .card.candidate-card {
+            border-left-color: var(--accent-amber);
+            cursor: pointer;
+        }
+
+        .candidate-heading {
+            margin: 8px 0 4px;
+            color: #e3b341;
+            font-size: 0.78rem;
+        }
+
+        .candidate-disclaimer {
+            margin: 0 0 7px;
+            color: var(--text-muted);
+            font-size: 0.68rem;
+        }
+
         .card.backchannel_alert {
             border-left-color: var(--accent-critical);
             background: linear-gradient(90deg, rgba(255, 45, 117, 0.1) 0%, var(--bg-card) 48%);
@@ -607,6 +624,22 @@
             border-color: var(--accent-amber);
             box-shadow: 0 0 14px rgba(210, 153, 34, 0.75);
             animation: pulse 1.8s infinite;
+        }
+
+        .marker-candidate-hub {
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #e3b341;
+            border-radius: 50%;
+            background: rgba(210, 153, 34, 0.35);
+            color: #fff1bd;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(227, 179, 65, 0.55);
         }
 
         @keyframes pulse-critical {
@@ -1139,7 +1172,7 @@
 
             <section class="panel-section">
                 <div class="panel-section-header">
-                    <h2>Contexto OSINT (Noticias)</h2>
+                    <h2>Inteligencia y sedes candidatas</h2>
                 </div>
                 <div id="intel-list" class="card-list">
                     <p class="empty-state">Cargando noticias...</p>
@@ -1164,6 +1197,7 @@
                 <div class="legend-item"><span class="legend-dot" style="background:#ff2d75;"></span> Backchannel (crisis / hub neutral)</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#f85149;"></span> Anomalía (convergencia sin agenda)</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#a371f7; border-radius:1px; transform:rotate(45deg);"></span> Sede / Evento activo</div>
+                <div class="legend-item"><span class="legend-dot" style="background:rgba(210,153,34,.35); border:1.5px dashed #e3b341;"></span> Sede candidata (OSINT)</div>
             </div>
         </main>
     </div>
@@ -1499,6 +1533,7 @@
         let liveState = null;
         let isDemoMode = false;
         let activeMarkers = [];
+        let intelMarkers = [];
         let mapReady = false;
 
         function escapeHtml(str) {
@@ -1513,6 +1548,11 @@
         function clearMarkers() {
             activeMarkers.forEach((m) => m.remove());
             activeMarkers = [];
+        }
+
+        function clearIntelMarkers() {
+            intelMarkers.forEach((marker) => marker.remove());
+            intelMarkers = [];
         }
 
         function clearDemoRoutes() {
@@ -2597,13 +2637,10 @@
         function renderIntel(ctx) {
             const container = document.getElementById("intel-list");
             if (!container) return;
+            clearIntelMarkers();
             const headlines = (ctx && ctx.headlines) ? ctx.headlines.slice(0, 8) : [];
             const pairs = (ctx && ctx.active_country_pairs) ? ctx.active_country_pairs.slice(0, 6) : [];
-
-            if (headlines.length === 0) {
-                container.innerHTML = `<div class="empty-state">Sin titulares OSINT disponibles.</div>`;
-                return;
-            }
+            const candidates = (ctx && ctx.meeting_candidates) ? ctx.meeting_candidates.slice(0, 8) : [];
 
             const pairsHtml = pairs.length
                 ? `<div class="card-meta" style="margin-bottom:6px;">
@@ -2612,7 +2649,63 @@
                    </div>`
                 : "";
 
-            container.innerHTML = pairsHtml + headlines.map((h) => `
+            const candidatesHtml = candidates.length
+                ? `<h3 class="candidate-heading">Posibles sedes de conversación</h3>
+                   <p class="candidate-disclaimer">Escenarios heurísticos para orientar el seguimiento; no son predicciones ni confirman reuniones.</p>
+                   ${candidates.map((candidate, index) => {
+                       const confidence = candidate.confidence === "medium" ? "Media" : "Baja";
+                       const roleLabels = {
+                           mediator: "posible mediador",
+                           neutral: "sede neutral",
+                           party_host: "sede de una de las partes"
+                       };
+                       const evidence = (candidate.evidence || [])[0];
+                       const historicalEvidence = candidate.historical_evidence || [];
+                       const historyRelationLabels = {
+                           direct: "antecedente directo",
+                           same_country: "antecedente en el mismo país; ciudad no confirmada",
+                           analogous: "analogía de otro conflicto",
+                           archive_search: "resultado hemerográfico no verificado"
+                       };
+                       return `
+                           <div class="card history-card candidate-card" data-candidate-index="${index}">
+                               <div class="card-top">
+                                   <div class="card-title" style="font-size:0.78rem;">
+                                       ${escapeHtml(candidate.pair.join("–"))} · ${escapeHtml(candidate.hub)}
+                                   </div>
+                                   <span class="badge intel">Nivel de señal: ${confidence.toLowerCase()}</span>
+                               </div>
+                               <div class="card-meta">
+                                   ${escapeHtml(roleLabels[candidate.role] || "sede candidata")} · índice heurístico ${escapeHtml(candidate.score)}/100
+                                   · señal actual ${escapeHtml(candidate.signal_score)}/95 · antecedentes documentados ${escapeHtml(candidate.precedent_score)}/25
+                                   · búsqueda de archivo no verificada +${escapeHtml(candidate.archive_score || 0)}
+                                   · ${escapeHtml(formatTimeAgo(candidate.last_signal_at))}
+                                   <br/>Indicios: ${escapeHtml((candidate.signals || [])
+                                       .filter((signal) => signal !== "active_country_pair" && signal !== "configured_scenario_venue")
+                                       .map((signal) => ({
+                                           diplomatic_language: "lenguaje diplomático",
+                                           mediator_country_mentioned: "posible mediador mencionado",
+                                           venue_mentioned: "sede mencionada en la noticia",
+                                           recent_official_diplomatic_statement: "señal diplomática oficial reciente",
+                                           diplomatic_counter_signal: "señal reciente de rechazo o bloqueo"
+                                       })[signal] || signal)
+                                       .join(", ") || "solo par activo y escenario configurado")}
+                                   <br/>Consulta histórica configurada desde ${escapeHtml(candidate.history_since)}: ${escapeHtml(candidate.direct_precedent_count || 0)} directos, ${escapeHtml(candidate.same_country_precedent_count || 0)} en el mismo país, ${escapeHtml(candidate.analogous_precedent_count || 0)} análogos y ${escapeHtml(candidate.archive_hit_count || 0)} resultados hemerográficos.
+                                   <br/><span class="candidate-disclaimer">${escapeHtml(candidate.history_coverage_note || "Cobertura histórica no exhaustiva; ausencia de resultados no demuestra ausencia de reuniones.")}</span>
+                               </div>
+                               <div class="card-actions">
+                                   <button class="btn-copy candidate-map-btn" type="button">Ver sede en mapa</button>
+                                   ${evidence && evidence.url ? `<a class="btn-link" href="${escapeHtml(evidence.url)}" target="_blank" rel="noopener noreferrer">Evidencia ↗</a>` : ""}
+                                   ${historicalEvidence.slice(0, 2).map((prior) => prior.url
+                                       ? `<a class="btn-link" href="${escapeHtml(prior.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(historyRelationLabels[prior.relation] || "antecedente")} ↗</a>`
+                                       : "").join("")}
+                               </div>
+                           </div>
+                       `;
+                   }).join("")}`
+                : "";
+            const headlinesHtml = headlines.length
+                ? headlines.map((h) => `
                 <div class="card history-card sev-CRITICAL">
                     <div class="card-top">
                         <div class="card-title" style="font-size:0.78rem;">${escapeHtml(h.title)}</div>
@@ -2626,7 +2719,62 @@
                         <a class="btn-link" href="${escapeHtml(h.url)}" target="_blank" rel="noopener noreferrer">Leer noticia ↗</a>
                     </div>
                 </div>
-            `).join("");
+            `).join("")
+                : `<div class="empty-state">Sin titulares OSINT disponibles.</div>`;
+
+            container.innerHTML = pairsHtml + candidatesHtml + headlinesHtml;
+            container.querySelectorAll(".candidate-map-btn").forEach((button) => {
+                button.addEventListener("click", (event) => {
+                    event.stopPropagation();
+                    const card = button.closest("[data-candidate-index]");
+                    const candidate = candidates[Number(card.dataset.candidateIndex)];
+                    if (candidate && Number.isFinite(candidate.lat) && Number.isFinite(candidate.lon)) {
+                        map.flyTo({ center: [candidate.lon, candidate.lat], zoom: 5.2, speed: 1.1 });
+                    }
+                });
+            });
+            container.querySelectorAll(".candidate-card").forEach((card) => {
+                card.addEventListener("click", (event) => {
+                    if (event.target.closest(".btn-copy") || event.target.closest("a")) return;
+                    const candidate = candidates[Number(card.dataset.candidateIndex)];
+                    if (candidate && Number.isFinite(candidate.lat) && Number.isFinite(candidate.lon)) {
+                        map.flyTo({ center: [candidate.lon, candidate.lat], zoom: 5.2, speed: 1.1 });
+                    }
+                });
+            });
+            if (mapReady) {
+                const candidatesByLocation = new Map();
+                candidates.forEach((candidate) => {
+                    if (!Number.isFinite(candidate.lat) || !Number.isFinite(candidate.lon)) return;
+                    const locationKey = `${candidate.lat},${candidate.lon}`;
+                    if (!candidatesByLocation.has(locationKey)) candidatesByLocation.set(locationKey, []);
+                    candidatesByLocation.get(locationKey).push(candidate);
+                });
+                candidatesByLocation.forEach((locationCandidates) => {
+                    const candidate = locationCandidates[0];
+                    const markerElement = document.createElement("div");
+                    markerElement.className = "marker-candidate-hub";
+                    markerElement.textContent = locationCandidates.length > 1
+                        ? String(locationCandidates.length)
+                        : "?";
+                    markerElement.setAttribute(
+                        "aria-label",
+                        `Sede candidata ${candidate.hub} para ${locationCandidates.map((item) => item.pair.join("–")).join(", ")}`
+                    );
+                    const popup = new maplibregl.Popup({ offset: 14 }).setHTML(
+                        locationCandidates.map((item) => `
+                            <strong>${escapeHtml(item.pair.join("–"))} · ${escapeHtml(item.hub)}</strong>
+                            <br/>Sede candidata · nivel de señal ${escapeHtml(item.confidence)}
+                            <br/>Índice heurístico ${escapeHtml(item.score)}/100
+                        `).join("<hr/>")
+                    );
+                    const marker = new maplibregl.Marker({ element: markerElement })
+                        .setLngLat([candidate.lon, candidate.lat])
+                        .setPopup(popup)
+                        .addTo(map);
+                    intelMarkers.push(marker);
+                });
+            }
         }
 
         async function loadIntel() {
