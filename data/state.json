@@ -1,16 +1,15 @@
 {
-  "generated_at": "2027-01-02T13:13:48.034800Z",
+  "generated_at": "2027-01-02T13:28:48.829855Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T13:13:47.919268Z",
+    "updated_at": "2027-01-02T13:28:48.693482Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
       "Google News Diplomacy",
       "Google News Diplomatic Voices",
       "Google News Cuba-US Diplomacy",
-      "EU EEAS Official Statements (Google News RSS)",
       "US State Department Official Statements (Google News RSS)",
       "UK Foreign, Commonwealth & Development Office",
       "Spain Ministry Official Statements (Google News RSS)",
@@ -26,27 +25,27 @@
     "top_hotspots": [
       {
         "country_code": "US",
-        "score": 443.7000000000001
+        "score": 441.3
       },
       {
         "country_code": "IR",
-        "score": 394.20000000000005
+        "score": 394.2
       },
       {
         "country_code": "IL",
-        "score": 205.2
+        "score": 204.0
       },
       {
         "country_code": "CU",
-        "score": 185.3999999999999
+        "score": 184.2999999999999
       },
       {
         "country_code": "RU",
-        "score": 168.59999999999994
+        "score": 158.39999999999995
       },
       {
         "country_code": "UA",
-        "score": 158.79999999999993
+        "score": 148.89999999999995
       }
     ],
     "top_country_pairs": [
@@ -55,7 +54,7 @@
           "IR",
           "US"
         ],
-        "score": 279.59999999999997,
+        "score": 283.99999999999994,
         "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
         "corroboration_count": 4
       },
@@ -73,18 +72,9 @@
           "CU",
           "US"
         ],
-        "score": 149.10000000000002,
+        "score": 148.00000000000003,
         "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
-        "corroboration_count": 2
-      },
-      {
-        "pair": [
-          "RU",
-          "UA"
-        ],
-        "score": 140.59999999999997,
-        "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-        "corroboration_count": 0
+        "corroboration_count": 1
       },
       {
         "pair": [
@@ -93,6 +83,15 @@
         ],
         "score": 133.5,
         "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
+        "corroboration_count": 0
+      },
+      {
+        "pair": [
+          "RU",
+          "UA"
+        ],
+        "score": 132.49999999999997,
+        "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
         "corroboration_count": 0
       },
       {
@@ -110,18 +109,5 @@
   "parked_flights": [],
   "matches_and_anomalies": [],
   "alert_history": [],
-  "active_events": [
-    {
-      "id": "nato-hq-brussels-2027",
-      "title": "NATO Headquarters — North Atlantic Council (Recurring Hub)",
-      "organization": "NATO",
-      "city": "Brussels",
-      "country_code": "BE",
-      "lat": 50.8768,
-      "lon": 4.422,
-      "date_start": "2027-01-01T00:00:00Z",
-      "date_end": "2027-12-31T23:59:59Z",
-      "source_url": "https://www.nato.int/"
-    }
-  ]
+  "active_events": []
 }
