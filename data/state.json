@@ -1,38 +1,78 @@
 {
-  "generated_at": "2027-01-02T00:05:00Z",
+  "generated_at": "2027-01-02T01:01:03.493267Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
+  "crisis_summary": {
+    "updated_at": "2027-01-02T01:01:00.810864Z",
+    "sources": [
+      "BBC World",
+      "Al Jazeera",
+      "Google News Diplomacy"
+    ],
+    "hotspot_count": 17,
+    "pair_count": 25,
+    "top_hotspots": [
+      {
+        "country_code": "UA",
+        "score": 246
+      },
+      {
+        "country_code": "RU",
+        "score": 236
+      },
+      {
+        "country_code": "IL",
+        "score": 64
+      },
+      {
+        "country_code": "IR",
+        "score": 62
+      },
+      {
+        "country_code": "US",
+        "score": 61
+      },
+      {
+        "country_code": "CN",
+        "score": 27
+      }
+    ]
+  },
   "active_flights": [
     {
-      "hex": "TEST01",
-      "registration": "T-45-01",
-      "callsign": "AME4501",
-      "country": "Spain",
-      "country_code": "ES",
-      "operator": "Ejército del Aire (TEST)",
-      "aircraft_type": "Airbus A310",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "altitude_ft": 35000,
-      "speed_kt": 460,
-      "track": 35,
-      "is_anomaly": true
-    }
-  ],
-  "matches_and_anomalies": [
+      "icao24": "7386c0",
+      "registration": "4X-ISR",
+      "callsign": "AYAL",
+      "country": "Israel",
+      "country_code": "IL",
+      "aircraft_type": "Boeing 767-338ER",
+      "operator": "State of Israel (Wing of Zion)",
+      "lat": 31.793549,
+      "lon": 33.998482,
+      "altitude_ft": 29750,
+      "on_ground": false,
+      "speed_kt": 346,
+      "track": 311.48,
+      "matched_events": []
+    },
     {
-      "id": "alert-test-01",
-      "type": "CONVERGENCE",
-      "severity": "HIGH",
-      "title": "TEST ALERT: Aircraft approaching Brussels",
-      "description": "Test flight AME4501 heading toward EU Policy Coordination Meeting (Test Event).",
-      "flight_hex": "TEST01",
-      "event_id": "eu-council-2027-01-01",
-      "lat": 48.8566,
-      "lon": 2.3522,
-      "detected_at": "2027-01-02T00:05:00Z"
+      "icao24": "480c45",
+      "registration": "T-059",
+      "callsign": "MMF19",
+      "country": "NATO",
+      "country_code": "NATO",
+      "aircraft_type": "Airbus A330-243MRTT",
+      "operator": "NATO Multinational MRTT Fleet (MMF)",
+      "lat": 51.313161,
+      "lon": 17.626668,
+      "altitude_ft": 26000,
+      "on_ground": false,
+      "speed_kt": 418,
+      "track": 91.76,
+      "matched_events": []
     }
   ],
+  "matches_and_anomalies": [],
   "active_events": [
     {
       "id": "eu-council-2027-01-01",
@@ -45,6 +85,18 @@
       "date_start": "2027-01-01T00:00:00Z",
       "date_end": "2027-01-03T23:59:59Z",
       "source_url": "https://www.consilium.europa.eu/"
+    },
+    {
+      "id": "nato-hq-brussels-2027",
+      "title": "NATO Headquarters — North Atlantic Council (Recurring Hub)",
+      "organization": "NATO",
+      "city": "Brussels",
+      "country_code": "BE",
+      "lat": 50.8768,
+      "lon": 4.422,
+      "date_start": "2027-01-01T00:00:00Z",
+      "date_end": "2027-12-31T23:59:59Z",
+      "source_url": "https://www.nato.int/"
     }
   ]
 }
