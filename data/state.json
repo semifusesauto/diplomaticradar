@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T02:41:31.939918Z",
+  "generated_at": "2027-01-02T03:39:58.873666Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T02:41:31.814374Z",
+    "updated_at": "2027-01-02T03:39:58.572971Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
@@ -14,23 +14,23 @@
     "top_hotspots": [
       {
         "country_code": "UA",
-        "score": 216
+        "score": 202
       },
       {
         "country_code": "RU",
-        "score": 206
+        "score": 201
       },
       {
         "country_code": "IR",
-        "score": 93
+        "score": 110
+      },
+      {
+        "country_code": "IL",
+        "score": 83
       },
       {
         "country_code": "US",
         "score": 79
-      },
-      {
-        "country_code": "IL",
-        "score": 66
       },
       {
         "country_code": "FR",
@@ -40,6 +40,32 @@
   },
   "active_flights": [
     {
+      "icao24": "06a0a2",
+      "registration": "A7-HHE",
+      "callsign": "QAF1",
+      "country": "Qatar",
+      "country_code": "QA",
+      "aircraft_type": "Boeing 747-8i",
+      "operator": "Qatar Amiri Flight",
+      "lat": 34.15416,
+      "lon": -1.269986,
+      "altitude_ft": 33000,
+      "on_ground": false,
+      "speed_kt": 473,
+      "track": 48.43,
+      "status": "IN_FLIGHT",
+      "last_seen_at": "2027-01-02T03:39:58.873666Z",
+      "matched_events": [],
+      "trail": [
+        {
+          "lat": 34.15416,
+          "lon": -1.26999,
+          "altitude_ft": 33000,
+          "ts": "2027-01-02T03:39:58.873666Z"
+        }
+      ]
+    },
+    {
       "icao24": "480c45",
       "registration": "T-059",
       "callsign": "MMF19",
@@ -47,14 +73,14 @@
       "country_code": "NATO",
       "aircraft_type": "Airbus A330-243MRTT",
       "operator": "NATO Multinational MRTT Fleet (MMF)",
-      "lat": 51.177716,
-      "lon": 19.345587,
+      "lat": 51.216303,
+      "lon": 18.289836,
       "altitude_ft": 27000,
       "on_ground": false,
-      "speed_kt": 468,
-      "track": 34.63,
+      "speed_kt": 336,
+      "track": 261.39,
       "status": "IN_FLIGHT",
-      "last_seen_at": "2027-01-02T02:41:31.939918Z",
+      "last_seen_at": "2027-01-02T03:39:58.873666Z",
       "matched_events": [],
       "trail": [
         {
@@ -80,6 +106,12 @@
           "lon": 19.34559,
           "altitude_ft": 27000,
           "ts": "2027-01-02T02:41:31.939918Z"
+        },
+        {
+          "lat": 51.2163,
+          "lon": 18.28984,
+          "altitude_ft": 27000,
+          "ts": "2027-01-02T03:39:58.873666Z"
         }
       ]
     }
