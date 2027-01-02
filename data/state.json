@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T01:51:04.561000Z",
+  "generated_at": "2027-01-02T02:23:36.001226Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T01:51:04.413773Z",
+    "updated_at": "2027-01-02T02:23:35.902230Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
@@ -14,31 +14,57 @@
     "top_hotspots": [
       {
         "country_code": "UA",
-        "score": 234
+        "score": 221
       },
       {
         "country_code": "RU",
-        "score": 224
-      },
-      {
-        "country_code": "IL",
-        "score": 64
+        "score": 211
       },
       {
         "country_code": "IR",
-        "score": 64
+        "score": 83
+      },
+      {
+        "country_code": "IL",
+        "score": 69
       },
       {
         "country_code": "US",
-        "score": 58
+        "score": 69
       },
       {
-        "country_code": "CN",
-        "score": 27
+        "country_code": "FR",
+        "score": 26
       }
     ]
   },
   "active_flights": [
+    {
+      "icao24": "7386c0",
+      "registration": "4X-ISR",
+      "callsign": "IAF012",
+      "country": "Israel",
+      "country_code": "IL",
+      "aircraft_type": "Boeing 767-338ER",
+      "operator": "State of Israel (Wing of Zion)",
+      "lat": 33.200172,
+      "lon": 34.287097,
+      "altitude_ft": 38000,
+      "on_ground": false,
+      "speed_kt": 19,
+      "track": 233.75,
+      "status": "IN_FLIGHT",
+      "last_seen_at": "2027-01-02T02:23:36.001226Z",
+      "matched_events": [],
+      "trail": [
+        {
+          "lat": 33.20017,
+          "lon": 34.2871,
+          "altitude_ft": 38000,
+          "ts": "2027-01-02T02:23:36.001226Z"
+        }
+      ]
+    },
     {
       "icao24": "480c45",
       "registration": "T-059",
@@ -47,14 +73,14 @@
       "country_code": "NATO",
       "aircraft_type": "Airbus A330-243MRTT",
       "operator": "NATO Multinational MRTT Fleet (MMF)",
-      "lat": 51.174814,
-      "lon": 19.348145,
+      "lat": 51.125886,
+      "lon": 19.135604,
       "altitude_ft": 27000,
       "on_ground": false,
-      "speed_kt": 474,
-      "track": 36.39,
+      "speed_kt": 424,
+      "track": 81.91,
       "status": "IN_FLIGHT",
-      "last_seen_at": "2027-01-02T01:51:04.561000Z",
+      "last_seen_at": "2027-01-02T02:23:36.001226Z",
       "matched_events": [],
       "trail": [
         {
@@ -68,6 +94,12 @@
           "lon": 19.34814,
           "altitude_ft": 27000,
           "ts": "2027-01-02T01:51:04.561000Z"
+        },
+        {
+          "lat": 51.12589,
+          "lon": 19.1356,
+          "altitude_ft": 27000,
+          "ts": "2027-01-02T02:23:36.001226Z"
         }
       ]
     }
