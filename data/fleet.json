@@ -240,7 +240,7 @@
     "status": "active"
   },
   {
-    "icao24": "ae4ae6",
+    "icao24": "adfeb7",
     "registration": "98-0001",
     "country": "United States",
     "country_code": "US",
@@ -564,7 +564,7 @@
     "registration": "0001",
     "country": "Poland",
     "country_code": "PL",
-    "aircraft_type": "Boeing 737-800 BBJ",
+    "aircraft_type": "Gulfstream G550",
     "operator": "Polish Air Force",
     "callsign_prefix": "PLF",
     "status": "active"
@@ -574,7 +574,7 @@
     "registration": "0002",
     "country": "Poland",
     "country_code": "PL",
-    "aircraft_type": "Boeing 737-800 BBJ",
+    "aircraft_type": "Gulfstream G550",
     "operator": "Polish Air Force",
     "callsign_prefix": "PLF",
     "status": "active"
@@ -727,6 +727,396 @@
     "aircraft_type": "Gulfstream C-37B",
     "operator": "US Air Force (89th AW)",
     "callsign_prefix": "SAM",
+    "status": "active"
+  },
+  {
+    "icao24": "3f5d91",
+    "registration": "10+02",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A350-900",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f7dc1",
+    "registration": "15+01",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A319-133X CJ",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f551d",
+    "registration": "15+02",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A319-133CJ",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "3f9a92",
+    "registration": "15+03",
+    "country": "Germany",
+    "country_code": "DE",
+    "aircraft_type": "Airbus A319-133X CJ",
+    "operator": "German Air Force (FBS)",
+    "callsign_prefix": "GAF",
+    "status": "active"
+  },
+  {
+    "icao24": "354556",
+    "registration": "T.22-2",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Airbus A310-304",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "341390",
+    "registration": "T.18-1",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Dassault Falcon 900B",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "341391",
+    "registration": "T.18-2",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Dassault Falcon 900B",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "3542c3",
+    "registration": "T.18-3",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Dassault Falcon 900B",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "3542c4",
+    "registration": "T.18-4",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Dassault Falcon 900B",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "3542c5",
+    "registration": "T.18-5",
+    "country": "Spain",
+    "country_code": "ES",
+    "aircraft_type": "Dassault Falcon 900B",
+    "operator": "Fuerza Aérea Española (45 Grupo)",
+    "callsign_prefix": "AME",
+    "status": "active"
+  },
+  {
+    "icao24": "449825",
+    "registration": "OO-FAE",
+    "country": "Belgium",
+    "country_code": "BE",
+    "aircraft_type": "Dassault Falcon 7X",
+    "operator": "Belgian Air Force",
+    "callsign_prefix": "BAF",
+    "status": "active"
+  },
+  {
+    "icao24": "44b028",
+    "registration": "OO-LAH",
+    "country": "Belgium",
+    "country_code": "BE",
+    "aircraft_type": "Dassault Falcon 7X",
+    "operator": "Belgian Air Force (VIP)",
+    "callsign_prefix": "BAF",
+    "status": "active"
+  },
+  {
+    "icao24": "4a8199",
+    "registration": "102004",
+    "country": "Sweden",
+    "country_code": "SE",
+    "aircraft_type": "Gulfstream IV-SP (Tp 102C)",
+    "operator": "Swedish Air Force",
+    "callsign_prefix": "SVF",
+    "status": "active"
+  },
+  {
+    "icao24": "477ff4",
+    "registration": "604",
+    "country": "Hungary",
+    "country_code": "HU",
+    "aircraft_type": "Airbus A319-112",
+    "operator": "Hungarian Air Force",
+    "callsign_prefix": "HUAF",
+    "status": "active"
+  },
+  {
+    "icao24": "477ff5",
+    "registration": "605",
+    "country": "Hungary",
+    "country_code": "HU",
+    "aircraft_type": "Airbus A319-112",
+    "operator": "Hungarian Air Force",
+    "callsign_prefix": "HUAF",
+    "status": "active"
+  },
+  {
+    "icao24": "48d980",
+    "registration": "0110",
+    "country": "Poland",
+    "country_code": "PL",
+    "aircraft_type": "Boeing 737-86X",
+    "operator": "Polish Air Force",
+    "callsign_prefix": "PLF",
+    "status": "active"
+  },
+  {
+    "icao24": "48d982",
+    "registration": "0111",
+    "country": "Poland",
+    "country_code": "PL",
+    "aircraft_type": "Boeing 737-8TV BBJ2",
+    "operator": "Polish Air Force",
+    "callsign_prefix": "PLF",
+    "status": "active"
+  },
+  {
+    "icao24": "48d981",
+    "registration": "0112",
+    "country": "Poland",
+    "country_code": "PL",
+    "aircraft_type": "Boeing 737-8TV BBJ2",
+    "operator": "Polish Air Force",
+    "callsign_prefix": "PLF",
+    "status": "active"
+  },
+  {
+    "icao24": "50815f",
+    "registration": "UR-ABA",
+    "country": "Ukraine",
+    "country_code": "UA",
+    "aircraft_type": "Airbus A319-115CJ",
+    "operator": "Ukraine Air Enterprise (Gov)",
+    "callsign_prefix": "UKN",
+    "status": "active"
+  },
+  {
+    "icao24": "480c40",
+    "registration": "T-054",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c41",
+    "registration": "T-055",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c42",
+    "registration": "T-056",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c43",
+    "registration": "T-057",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c44",
+    "registration": "T-058",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c45",
+    "registration": "T-059",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "480c46",
+    "registration": "T-060",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "callsign_prefix": "MMF",
+    "status": "active"
+  },
+  {
+    "icao24": "4d03c0",
+    "registration": "LX-N90442",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Boeing E-3A Sentry",
+    "operator": "NATO Airborne Early Warning (NAEW&CF)",
+    "callsign_prefix": "NATO",
+    "status": "active"
+  },
+  {
+    "icao24": "4d03c2",
+    "registration": "LX-N90444",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Boeing E-3A Sentry",
+    "operator": "NATO Airborne Early Warning (NAEW&CF)",
+    "callsign_prefix": "NATO",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb3",
+    "registration": "73-1676",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing E-4B",
+    "operator": "US Air Force (1st ACCS / Nightwatch)",
+    "callsign_prefix": "GORDO",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb4",
+    "registration": "73-1677",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing E-4B",
+    "operator": "US Air Force (1st ACCS / Nightwatch)",
+    "callsign_prefix": "GORDO",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb5",
+    "registration": "74-0787",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing E-4B",
+    "operator": "US Air Force (1st ACCS / Nightwatch)",
+    "callsign_prefix": "GORDO",
+    "status": "active"
+  },
+  {
+    "icao24": "adfeb6",
+    "registration": "75-0125",
+    "country": "United States",
+    "country_code": "US",
+    "aircraft_type": "Boeing E-4B",
+    "operator": "US Air Force (1st ACCS / Nightwatch)",
+    "callsign_prefix": "GORDO",
+    "status": "active"
+  },
+  {
+    "icao24": "8962e9",
+    "registration": "A6-PFA",
+    "country": "UAE",
+    "country_code": "AE",
+    "aircraft_type": "Boeing 747-8Z5 BBJ",
+    "operator": "Abu Dhabi Amiri Flight",
+    "callsign_prefix": "AUH",
+    "status": "active"
+  },
+  {
+    "icao24": "710335",
+    "registration": "HZ-HMS1",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "aircraft_type": "Boeing 747-8JA BBJ",
+    "operator": "Saudi Royal Flight",
+    "callsign_prefix": "SVA",
+    "status": "active"
+  },
+  {
+    "icao24": "7cfa93",
+    "registration": "A62-001",
+    "country": "Australia",
+    "country_code": "AU",
+    "aircraft_type": "Boeing 737 MAX 8 BBJ",
+    "operator": "Royal Australian Air Force",
+    "callsign_prefix": "ASY",
+    "status": "active"
+  },
+  {
+    "icao24": "7cfa94",
+    "registration": "A62-002",
+    "country": "Australia",
+    "country_code": "AU",
+    "aircraft_type": "Boeing 737 MAX 8 BBJ",
+    "operator": "Royal Australian Air Force",
+    "callsign_prefix": "ASY",
+    "status": "active"
+  },
+  {
+    "icao24": "800585",
+    "registration": "K7066",
+    "country": "India",
+    "country_code": "IN",
+    "aircraft_type": "Boeing 777-337ER",
+    "operator": "Indian Air Force (Air India One)",
+    "callsign_prefix": "INDIA",
+    "status": "active"
+  },
+  {
+    "icao24": "800c3d",
+    "registration": "K7067",
+    "country": "India",
+    "country_code": "IN",
+    "aircraft_type": "Boeing 777-337ER",
+    "operator": "Indian Air Force (Air India One)",
+    "callsign_prefix": "INDIA",
+    "status": "active"
+  },
+  {
+    "icao24": "e400d9",
+    "registration": "FAB2101",
+    "country": "Brazil",
+    "country_code": "BR",
+    "aircraft_type": "Airbus VC-1A (A319CJ)",
+    "operator": "Força Aérea Brasileira (Presidential)",
+    "callsign_prefix": "BRS",
     "status": "active"
   }
 ]

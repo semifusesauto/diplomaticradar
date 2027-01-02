@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Radar Diplomático — Live Official Aviation</title>
+    <title>Diplomatic Radar — Live Official Aviation</title>
     <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
     <style>
@@ -18,6 +18,9 @@
             --accent-blue: #58a6ff;
             --accent-green: #2ea043;
             --accent-red: #f85149;
+            --accent-amber: #d29922;
+            --accent-purple: #a371f7;
+            --accent-critical: #ff2d75;
         }
 
         * {
@@ -41,7 +44,7 @@
         }
 
         .sidebar {
-            width: 360px;
+            width: 380px;
             min-width: 320px;
             background: var(--bg-panel);
             border-right: 1px solid var(--border);
@@ -55,7 +58,14 @@
         .sidebar-header {
             border-bottom: 1px solid var(--border);
             padding-bottom: 12px;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
+        }
+
+        .brand-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
         }
 
         .brand {
@@ -70,11 +80,40 @@
             border-radius: 50%;
             background: var(--accent-green);
             box-shadow: 0 0 8px var(--accent-green);
+            flex-shrink: 0;
+        }
+
+        .pulse-dot.demo {
+            background: var(--accent-amber);
+            box-shadow: 0 0 8px var(--accent-amber);
         }
 
         .sidebar-header h1 {
-            font-size: 1.15rem;
+            font-size: 1.12rem;
             font-weight: 700;
+        }
+
+        .btn-demo {
+            background: rgba(210, 153, 34, 0.14);
+            color: #e3b341;
+            border: 1px solid rgba(210, 153, 34, 0.45);
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease;
+            white-space: nowrap;
+        }
+
+        .btn-demo:hover {
+            background: rgba(210, 153, 34, 0.25);
+        }
+
+        .btn-demo.active {
+            background: var(--accent-amber);
+            color: #0d1117;
+            border-color: var(--accent-amber);
         }
 
         .subtitle {
@@ -83,13 +122,37 @@
             margin-top: 4px;
         }
 
+        .demo-banner {
+            display: none;
+            background: rgba(210, 153, 34, 0.12);
+            border: 1px solid rgba(210, 153, 34, 0.45);
+            color: #e3b341;
+            border-radius: 6px;
+            padding: 8px 10px;
+            font-size: 0.74rem;
+            line-height: 1.35;
+            margin-bottom: 12px;
+        }
+
+        .demo-banner.visible {
+            display: block;
+        }
+
         .meta-bar {
             display: flex;
+            flex-wrap: wrap;
             justify-content: space-between;
             align-items: center;
+            gap: 6px;
             margin-top: 10px;
-            font-size: 0.75rem;
+            font-size: 0.74rem;
             color: var(--text-muted);
+        }
+
+        .badges {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
         }
 
         .badge {
@@ -98,40 +161,97 @@
             padding: 2px 8px;
             border-radius: 999px;
             font-weight: 600;
+            font-size: 0.7rem;
         }
 
-        .filters {
-            margin-bottom: 16px;
+        .badge.events {
+            background: rgba(163, 113, 247, 0.15);
+            color: #c297ff;
         }
 
-        .filters label {
+        .badge.intel {
+            background: rgba(255, 45, 117, 0.14);
+            color: #ff7aa8;
+            border: 1px solid rgba(255, 45, 117, 0.3);
+        }
+
+        .badge.sev-CRITICAL {
+            background: rgba(255, 45, 117, 0.24);
+            color: #ff8fb8;
+            border: 1px solid rgba(255, 45, 117, 0.65);
+            letter-spacing: 0.03em;
+        }
+
+        .badge.sev-HIGH {
+            background: rgba(248, 81, 73, 0.18);
+            color: #ff7b72;
+            border: 1px solid rgba(248, 81, 73, 0.4);
+        }
+
+        .badge.sev-MEDIUM {
+            background: rgba(210, 153, 34, 0.18);
+            color: #e3b341;
+            border: 1px solid rgba(210, 153, 34, 0.4);
+        }
+
+        .badge.sev-LOW {
+            background: rgba(46, 160, 67, 0.18);
+            color: #56d364;
+            border: 1px solid rgba(46, 160, 67, 0.4);
+        }
+
+        .badge.ground {
+            background: rgba(139, 148, 158, 0.18);
+            color: #c9d1d9;
+            border: 1px solid rgba(139, 148, 158, 0.35);
+        }
+
+        .badge.air {
+            background: rgba(88, 166, 255, 0.14);
+            color: #79c0ff;
+        }
+
+        .filters-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .filter-group label {
             display: block;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             color: var(--text-muted);
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
-        .filters select {
+        .filter-group select {
             width: 100%;
-            padding: 8px 10px;
+            padding: 7px 8px;
             background: var(--bg-card);
             color: var(--text-main);
             border: 1px solid var(--border);
             border-radius: 6px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             cursor: pointer;
         }
 
         .panel-section {
-            margin-bottom: 18px;
+            margin-bottom: 16px;
+        }
+
+        .panel-section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
         }
 
         .panel-section h2 {
-            font-size: 0.8rem;
+            font-size: 0.76rem;
             text-transform: uppercase;
             letter-spacing: 0.06em;
             color: var(--text-muted);
-            margin-bottom: 8px;
         }
 
         .card-list {
@@ -163,42 +283,129 @@
             border-left-color: var(--accent-red);
         }
 
-        .card-title {
-            font-size: 0.88rem;
+        .card.backchannel_alert {
+            border-left-color: var(--accent-critical);
+            background: linear-gradient(90deg, rgba(255, 45, 117, 0.1) 0%, var(--bg-card) 48%);
+            border-color: rgba(255, 45, 117, 0.38);
+        }
+
+        .context-box {
+            margin-top: 6px;
+            padding: 6px 8px;
+            border-radius: 5px;
+            background: rgba(255, 45, 117, 0.09);
+            border: 1px solid rgba(255, 45, 117, 0.28);
+            color: #f4d2df;
+            font-size: 0.72rem;
+            line-height: 1.4;
+        }
+
+        .context-box strong {
+            color: #ff8fb8;
+        }
+
+        .hub-tag {
+            display: inline-block;
+            margin-top: 4px;
+            padding: 1px 6px;
+            border-radius: 4px;
+            font-size: 0.69rem;
             font-weight: 600;
+            background: rgba(210, 153, 34, 0.15);
+            color: #e3b341;
+            border: 1px solid rgba(210, 153, 34, 0.35);
+        }
+
+        .card.event-card {
+            border-left-color: var(--accent-purple);
+        }
+
+        .card.on-ground {
+            border-left-color: #6e7681;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
             margin-bottom: 4px;
         }
 
+        .card-title {
+            font-size: 0.86rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
         .card-meta {
-            font-size: 0.76rem;
+            font-size: 0.75rem;
             color: var(--text-muted);
-            line-height: 1.4;
+            line-height: 1.45;
+        }
+
+        .card-meta code {
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 0.71rem;
+            color: #c9d1d9;
+            background: rgba(110, 118, 129, 0.2);
+            padding: 1px 4px;
+            border-radius: 3px;
         }
 
         .card-actions {
             margin-top: 8px;
             display: flex;
             gap: 6px;
+            flex-wrap: wrap;
         }
 
-        .btn-copy {
+        .btn-copy,
+        .btn-link {
             background: #21262d;
             color: var(--text-main);
             border: 1px solid var(--border);
             padding: 4px 8px;
             border-radius: 4px;
-            font-size: 0.72rem;
+            font-size: 0.71rem;
             cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
         }
 
-        .btn-copy:hover {
+        .btn-copy:hover,
+        .btn-link:hover {
             background: #30363d;
         }
 
         .empty-state {
-            font-size: 0.8rem;
+            background: rgba(31, 38, 48, 0.6);
+            border: 1px dashed var(--border);
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 0.78rem;
             color: var(--text-muted);
-            font-style: italic;
+            line-height: 1.45;
+        }
+
+        .empty-state strong {
+            display: block;
+            color: var(--text-main);
+            margin-bottom: 3px;
+            font-size: 0.8rem;
+        }
+
+        .empty-state .empty-ts {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.71rem;
+            opacity: 0.85;
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+        }
+
+        .empty-state .btn-demo {
+            margin-top: 8px;
         }
 
         .sidebar-footer {
@@ -225,27 +432,69 @@
             height: 100%;
         }
 
-        .marker-plane {
-            width: 14px;
-            height: 14px;
+        .map-legend {
+            position: absolute;
+            bottom: 16px;
+            left: 12px;
+            background: rgba(22, 27, 34, 0.92);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 0.71rem;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+            z-index: 5;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .legend-dot {
+            width: 9px;
+            height: 9px;
             border-radius: 50%;
-            background: var(--accent-blue);
-            border: 2px solid #ffffff;
-            box-shadow: 0 0 8px rgba(88, 166, 255, 0.8);
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .marker-plane {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.85));
+        }
+
+        .marker-event-wrap,
+        .marker-alert-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
             cursor: pointer;
         }
 
-        .marker-plane.matched {
-            background: var(--accent-green);
-            box-shadow: 0 0 10px rgba(46, 160, 67, 0.9);
+        .marker-event {
+            width: 12px;
+            height: 12px;
+            background: rgba(163, 113, 247, 0.9);
+            border: 2px solid #e6edf3;
+            transform: rotate(45deg);
+            box-shadow: 0 0 8px rgba(163, 113, 247, 0.75);
         }
 
         .marker-alert {
-            width: 24px;
-            height: 24px;
+            width: 28px;
+            height: 28px;
             border-radius: 50%;
             border: 2px solid #ffffff;
-            cursor: pointer;
             animation: pulse 2s infinite;
         }
 
@@ -259,20 +508,60 @@
             border-color: var(--accent-red);
         }
 
-        @keyframes pulse {
+        .marker-alert.backchannel_alert {
+            width: 34px;
+            height: 34px;
+            background: rgba(255, 45, 117, 0.35);
+            border-color: var(--accent-critical);
+            box-shadow: 0 0 18px rgba(255, 45, 117, 0.85);
+            animation: pulse-critical 1.3s infinite;
+        }
+
+        .marker-alert.backchannel_alert.sev-HIGH {
+            width: 30px;
+            height: 30px;
+            background: rgba(210, 153, 34, 0.34);
+            border-color: var(--accent-amber);
+            box-shadow: 0 0 14px rgba(210, 153, 34, 0.75);
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse-critical {
             0% {
-                transform: scale(0.95);
-                opacity: 0.9;
+                transform: scale(0.9);
+                opacity: 1;
             }
 
             50% {
-                transform: scale(1.2);
+                transform: scale(1.28);
                 opacity: 0.6;
             }
 
             100% {
-                transform: scale(0.95);
-                opacity: 0.9;
+                transform: scale(0.9);
+                opacity: 1;
+            }
+        }
+
+        .marker-alert.sev-MEDIUM.anomaly {
+            background: rgba(210, 153, 34, 0.38);
+            border-color: var(--accent-amber);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.92);
+                opacity: 0.95;
+            }
+
+            50% {
+                transform: scale(1.22);
+                opacity: 0.55;
+            }
+
+            100% {
+                transform: scale(0.92);
+                opacity: 0.95;
             }
         }
 
@@ -282,11 +571,46 @@
             border: 1px solid var(--border);
             border-radius: 8px !important;
             padding: 10px 12px !important;
-            font-size: 0.8rem;
+            font-size: 0.79rem;
+            line-height: 1.45;
+            max-width: 260px;
         }
 
         .maplibregl-popup-tip {
             border-top-color: var(--bg-panel) !important;
+        }
+
+        .maplibregl-popup-close-button {
+            color: var(--text-muted) !important;
+            font-size: 1.05rem;
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+
+        .maplibregl-popup-close-button:hover {
+            color: var(--text-main) !important;
+            background: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        @media (max-width: 820px) {
+            .app-layout {
+                flex-direction: column-reverse;
+            }
+
+            .sidebar {
+                width: 100%;
+                height: 46vh;
+                border-right: none;
+                border-top: 1px solid var(--border);
+            }
+
+            .map-container {
+                height: 54vh;
+            }
+
+            .map-legend {
+                display: none;
+            }
         }
     </style>
 </head>
@@ -295,36 +619,73 @@
     <div class="app-layout">
         <aside class="sidebar">
             <header class="sidebar-header">
-                <div class="brand">
-                    <span class="pulse-dot"></span>
-                    <h1>Radar Diplomático</h1>
+                <div class="brand-row">
+                    <div class="brand">
+                        <span id="status-dot" class="pulse-dot"></span>
+                        <h1>Diplomatic Radar</h1>
+                    </div>
+                    <button id="demo-toggle" class="btn-demo" type="button" title="Visualizar datos de ejemplo sin modificar data/state.json">
+                        Modo Demo
+                    </button>
                 </div>
-                <p class="subtitle">Flotas gubernamentales y anomalías geopolíticas</p>
+                <p class="subtitle">Seguimiento oficial gubernamental y anomalías geopolíticas</p>
                 <div class="meta-bar">
                     <span id="last-updated">Cargando...</span>
-                    <span id="flight-count" class="badge">0 vuelos</span>
+                    <div class="badges">
+                        <span id="flight-count" class="badge">0 vuelos</span>
+                        <span id="event-count" class="badge events">0 eventos</span>
+                        <span id="intel-badge" class="badge intel">OSINT: 0</span>
+                    </div>
                 </div>
             </header>
 
-            <div class="filters">
-                <label for="filter-select">Filtro de alertas</label>
-                <select id="filter-select">
-                    <option value="all">Todas (Matches + Anomalías)</option>
-                    <option value="summit_match">Solo Summit Matches</option>
-                    <option value="anomaly">Solo Anomalías</option>
-                </select>
+            <div id="demo-banner" class="demo-banner">
+                <strong>Modo Demo activo:</strong> mostrando vuelos, rutas y alertas simuladas de ejemplo. No modifica <code>data/state.json</code>.
+            </div>
+
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label for="filter-type">Tipo de alerta</label>
+                    <select id="filter-type">
+                        <option value="all">Todas</option>
+                        <option value="backchannel_alert">Backchannels</option>
+                        <option value="summit_match">Summit Matches</option>
+                        <option value="anomaly">Anomalías</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="filter-severity">Severidad</label>
+                    <select id="filter-severity">
+                        <option value="all">Todas</option>
+                        <option value="CRITICAL">CRITICAL</option>
+                        <option value="HIGH">HIGH</option>
+                        <option value="MEDIUM">MEDIUM</option>
+                        <option value="LOW">LOW</option>
+                    </select>
+                </div>
             </div>
 
             <section class="panel-section">
-                <h2>Alertas Detectadas</h2>
+                <div class="panel-section-header">
+                    <h2>Alertas Detectadas</h2>
+                </div>
                 <div id="alerts-list" class="card-list">
                     <p class="empty-state">Cargando datos...</p>
                 </div>
             </section>
 
             <section class="panel-section">
-                <h2>Aeronaves Activas</h2>
+                <div class="panel-section-header">
+                    <h2>Aeronaves Activas</h2>
+                </div>
                 <div id="flights-list" class="card-list"></div>
+            </section>
+
+            <section class="panel-section">
+                <div class="panel-section-header">
+                    <h2>Sedes y Eventos Activos</h2>
+                </div>
+                <div id="events-list" class="card-list"></div>
             </section>
 
             <footer class="sidebar-footer">
@@ -337,98 +698,544 @@
 
         <main class="map-container">
             <div id="map"></div>
+            <div class="map-legend">
+                <div class="legend-item"><span class="legend-dot" style="background:#58a6ff;"></span> Aeronave oficial en vuelo</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#2ea043;"></span> Match con cumbre / evento</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#8b949e;"></span> Aeronave en tierra</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#ff2d75;"></span> Backchannel (crisis / hub neutral)</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#f85149;"></span> Anomalía (convergencia sin agenda)</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#a371f7; border-radius:1px; transform:rotate(45deg);"></span> Sede / Evento activo</div>
+            </div>
         </main>
     </div>
 
     <script>
         const STATE_URL = "./data/state.json";
+        const DEMO_ROUTES_SOURCE_ID = "demo-routes";
+        const DEMO_ROUTES_LAYER_ID = "demo-routes-line";
+
+        const DEMO_STATE = {
+            generated_at: new Date().toISOString(),
+            attribution: "DEMO MODE — Simulated flights & alerts (live data from ADSB.lol, ODbL 1.0)",
+            disclaimer: "Official aircraft presence does not confirm the identity of passengers on board.",
+            crisis_summary: {
+                updated_at: new Date().toISOString(),
+                sources: ["BBC World (Demo)", "Al Jazeera (Demo)"],
+                hotspot_count: 6,
+                pair_count: 3,
+                top_hotspots: [
+                    { country_code: "US", score: 18 },
+                    { country_code: "TR", score: 14 },
+                    { country_code: "FR", score: 11 }
+                ]
+            },
+            active_events: [
+                {
+                    id: "nato-hq-brussels-demo",
+                    title: "NATO Headquarters — North Atlantic Council (Demo)",
+                    organization: "NATO",
+                    city: "Brussels",
+                    country_code: "BE",
+                    lat: 50.8768,
+                    lon: 4.422,
+                    date_start: "2027-01-01T00:00:00Z",
+                    date_end: "2027-12-31T23:59:59Z",
+                    source_url: "https://www.nato.int/"
+                },
+                {
+                    id: "msc-munich-demo",
+                    title: "Munich Security Conference (Demo)",
+                    organization: "MSC",
+                    city: "Munich",
+                    country_code: "DE",
+                    lat: 48.1404,
+                    lon: 11.5736,
+                    date_start: "2027-02-11T00:00:00Z",
+                    date_end: "2027-02-15T12:00:00Z",
+                    source_url: "https://securityconference.org/"
+                }
+            ],
+            active_flights: [
+                {
+                    icao24: "3b7753",
+                    registration: "F-RARF",
+                    callsign: "CTM0001",
+                    country: "France",
+                    country_code: "FR",
+                    aircraft_type: "Airbus A330-223",
+                    operator: "Republic of France (ET 60)",
+                    lat: 50.901,
+                    lon: 4.484,
+                    altitude_ft: 0,
+                    on_ground: true,
+                    speed_kt: 0,
+                    track: 252,
+                    matched_events: ["nato-hq-brussels-demo"]
+                },
+                {
+                    icao24: "3ea12c",
+                    registration: "10+01",
+                    callsign: "GAF010",
+                    country: "Germany",
+                    country_code: "DE",
+                    aircraft_type: "Airbus A350-900",
+                    operator: "German Air Force (FBS)",
+                    lat: 50.72,
+                    lon: 5.15,
+                    altitude_ft: 11400,
+                    on_ground: false,
+                    speed_kt: 318,
+                    track: 288,
+                    matched_events: ["nato-hq-brussels-demo"]
+                },
+                {
+                    icao24: "43c6f9",
+                    registration: "ZZ336",
+                    callsign: "KRH1R",
+                    country: "United Kingdom",
+                    country_code: "GB",
+                    aircraft_type: "Airbus A330 Voyager",
+                    operator: "Royal Air Force (Vespina)",
+                    lat: 51.18,
+                    lon: 2.95,
+                    altitude_ft: 23000,
+                    on_ground: false,
+                    speed_kt: 425,
+                    track: 114,
+                    matched_events: ["nato-hq-brussels-demo"]
+                },
+                {
+                    icao24: "adfeb7",
+                    registration: "98-0001",
+                    callsign: "SAM412",
+                    country: "United States",
+                    country_code: "US",
+                    aircraft_type: "Boeing C-32A",
+                    operator: "US Air Force (89th AW)",
+                    lat: 46.238,
+                    lon: 6.109,
+                    altitude_ft: 0,
+                    on_ground: true,
+                    speed_kt: 0,
+                    track: 45,
+                    matched_events: []
+                },
+                {
+                    icao24: "4bd24b",
+                    registration: "TC-TRK",
+                    callsign: "TRK001",
+                    country: "Turkey",
+                    country_code: "TR",
+                    aircraft_type: "Boeing 747-8i",
+                    operator: "Presidency of Turkey",
+                    lat: 46.12,
+                    lon: 6.38,
+                    altitude_ft: 8200,
+                    on_ground: false,
+                    speed_kt: 245,
+                    track: 298,
+                    matched_events: []
+                },
+                {
+                    icao24: "3b770d",
+                    registration: "F-RAFA",
+                    callsign: "CTM104",
+                    country: "France",
+                    country_code: "FR",
+                    aircraft_type: "Dassault Falcon 7X",
+                    operator: "Republic of France (ET 60)",
+                    lat: 46.39,
+                    lon: 5.95,
+                    altitude_ft: 14500,
+                    on_ground: false,
+                    speed_kt: 302,
+                    track: 142,
+                    matched_events: []
+                },
+                {
+                    icao24: "341010",
+                    registration: "T.22-1",
+                    callsign: "AME4501",
+                    country: "Spain",
+                    country_code: "ES",
+                    aircraft_type: "Airbus A310-304",
+                    operator: "Fuerza Aérea Española (45 Grupo)",
+                    lat: 44.32,
+                    lon: 2.18,
+                    altitude_ft: 37000,
+                    on_ground: false,
+                    speed_kt: 472,
+                    track: 48,
+                    matched_events: []
+                },
+                {
+                    icao24: "33fff9",
+                    registration: "MM62174",
+                    callsign: "IAM3101",
+                    country: "Italy",
+                    country_code: "IT",
+                    aircraft_type: "Airbus A319CJ",
+                    operator: "Aeronautica Militare (31 Stormo)",
+                    lat: 44.55,
+                    lon: 2.48,
+                    altitude_ft: 34000,
+                    on_ground: false,
+                    speed_kt: 455,
+                    track: 310,
+                    matched_events: []
+                }
+            ],
+            matches_and_anomalies: [
+                {
+                    id: "backchannel-4624-614",
+                    type: "backchannel_alert",
+                    severity: "CRITICAL",
+                    city: "Geneva",
+                    hub: "Geneva",
+                    lat: 46.2493,
+                    lon: 6.1463,
+                    aircraft_count: 3,
+                    countries: ["FR", "TR", "US"],
+                    icao24_list: ["adfeb7", "4bd24b", "3b770d"],
+                    title: "Possible Backchannel — Geneva",
+                    note: "3 official aircraft from 3 countries within 100 km with no public summit in agenda.json",
+                    context_reason: "Active crisis pair (TR–US) in OSINT news feed converging near neutral hub Geneva: \"Regional ceasefire talks intensify between envoys (Demo)\"",
+                    context_headline: "Regional ceasefire talks intensify between envoys (Demo)",
+                    source_url: "https://www.bbc.com/news/world",
+                    matched_crisis_countries: ["TR", "US"],
+                    matched_crisis_pair: ["TR", "US"]
+                },
+                {
+                    id: "match-nato-hq-brussels-demo",
+                    type: "summit_match",
+                    severity: "HIGH",
+                    city: "Brussels",
+                    lat: 50.8768,
+                    lon: 4.422,
+                    aircraft_count: 3,
+                    countries: ["DE", "FR", "GB"],
+                    icao24_list: ["3b7753", "3ea12c", "43c6f9"],
+                    event_id: "nato-hq-brussels-demo",
+                    title: "NATO Headquarters — North Atlantic Council (Demo)",
+                    source_url: "https://www.nato.int/"
+                },
+                {
+                    id: "anomaly-4443-233",
+                    type: "anomaly",
+                    severity: "MEDIUM",
+                    lat: 44.435,
+                    lon: 2.33,
+                    aircraft_count: 2,
+                    countries: ["ES", "IT"],
+                    icao24_list: ["341010", "33fff9"],
+                    note: "2 official aircraft from 2 countries within 100 km with no public summit in agenda.json"
+                }
+            ],
+            demo_routes: [
+                { from: [6.96, 50.93], to: [5.15, 50.72], label: "GAF010 (CGN → BRU)", color: "#2ea043" },
+                { from: [-1.59, 51.75], to: [2.95, 51.18], label: "KRH1R (BZZ → BRU)", color: "#2ea043" },
+                { from: [32.85, 39.93], to: [6.38, 46.12], label: "TRK001 (ESB → GVA)", color: "#ff2d75" },
+                { from: [2.19, 48.77], to: [5.95, 46.39], label: "CTM104 (VLN → GVA)", color: "#ff2d75" },
+                { from: [-3.56, 40.49], to: [2.18, 44.32], label: "AME4501 (TOJ → Central EU)", color: "#58a6ff" },
+                { from: [12.59, 41.79], to: [2.48, 44.55], label: "IAM3101 (CIA → Central EU)", color: "#58a6ff" }
+            ]
+        };
 
         const map = new maplibregl.Map({
             container: "map",
             style: "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json",
-            center: [10.0, 48.0],
-            zoom: 3.8,
+            center: [8.0, 48.0],
+            zoom: 4.1
         });
 
         map.addControl(new maplibregl.NavigationControl(), "top-right");
 
-        let currentState = null;
+        let liveState = null;
+        let isDemoMode = false;
         let activeMarkers = [];
+        let mapReady = false;
+
+        function escapeHtml(str) {
+            return String(str ?? "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#39;");
+        }
 
         function clearMarkers() {
             activeMarkers.forEach((m) => m.remove());
             activeMarkers = [];
         }
 
+        function clearDemoRoutes() {
+            if (!mapReady) return;
+            if (map.getLayer(DEMO_ROUTES_LAYER_ID)) {
+                map.removeLayer(DEMO_ROUTES_LAYER_ID);
+            }
+            if (map.getSource(DEMO_ROUTES_SOURCE_ID)) {
+                map.removeSource(DEMO_ROUTES_SOURCE_ID);
+            }
+        }
+
+        function renderDemoRoutes(routes) {
+            clearDemoRoutes();
+            if (!mapReady || !routes || routes.length === 0) return;
+
+            const geojson = {
+                type: "FeatureCollection",
+                features: routes.map((r) => ({
+                    type: "Feature",
+                    properties: { label: r.label, color: r.color || "#58a6ff" },
+                    geometry: {
+                        type: "LineString",
+                        coordinates: [r.from, r.to]
+                    }
+                }))
+            };
+
+            map.addSource(DEMO_ROUTES_SOURCE_ID, { type: "geojson", data: geojson });
+            map.addLayer({
+                id: DEMO_ROUTES_LAYER_ID,
+                type: "line",
+                source: DEMO_ROUTES_SOURCE_ID,
+                paint: {
+                    "line-color": ["get", "color"],
+                    "line-width": 2,
+                    "line-opacity": 0.65,
+                    "line-dasharray": [3, 3]
+                }
+            });
+        }
+
         function formatTime(isoString) {
             if (!isoString) return "Desconocido";
             const d = new Date(isoString);
+            if (Number.isNaN(d.getTime())) return isoString;
             return d.toLocaleString("es-ES", {
                 day: "2-digit",
                 month: "2-digit",
+                year: "numeric",
                 hour: "2-digit",
-                minute: "2-digit",
+                minute: "2-digit"
             });
+        }
+
+        function formatCoords(lat, lon) {
+            if (typeof lat !== "number" || typeof lon !== "number") return "N/A";
+            return `${lat.toFixed(2)}, ${lon.toFixed(2)}`;
+        }
+
+        function formatHeading(track) {
+            if (track === null || track === undefined || Number.isNaN(Number(track))) return "—";
+            return `${Math.round(Number(track))}°`;
+        }
+
+        function createPlaneElement(flight, isMatched) {
+            const el = document.createElement("div");
+            el.className = "marker-plane";
+            const color = isMatched ? "#2ea043" : (flight.on_ground ? "#8b949e" : "#58a6ff");
+            const rot = (flight.track !== null && flight.track !== undefined && !Number.isNaN(Number(flight.track)))
+                ? Number(flight.track)
+                : 0;
+
+            el.innerHTML = `
+                <svg viewBox="0 0 24 24" width="20" height="20" style="transform: rotate(${rot}deg);" aria-hidden="true">
+                    <path fill="${color}" stroke="#0d1117" stroke-width="1.2"
+                        d="M12 2L14.2 8.5L21 12.2L21 14L14.2 12.3L14.2 17.8L16.8 19.6L16.8 21L12 19.8L7.2 21L7.2 19.6L9.8 17.8L9.8 12.3L3 14L3 12.2L9.8 8.5Z" />
+                </svg>
+            `;
+            return el;
         }
 
         function buildCitation(item, generatedAt) {
             const countries = (item.countries || []).join(", ");
+            const icaos = (item.icao24_list || []).join(", ");
             const dateStr = generatedAt ? generatedAt.slice(0, 10) : "N/A";
+            const sev = item.severity || "UNKNOWN";
+            const location = item.city || formatCoords(item.lat, item.lon);
+
             if (item.type === "summit_match") {
-                return `[Summit Match] ${item.title} (${item.city}) — ${item.aircraft_count} official aircraft (${countries}) detected on ${dateStr}. Source: ADSB.lol (ODbL 1.0) & ${item.source_url || "Official Agenda"}.`;
+                return `[Summit Match | ${sev}] ${item.title} (${location}) — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) detected on ${dateStr}. Source: ADSB.lol (ODbL 1.0) & ${item.source_url || "Official Agenda"}.`;
             }
-            return `[Anomaly] Unscheduled convergence in ${item.city} — ${item.aircraft_count} official aircraft (${countries}) within 50km on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Official aircraft presence does not confirm passenger identity.`;
+            if (item.type === "backchannel_alert") {
+                const reason = item.context_reason ? ` Context: ${item.context_reason}` : "";
+                const src = item.source_url ? ` News: ${item.source_url}` : "";
+                return `[Backchannel Alert | ${sev}] ${item.title || location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km with no public summit on ${dateStr}.${reason} Source: ADSB.lol (ODbL 1.0).${src} Official aircraft presence does not confirm passenger identity.`;
+            }
+            return `[Anomaly | ${sev}] Unscheduled convergence near ${location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Official aircraft presence does not confirm passenger identity.`;
         }
 
-        function render(state, filterType = "all") {
+        function getActiveState() {
+            return isDemoMode ? DEMO_STATE : liveState;
+        }
+
+        function render(state) {
+            if (!state) return;
             clearMarkers();
 
+            const filterType = document.getElementById("filter-type").value;
+            const filterSeverity = document.getElementById("filter-severity").value;
+
+            const flights = state.active_flights || [];
+            const allAlerts = state.matches_and_anomalies || [];
+            const activeEvents = state.active_events || [];
+
             document.getElementById("last-updated").textContent = `Actualizado: ${formatTime(state.generated_at)}`;
-            document.getElementById("flight-count").textContent = `${state.active_flights.length} vuelos`;
+            document.getElementById("flight-count").textContent = `${flights.length} ${flights.length === 1 ? "vuelo" : "vuelos"}`;
+            document.getElementById("event-count").textContent = `${activeEvents.length} ${activeEvents.length === 1 ? "evento" : "eventos"}`;
+            const intel = state.crisis_summary || {};
+            const intelEl = document.getElementById("intel-badge");
+            if (intel.hotspot_count > 0) {
+                intelEl.textContent = `OSINT: ${intel.hotspot_count} focos`;
+                intelEl.title = `Actualizado: ${intel.updated_at || "N/A"} · ${intel.pair_count || 0} pares activos`;
+            } else {
+                intelEl.textContent = "OSINT: esperando feed";
+                intelEl.title = "Se actualiza automáticamente vía GitHub Actions (sync_intel.py)";
+            }
             document.getElementById("attribution").textContent = state.attribution || "ADSB.lol (ODbL 1.0)";
             document.getElementById("disclaimer").textContent = state.disclaimer || "";
 
-            const alertsContainer = document.getElementById("alerts-list");
-            alertsContainer.innerHTML = "";
-
-            const alerts = (state.matches_and_anomalies || []).filter((item) =>
-                filterType === "all" ? true : item.type === filterType
-            );
-
-            if (alerts.length === 0) {
-                alertsContainer.innerHTML = `<p class="empty-state">No hay alertas para este filtro.</p>`;
+            if (isDemoMode) {
+                renderDemoRoutes(state.demo_routes || []);
             } else {
-                alerts.forEach((item) => {
-                    const el = document.createElement("div");
-                    el.className = `marker-alert ${item.type}`;
+                clearDemoRoutes();
+            }
 
-                    const popupHtml = `
-            <strong>${item.type === "summit_match" ? "Summit Match" : "Anomalía"}</strong><br/>
-            <b>${item.title || item.city}</b><br/>
-            Aviones: ${item.aircraft_count} (${(item.countries || []).join(", ")})
-          `;
-
-                    const marker = new maplibregl.Marker({ element: el })
-                        .setLngLat([item.lon, item.lat])
-                        .setPopup(new maplibregl.Popup({ offset: 16 }).setHTML(popupHtml))
+            // 1. Active Events / Diplomatic Hubs on map & sidebar
+            const eventsContainer = document.getElementById("events-list");
+            eventsContainer.innerHTML = "";
+            if (activeEvents.length === 0) {
+                eventsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin eventos activos en agenda</strong>
+                        No hay cumbres ni sedes dentro de la ventana temporal actual.
+                    </div>
+                `;
+            } else {
+                activeEvents.forEach((ev) => {
+                    const evWrap = document.createElement("div");
+                    evWrap.className = "marker-event-wrap";
+                    const evEl = document.createElement("div");
+                    evEl.className = "marker-event";
+                    evWrap.appendChild(evEl);
+                    const evPopup = `
+                        <strong>${escapeHtml(ev.title)}</strong><br/>
+                        ${escapeHtml(ev.organization)} · ${escapeHtml(ev.city)} (${escapeHtml(ev.country_code)})<br/>
+                        ${escapeHtml(formatTime(ev.date_start))} → ${escapeHtml(formatTime(ev.date_end))}
+                    `;
+                    const marker = new maplibregl.Marker({ element: evWrap })
+                        .setLngLat([ev.lon, ev.lat])
+                        .setPopup(new maplibregl.Popup({ offset: 10 }).setHTML(evPopup))
                         .addTo(map);
                     activeMarkers.push(marker);
 
                     const card = document.createElement("div");
-                    card.className = `card ${item.type}`;
+                    card.className = "card event-card";
                     card.innerHTML = `
-            <div class="card-title">${item.type === "summit_match" ? "🟢 " : "🔴 "}${item.title || item.city}</div>
-            <div class="card-meta">
-              ${item.city} · ${item.aircraft_count} aeronave(s)<br/>
-              Países: ${(item.countries || []).join(", ")}
-            </div>
-            <div class="card-actions">
-              <button class="btn-copy">Copy Citation</button>
-            </div>
-          `;
+                        <div class="card-title">${escapeHtml(ev.title)}</div>
+                        <div class="card-meta">
+                            ${escapeHtml(ev.organization)} · ${escapeHtml(ev.city)} (${escapeHtml(ev.country_code)})<br/>
+                            ${escapeHtml((ev.date_start || "").slice(0, 10))} → ${escapeHtml((ev.date_end || "").slice(0, 10))}
+                        </div>
+                        ${ev.source_url ? `
+                        <div class="card-actions">
+                            <a class="btn-link" href="${escapeHtml(ev.source_url)}" target="_blank" rel="noopener noreferrer">Fuente oficial ↗</a>
+                        </div>` : ""}
+                    `;
+                    card.addEventListener("click", (e) => {
+                        if (e.target.closest("a")) return;
+                        map.flyTo({ center: [ev.lon, ev.lat], zoom: 7.5, speed: 1.2 });
+                        marker.togglePopup();
+                    });
+                    eventsContainer.appendChild(card);
+                });
+            }
+
+            // 2. Alerts (matches & anomalies)
+            const alertsContainer = document.getElementById("alerts-list");
+            alertsContainer.innerHTML = "";
+
+            const alerts = allAlerts.filter((item) => {
+                const typeOk = filterType === "all" || item.type === filterType;
+                const sevOk = filterSeverity === "all" || (item.severity || "").toUpperCase() === filterSeverity;
+                return typeOk && sevOk;
+            });
+
+            if (allAlerts.length === 0) {
+                alertsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin alertas ni anomalías activas</strong>
+                        No se detectaron coincidencias con cumbres ni convergencias sin agenda en esta instantánea.
+                        <span class="empty-ts">generated_at: ${escapeHtml(state.generated_at || "N/A")}</span>
+                    </div>
+                `;
+            } else if (alerts.length === 0) {
+                alertsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin resultados para este filtro</strong>
+                        Hay ${allAlerts.length} alerta(s) totales; ajusta el filtro de tipo o severidad.
+                    </div>
+                `;
+            } else {
+                alerts.forEach((item) => {
+                    const sev = (item.severity || "LOW").toUpperCase();
+                    const isMatch = item.type === "summit_match";
+                    const isBackchannel = item.type === "backchannel_alert";
+                    const locationLabel = item.city || `Coords ${formatCoords(item.lat, item.lon)}`;
+                    const titleLabel = item.title || (isBackchannel
+                        ? `Possible Backchannel (${locationLabel})`
+                        : `Convergencia no programada (${locationLabel})`);
+                    const countriesLabel = (item.countries || []).join(", ") || "—";
+                    const icaoList = (item.icao24_list || []).map((c) => `<code>${escapeHtml(c)}</code>`).join(" ");
+                    const typeIcon = isMatch ? "🟢 " : (isBackchannel ? "🕵️ " : "🔴 ");
+                    const typeLabel = isMatch ? "Summit Match" : (isBackchannel ? "Backchannel Alert" : "Anomalía");
+                    const linkLabel = isMatch ? "Agenda ↗" : "Ver noticia ↗";
+
+                    const elWrap = document.createElement("div");
+                    elWrap.className = "marker-alert-wrap";
+                    const el = document.createElement("div");
+                    el.className = `marker-alert ${escapeHtml(item.type)} sev-${escapeHtml(sev)}`;
+                    elWrap.appendChild(el);
+
+                    const popupHtml = `
+                        <strong>${escapeHtml(typeLabel)} · ${escapeHtml(sev)}</strong><br/>
+                        <b>${escapeHtml(titleLabel)}</b><br/>
+                        Aviones: ${escapeHtml(item.aircraft_count)} (${escapeHtml(countriesLabel)})
+                        ${item.hub ? `<br/>Hub neutral: <b>${escapeHtml(item.hub)}</b>` : ""}
+                        ${item.context_reason ? `<br/><span style="color:#ff8fb8;">${escapeHtml(item.context_reason)}</span>` : (item.note ? `<br/><span>${escapeHtml(item.note)}</span>` : "")}
+                    `;
+
+                    const marker = new maplibregl.Marker({ element: elWrap })
+                        .setLngLat([item.lon, item.lat])
+                        .setPopup(new maplibregl.Popup({ offset: 18 }).setHTML(popupHtml))
+                        .addTo(map);
+                    activeMarkers.push(marker);
+
+                    const card = document.createElement("div");
+                    card.className = `card ${escapeHtml(item.type)}`;
+                    card.innerHTML = `
+                        <div class="card-top">
+                            <div class="card-title">${typeIcon}${escapeHtml(titleLabel)}</div>
+                            <span class="badge sev-${escapeHtml(sev)}">${escapeHtml(sev)}</span>
+                        </div>
+                        <div class="card-meta">
+                            ${escapeHtml(locationLabel)} · ${escapeHtml(item.aircraft_count)} aeronave(s)<br/>
+                            Países: ${escapeHtml(countriesLabel)}
+                            ${item.hub ? `<br/><span class="hub-tag">Hub neutral: ${escapeHtml(item.hub)}</span>` : ""}
+                            ${!isBackchannel && item.note ? `<br/>${escapeHtml(item.note)}` : ""}
+                            ${icaoList ? `<br/>ICAO24: ${icaoList}` : ""}
+                        </div>
+                        ${item.context_reason ? `<div class="context-box"><strong>Contexto OSINT:</strong> ${escapeHtml(item.context_reason)}</div>` : ""}
+                        <div class="card-actions">
+                            <button class="btn-copy" type="button">Copy Citation</button>
+                            ${item.source_url ? `<a class="btn-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>` : ""}
+                        </div>
+                    `;
 
                     card.addEventListener("click", (e) => {
-                        if (e.target.classList.contains("btn-copy")) return;
+                        if (e.target.closest(".btn-copy") || e.target.closest("a")) return;
                         map.flyTo({ center: [item.lon, item.lat], zoom: 8.5, speed: 1.2 });
                         marker.togglePopup();
                     });
@@ -446,39 +1253,60 @@
                 });
             }
 
+            // 3. Active Flights
             const flightsContainer = document.getElementById("flights-list");
             flightsContainer.innerHTML = "";
 
-            if (state.active_flights.length === 0) {
-                flightsContainer.innerHTML = `<p class="empty-state">No hay aeronaves en el aire ahora mismo.</p>`;
+            if (flights.length === 0) {
+                flightsContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin aeronaves gubernamentales activas</strong>
+                        El radar no detectó vuelos de la flota rastreada en el aire ni emitiendo ADS-B en este momento.
+                        <span class="empty-ts">generated_at: ${escapeHtml(state.generated_at || "N/A")}</span>
+                        ${!isDemoMode ? `<button type="button" class="btn-demo" id="empty-demo-btn">Probar Modo Demo</button>` : ""}
+                    </div>
+                `;
+                const emptyDemoBtn = document.getElementById("empty-demo-btn");
+                if (emptyDemoBtn) {
+                    emptyDemoBtn.addEventListener("click", toggleDemoMode);
+                }
             } else {
-                state.active_flights.forEach((f) => {
+                flights.forEach((f) => {
                     const isMatched = f.matched_events && f.matched_events.length > 0;
-                    const el = document.createElement("div");
-                    el.className = `marker-plane ${isMatched ? "matched" : ""}`;
+                    const onGround = Boolean(f.on_ground);
+                    const callsign = (f.callsign || "").trim();
+                    const altLabel = onGround ? "En tierra" : `${Number(f.altitude_ft || 0).toLocaleString("es-ES")} ft`;
+                    const hdgLabel = formatHeading(f.track);
 
+                    const el = createPlaneElement(f, isMatched);
                     const popupHtml = `
-            <strong>${f.registration} (${f.country_code})</strong><br/>
-            ${f.aircraft_type}<br/>
-            ${f.operator}<br/>
-            Alt: ${f.altitude_ft} ft · Vel: ${f.speed_kt} kt
-          `;
+                        <strong>${escapeHtml(f.registration)} (${escapeHtml(f.country_code)})</strong>${callsign ? ` · <code>${escapeHtml(callsign)}</code>` : ""}<br/>
+                        ${escapeHtml(f.aircraft_type)}<br/>
+                        ${escapeHtml(f.operator)}<br/>
+                        Estado: ${onGround ? "En tierra" : "En vuelo"}<br/>
+                        Alt: ${escapeHtml(altLabel)} · Vel: ${escapeHtml(f.speed_kt)} kt · HDG: ${escapeHtml(hdgLabel)}
+                    `;
 
                     const marker = new maplibregl.Marker({ element: el })
                         .setLngLat([f.lon, f.lat])
-                        .setPopup(new maplibregl.Popup({ offset: 12 }).setHTML(popupHtml))
+                        .setPopup(new maplibregl.Popup({ offset: 14 }).setHTML(popupHtml))
                         .addTo(map);
                     activeMarkers.push(marker);
 
                     const card = document.createElement("div");
-                    card.className = `card ${isMatched ? "summit_match" : ""}`;
+                    card.className = `card ${isMatched ? "summit_match" : (onGround ? "on-ground" : "")}`;
                     card.innerHTML = `
-            <div class="card-title">${f.registration} · ${f.country}</div>
-            <div class="card-meta">
-              ${f.aircraft_type}<br/>
-              Alt: ${f.altitude_ft} ft | Vel: ${f.speed_kt} kt
-            </div>
-          `;
+                        <div class="card-top">
+                            <div class="card-title">
+                                ${escapeHtml(f.registration)}${callsign ? ` · <code>${escapeHtml(callsign)}</code>` : ""}
+                            </div>
+                            <span class="badge ${onGround ? "ground" : "air"}">${onGround ? "TIERRA" : "VUELO"}</span>
+                        </div>
+                        <div class="card-meta">
+                            ${escapeHtml(f.country)} (${escapeHtml(f.country_code)}) · ${escapeHtml(f.aircraft_type)}<br/>
+                            Alt: ${escapeHtml(altLabel)} | Vel: ${escapeHtml(f.speed_kt)} kt | HDG: ${escapeHtml(hdgLabel)}
+                        </div>
+                    `;
                     card.addEventListener("click", () => {
                         map.flyTo({ center: [f.lon, f.lat], zoom: 9, speed: 1.2 });
                         marker.togglePopup();
@@ -488,24 +1316,64 @@
             }
         }
 
-        async function loadState() {
-            try {
-                const res = await fetch(`${STATE_URL}?t=${Date.now()}`);
-                if (!res.ok) throw new Error("No se pudo leer data/state.json");
-                currentState = await res.json();
-                const filter = document.getElementById("filter-select").value;
-                render(currentState, filter);
-            } catch (err) {
-                document.getElementById("alerts-list").innerHTML =
-                    `<p class="empty-state">Error cargando datos: ${err.message}</p>`;
+        function updateDemoUI() {
+            const btn = document.getElementById("demo-toggle");
+            const banner = document.getElementById("demo-banner");
+            const dot = document.getElementById("status-dot");
+
+            btn.classList.toggle("active", isDemoMode);
+            btn.textContent = isDemoMode ? "Salir de Demo" : "Modo Demo";
+            banner.classList.toggle("visible", isDemoMode);
+            dot.classList.toggle("demo", isDemoMode);
+        }
+
+        function toggleDemoMode() {
+            isDemoMode = !isDemoMode;
+            updateDemoUI();
+            if (isDemoMode) {
+                DEMO_STATE.generated_at = new Date().toISOString();
+                render(DEMO_STATE);
+                map.flyTo({ center: [5.5, 48.3], zoom: 5.0, speed: 1.1 });
+            } else {
+                clearDemoRoutes();
+                if (liveState) {
+                    render(liveState);
+                } else {
+                    loadState();
+                }
             }
         }
 
-        document.getElementById("filter-select").addEventListener("change", (e) => {
-            if (currentState) render(currentState, e.target.value);
-        });
+        async function loadState() {
+            try {
+                const res = await fetch(`${STATE_URL}?t=${Date.now()}`);
+                if (!res.ok) throw new Error(`HTTP ${res.status} al leer data/state.json`);
+                liveState = await res.json();
+                if (!isDemoMode) {
+                    render(liveState);
+                }
+            } catch (err) {
+                document.getElementById("last-updated").textContent = "Error al cargar";
+                document.getElementById("alerts-list").innerHTML = `
+                    <div class="empty-state">
+                        <strong>Error cargando datos en vivo</strong>
+                        ${escapeHtml(err.message)}
+                        <button type="button" class="btn-demo" id="err-demo-btn">Abrir Modo Demo</button>
+                    </div>
+                `;
+                const errBtn = document.getElementById("err-demo-btn");
+                if (errBtn) errBtn.addEventListener("click", toggleDemoMode);
+            }
+        }
 
-        map.on("load", loadState);
+        document.getElementById("filter-type").addEventListener("change", () => render(getActiveState()));
+        document.getElementById("filter-severity").addEventListener("change", () => render(getActiveState()));
+        document.getElementById("demo-toggle").addEventListener("click", toggleDemoMode);
+
+        map.on("load", () => {
+            mapReady = true;
+            loadState();
+        });
     </script>
 </body>
 
