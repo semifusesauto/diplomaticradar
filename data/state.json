@@ -1,32 +1,32 @@
 {
-  "generated_at": "2027-01-02T07:46:32.354654Z",
+  "generated_at": "2027-01-02T08:37:17.316843Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T07:46:32.219377Z",
+    "updated_at": "2027-01-02T08:37:17.184551Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
       "Google News Diplomacy"
     ],
-    "hotspot_count": 18,
+    "hotspot_count": 19,
     "pair_count": 25,
     "top_hotspots": [
       {
-        "country_code": "UA",
-        "score": 199
+        "country_code": "IR",
+        "score": 206
       },
       {
-        "country_code": "IR",
-        "score": 193
+        "country_code": "UA",
+        "score": 190
       },
       {
         "country_code": "RU",
-        "score": 188
+        "score": 185
       },
       {
         "country_code": "IL",
-        "score": 133
+        "score": 136
       },
       {
         "country_code": "US",
@@ -34,38 +34,11 @@
       },
       {
         "country_code": "CN",
-        "score": 18
+        "score": 23
       }
     ]
   },
-  "active_flights": [
-    {
-      "icao24": "33ffaf",
-      "registration": "MM62243",
-      "callsign": "IAM9001",
-      "country": "Italy",
-      "country_code": "IT",
-      "aircraft_type": "Airbus A319CJ",
-      "operator": "Aeronautica Militare (31 Stormo)",
-      "lat": 40.319275,
-      "lon": 12.817322,
-      "altitude_ft": 27000,
-      "on_ground": false,
-      "speed_kt": 499,
-      "track": 170.9,
-      "status": "IN_FLIGHT",
-      "last_seen_at": "2027-01-02T07:46:32.354654Z",
-      "matched_events": [],
-      "trail": [
-        {
-          "lat": 40.31927,
-          "lon": 12.81732,
-          "altitude_ft": 27000,
-          "ts": "2027-01-02T07:46:32.354654Z"
-        }
-      ]
-    }
-  ],
+  "active_flights": [],
   "parked_flights": [],
   "matches_and_anomalies": [],
   "alert_history": [],
