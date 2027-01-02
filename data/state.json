@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T12:29:45.774645Z",
+  "generated_at": "2027-01-02T12:32:05.184916Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T12:29:45.631290Z",
+    "updated_at": "2027-01-02T12:32:05.082962Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
@@ -22,23 +22,23 @@
     "top_hotspots": [
       {
         "country_code": "IR",
-        "score": 384.70000000000005
+        "score": 371.20000000000005
       },
       {
         "country_code": "IL",
-        "score": 247.2
+        "score": 239.7
       },
       {
         "country_code": "RU",
-        "score": 167.49999999999994
+        "score": 165.49999999999994
       },
       {
         "country_code": "UA",
-        "score": 158.29999999999993
+        "score": 153.29999999999993
       },
       {
         "country_code": "US",
-        "score": 126.99999999999999
+        "score": 123.99999999999999
       },
       {
         "country_code": "NATO",
@@ -51,7 +51,7 @@
           "IL",
           "IR"
         ],
-        "score": 233.0,
+        "score": 225.5,
         "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
         "corroboration_count": 0
       },
@@ -60,7 +60,7 @@
           "RU",
           "UA"
         ],
-        "score": 140.09999999999997,
+        "score": 135.09999999999997,
         "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
         "corroboration_count": 0
       },
@@ -69,7 +69,7 @@
           "IR",
           "US"
         ],
-        "score": 89.00000000000001,
+        "score": 83.00000000000001,
         "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
         "corroboration_count": 1
       },

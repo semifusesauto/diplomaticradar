@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:29:45.631290Z",
+  "updated_at": "2027-01-02T12:32:05.082962Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
@@ -314,8 +314,8 @@
     {
       "country_code": "IR",
       "country": "Iran",
-      "mentions": 91,
-      "score": 384.70000000000005,
+      "mentions": 89,
+      "score": 371.20000000000005,
       "corroboration_count": 2,
       "sample_title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
       "sample_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
@@ -323,8 +323,8 @@
     {
       "country_code": "IL",
       "country": "Israel",
-      "mentions": 54,
-      "score": 247.2,
+      "mentions": 53,
+      "score": 239.7,
       "corroboration_count": 0,
       "sample_title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
       "sample_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
@@ -333,7 +333,7 @@
       "country_code": "RU",
       "country": "Russia",
       "mentions": 43,
-      "score": 167.49999999999994,
+      "score": 165.49999999999994,
       "corroboration_count": 0,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
@@ -341,8 +341,8 @@
     {
       "country_code": "UA",
       "country": "Ukraine",
-      "mentions": 42,
-      "score": 158.29999999999993,
+      "mentions": 41,
+      "score": 153.29999999999993,
       "corroboration_count": 1,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
@@ -351,7 +351,7 @@
       "country_code": "US",
       "country": "United States",
       "mentions": 39,
-      "score": 126.99999999999999,
+      "score": 123.99999999999999,
       "corroboration_count": 1,
       "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
@@ -402,6 +402,15 @@
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
+      "country_code": "CN",
+      "country": "China",
+      "mentions": 7,
+      "score": 14.700000000000001,
+      "corroboration_count": 0,
+      "sample_title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "sample_url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss"
+    },
+    {
       "country_code": "LB",
       "country": "Lebanon",
       "mentions": 3,
@@ -427,15 +436,6 @@
       "corroboration_count": 0,
       "sample_title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
       "sample_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5"
-    },
-    {
-      "country_code": "CN",
-      "country": "China",
-      "mentions": 6,
-      "score": 11.700000000000001,
-      "corroboration_count": 0,
-      "sample_title": "Update: China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
-      "sample_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MZzZRTmw4MG43bWY1T2gyLXZWSUx2dTM1dzIxTFBDYzNQSkREb21qckpPRkY4SUs4S1pFdFpQQlJVdDNhS2I2QjUxT1ByZ2g2bE1kaVh1YWp6OHR4THlqc29Wbk1XWXlKWXgwdW42bGczMXFDMjhaWTB5R2Y?oc=5"
     },
     {
       "country_code": "BE",
@@ -498,8 +498,8 @@
         "IL",
         "IR"
       ],
-      "mentions": 48,
-      "score": 233.0,
+      "mentions": 47,
+      "score": 225.5,
       "corroboration_count": 0,
       "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
@@ -510,8 +510,8 @@
         "RU",
         "UA"
       ],
-      "mentions": 32,
-      "score": 140.09999999999997,
+      "mentions": 31,
+      "score": 135.09999999999997,
       "corroboration_count": 0,
       "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
@@ -522,8 +522,8 @@
         "IR",
         "US"
       ],
-      "mentions": 20,
-      "score": 89.00000000000001,
+      "mentions": 19,
+      "score": 83.00000000000001,
       "corroboration_count": 1,
       "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
@@ -934,22 +934,6 @@
       ],
       "keywords": [
         "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-      "published_at": "2027-01-02T12:08:01Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR"
-      ],
-      "keywords": [
-        "escalation"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -1431,22 +1415,6 @@
       "corroboration_count": 0
     },
     {
-      "title": "Trump Says He Wants Victory, Not Talks With Iran - 조선일보",
-      "source": "Google News Diplomatic Voices",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFhTNDJRSlE2U2J1SkdVbzZjOWpnYTJUMXBrOEdhbGd4Sk9rcGwwT21KWno3Rmw0OTZNVFJTX0p3WEdOdVBYcHBVaE40WFYtX3ZWY3RhQ2U0djhFc1VBLXpfNDY5WG1tQmNHcW8yTDA1aFY4ZVM3Vkk3UWJoRjNEdDhaSzI?oc=5",
-      "published_at": "2027-01-02T09:27:49Z",
-      "source_type": "diplomatic_monitoring",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "talks"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
       "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
@@ -1460,6 +1428,38 @@
       ],
       "keywords": [
         "summit"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up - Bloomberg.com",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFBYY1RYVjZPYXFpdHFHM2FQcExTRkt5ZFFUYnBVQ1lhSkQ5S3A4M3daY1Zma2xWdE45cnpFYkljaGdlT045RW81bWdlQnJtbVRjZ0FwZkU1Mkx6QmlBbmlHQ1IyNnhQNm5qUlNtOFFEYUhra25Tb1pTcEdER3Mwd0hNTWlnVGFRaGtCZGowV3dxbWJyejA2YnJQY2lCTEdTWWxJdWlXMzRFdG1NSEplYW9GVlk?oc=5",
+      "published_at": "2027-01-02T07:55:00Z",
+      "source_type": "news",
+      "countries": [
+        "AE",
+        "IR"
+      ],
+      "keywords": [
+        "conflict"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up - Bloomberg.com",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5",
+      "published_at": "2027-01-02T07:26:00Z",
+      "source_type": "news",
+      "countries": [
+        "IN",
+        "IR"
+      ],
+      "keywords": [
+        "conflict"
       ],
       "score": 6.0,
       "corroboration_count": 0
