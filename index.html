@@ -211,6 +211,12 @@
             color: #79c0ff;
         }
 
+        .badge.parked {
+            background: rgba(210, 153, 34, 0.15);
+            color: #e3b341;
+            border: 1px dashed rgba(210, 153, 34, 0.55);
+        }
+
         .filters-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -322,6 +328,12 @@
 
         .card.on-ground {
             border-left-color: #6e7681;
+        }
+
+        .card.parked {
+            border-left-color: var(--accent-amber);
+            border-style: dashed;
+            opacity: 0.88;
         }
 
         .card-top {
@@ -471,6 +483,34 @@
             justify-content: center;
             cursor: pointer;
             filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.85));
+        }
+
+        .marker-parked-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .marker-parked {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: rgba(22, 27, 34, 0.88);
+            border: 1.5px dashed #e3b341;
+            color: #e3b341;
+            font-size: 10px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.85;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+        }
+
+        .marker-parked.matched {
+            border-color: var(--accent-green);
+            color: #56d364;
         }
 
         .marker-event-wrap,
@@ -632,7 +672,8 @@
                 <div class="meta-bar">
                     <span id="last-updated">Cargando...</span>
                     <div class="badges">
-                        <span id="flight-count" class="badge">0 vuelos</span>
+                        <span id="flight-count" class="badge">0 en vivo</span>
+                        <span id="parked-count" class="badge parked">0 parked</span>
                         <span id="event-count" class="badge events">0 eventos</span>
                         <span id="intel-badge" class="badge intel">OSINT: 0</span>
                     </div>
@@ -683,6 +724,13 @@
 
             <section class="panel-section">
                 <div class="panel-section-header">
+                    <h2>Estacionadas (≤ 36h)</h2>
+                </div>
+                <div id="parked-list" class="card-list"></div>
+            </section>
+
+            <section class="panel-section">
+                <div class="panel-section-header">
                     <h2>Sedes y Eventos Activos</h2>
                 </div>
                 <div id="events-list" class="card-list"></div>
@@ -701,7 +749,8 @@
             <div class="map-legend">
                 <div class="legend-item"><span class="legend-dot" style="background:#58a6ff;"></span> Aeronave oficial en vuelo</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#2ea043;"></span> Match con cumbre / evento</div>
-                <div class="legend-item"><span class="legend-dot" style="background:#8b949e;"></span> Aeronave en tierra</div>
+                <div class="legend-item"><span class="legend-dot" style="background:#8b949e;"></span> Aeronave en tierra (en vivo)</div>
+                <div class="legend-item"><span class="legend-dot" style="background:transparent; border:1.5px dashed #e3b341;"></span> Estacionada (PARKED ≤ 36h)</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#ff2d75;"></span> Backchannel (crisis / hub neutral)</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#f85149;"></span> Anomalía (convergencia sin agenda)</div>
                 <div class="legend-item"><span class="legend-dot" style="background:#a371f7; border-radius:1px; transform:rotate(45deg);"></span> Sede / Evento activo</div>
@@ -757,22 +806,6 @@
             ],
             active_flights: [
                 {
-                    icao24: "3b7753",
-                    registration: "F-RARF",
-                    callsign: "CTM0001",
-                    country: "France",
-                    country_code: "FR",
-                    aircraft_type: "Airbus A330-223",
-                    operator: "Republic of France (ET 60)",
-                    lat: 50.901,
-                    lon: 4.484,
-                    altitude_ft: 0,
-                    on_ground: true,
-                    speed_kt: 0,
-                    track: 252,
-                    matched_events: ["nato-hq-brussels-demo"]
-                },
-                {
                     icao24: "3ea12c",
                     registration: "10+01",
                     callsign: "GAF010",
@@ -786,6 +819,8 @@
                     on_ground: false,
                     speed_kt: 318,
                     track: 288,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
                     matched_events: ["nato-hq-brussels-demo"]
                 },
                 {
@@ -802,23 +837,9 @@
                     on_ground: false,
                     speed_kt: 425,
                     track: 114,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
                     matched_events: ["nato-hq-brussels-demo"]
-                },
-                {
-                    icao24: "adfeb7",
-                    registration: "98-0001",
-                    callsign: "SAM412",
-                    country: "United States",
-                    country_code: "US",
-                    aircraft_type: "Boeing C-32A",
-                    operator: "US Air Force (89th AW)",
-                    lat: 46.238,
-                    lon: 6.109,
-                    altitude_ft: 0,
-                    on_ground: true,
-                    speed_kt: 0,
-                    track: 45,
-                    matched_events: []
                 },
                 {
                     icao24: "4bd24b",
@@ -834,6 +855,8 @@
                     on_ground: false,
                     speed_kt: 245,
                     track: 298,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
                     matched_events: []
                 },
                 {
@@ -850,6 +873,8 @@
                     on_ground: false,
                     speed_kt: 302,
                     track: 142,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
                     matched_events: []
                 },
                 {
@@ -866,6 +891,8 @@
                     on_ground: false,
                     speed_kt: 472,
                     track: 48,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
                     matched_events: []
                 },
                 {
@@ -882,6 +909,48 @@
                     on_ground: false,
                     speed_kt: 455,
                     track: 310,
+                    status: "IN_FLIGHT",
+                    last_seen_at: new Date().toISOString(),
+                    matched_events: []
+                }
+            ],
+            parked_flights: [
+                {
+                    icao24: "3b7753",
+                    registration: "F-RARF",
+                    callsign: "",
+                    country: "France",
+                    country_code: "FR",
+                    aircraft_type: "Airbus A330-223",
+                    operator: "Republic of France (ET 60)",
+                    lat: 50.901,
+                    lon: 4.484,
+                    altitude_ft: 0,
+                    on_ground: true,
+                    speed_kt: 0,
+                    track: null,
+                    status: "PARKED",
+                    last_seen_at: new Date(Date.now() - 4.2 * 3600 * 1000).toISOString(),
+                    age_hours: 4.2,
+                    matched_events: ["nato-hq-brussels-demo"]
+                },
+                {
+                    icao24: "adfeb7",
+                    registration: "98-0001",
+                    callsign: "",
+                    country: "United States",
+                    country_code: "US",
+                    aircraft_type: "Boeing C-32A",
+                    operator: "US Air Force (89th AW)",
+                    lat: 46.238,
+                    lon: 6.109,
+                    altitude_ft: 0,
+                    on_ground: true,
+                    speed_kt: 0,
+                    track: null,
+                    status: "PARKED",
+                    last_seen_at: new Date(Date.now() - 6.5 * 3600 * 1000).toISOString(),
+                    age_hours: 6.5,
                     matched_events: []
                 }
             ],
@@ -895,10 +964,11 @@
                     lat: 46.2493,
                     lon: 6.1463,
                     aircraft_count: 3,
+                    parked_count: 1,
                     countries: ["FR", "TR", "US"],
                     icao24_list: ["adfeb7", "4bd24b", "3b770d"],
                     title: "Possible Backchannel — Geneva",
-                    note: "3 official aircraft from 3 countries within 100 km with no public summit in agenda.json",
+                    note: "3 official aircraft from 3 countries within 100 km with no public summit in agenda.json (1 parked)",
                     context_reason: "Active crisis pair (TR–US) in OSINT news feed converging near neutral hub Geneva: \"Regional ceasefire talks intensify between envoys (Demo)\"",
                     context_headline: "Regional ceasefire talks intensify between envoys (Demo)",
                     source_url: "https://www.bbc.com/news/world",
@@ -913,6 +983,7 @@
                     lat: 50.8768,
                     lon: 4.422,
                     aircraft_count: 3,
+                    parked_count: 1,
                     countries: ["DE", "FR", "GB"],
                     icao24_list: ["3b7753", "3ea12c", "43c6f9"],
                     event_id: "nato-hq-brussels-demo",
@@ -926,6 +997,7 @@
                     lat: 44.435,
                     lon: 2.33,
                     aircraft_count: 2,
+                    parked_count: 0,
                     countries: ["ES", "IT"],
                     icao24_list: ["341010", "33fff9"],
                     note: "2 official aircraft from 2 countries within 100 km with no public summit in agenda.json"
@@ -1022,6 +1094,29 @@
             });
         }
 
+        function formatTimeAgo(isoString) {
+            if (!isoString) return "desconocido";
+            const d = new Date(isoString);
+            if (Number.isNaN(d.getTime())) return isoString;
+            const diffSec = Math.max(0, Math.floor((Date.now() - d.getTime()) / 1000));
+            if (diffSec < 90) return "ahora mismo";
+            const mins = Math.floor(diffSec / 60);
+            if (mins < 60) return `hace ${mins} min`;
+            const hrs = Math.floor(mins / 60);
+            const remMins = mins % 60;
+            return remMins > 0 ? `hace ${hrs} h ${remMins} min` : `hace ${hrs} h`;
+        }
+
+        function createParkedElement(flight, isMatched) {
+            const wrap = document.createElement("div");
+            wrap.className = "marker-parked-wrap";
+            const el = document.createElement("div");
+            el.className = `marker-parked ${isMatched ? "matched" : ""}`;
+            el.textContent = "P";
+            wrap.appendChild(el);
+            return wrap;
+        }
+
         function formatCoords(lat, lon) {
             if (typeof lat !== "number" || typeof lon !== "number") return "N/A";
             return `${lat.toFixed(2)}, ${lon.toFixed(2)}`;
@@ -1079,11 +1174,13 @@
             const filterSeverity = document.getElementById("filter-severity").value;
 
             const flights = state.active_flights || [];
+            const parkedFlights = state.parked_flights || [];
             const allAlerts = state.matches_and_anomalies || [];
             const activeEvents = state.active_events || [];
 
             document.getElementById("last-updated").textContent = `Actualizado: ${formatTime(state.generated_at)}`;
-            document.getElementById("flight-count").textContent = `${flights.length} ${flights.length === 1 ? "vuelo" : "vuelos"}`;
+            document.getElementById("flight-count").textContent = `${flights.length} en vivo`;
+            document.getElementById("parked-count").textContent = `${parkedFlights.length} parked`;
             document.getElementById("event-count").textContent = `${activeEvents.length} ${activeEvents.length === 1 ? "evento" : "eventos"}`;
             const intel = state.crisis_summary || {};
             const intelEl = document.getElementById("intel-badge");
@@ -1221,7 +1318,7 @@
                             <span class="badge sev-${escapeHtml(sev)}">${escapeHtml(sev)}</span>
                         </div>
                         <div class="card-meta">
-                            ${escapeHtml(locationLabel)} · ${escapeHtml(item.aircraft_count)} aeronave(s)<br/>
+                            ${escapeHtml(locationLabel)} · ${escapeHtml(item.aircraft_count)} aeronave(s)${item.parked_count ? ` (${escapeHtml(item.parked_count)} parked)` : ""}<br/>
                             Países: ${escapeHtml(countriesLabel)}
                             ${item.hub ? `<br/><span class="hub-tag">Hub neutral: ${escapeHtml(item.hub)}</span>` : ""}
                             ${!isBackchannel && item.note ? `<br/>${escapeHtml(item.note)}` : ""}
@@ -1312,6 +1409,58 @@
                         marker.togglePopup();
                     });
                     flightsContainer.appendChild(card);
+                });
+            }
+
+            // 4. Parked Aircraft (transponder off after landing/approach, <= 36h)
+            const parkedContainer = document.getElementById("parked-list");
+            parkedContainer.innerHTML = "";
+
+            if (parkedFlights.length === 0) {
+                parkedContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin aeronaves estacionadas recientes</strong>
+                        Cuando una aeronave aterrice o apague el transpondedor en tierra/aproximación, permanecerá visible aquí hasta 36 h.
+                    </div>
+                `;
+            } else {
+                parkedFlights.forEach((f) => {
+                    const isMatched = f.matched_events && f.matched_events.length > 0;
+                    const agoLabel = formatTimeAgo(f.last_seen_at);
+                    const el = createParkedElement(f, isMatched);
+
+                    const popupHtml = `
+                        <strong>${escapeHtml(f.registration)} (${escapeHtml(f.country_code)})</strong> · <span style="color:#e3b341;">PARKED</span><br/>
+                        ${escapeHtml(f.aircraft_type)}<br/>
+                        ${escapeHtml(f.operator)}<br/>
+                        Última señal: <b>${escapeHtml(agoLabel)}</b><br/>
+                        (${escapeHtml(formatTime(f.last_seen_at))})<br/>
+                        Alt. final: ${escapeHtml(Number(f.altitude_ft || 0).toLocaleString("es-ES"))} ft
+                    `;
+
+                    const marker = new maplibregl.Marker({ element: el })
+                        .setLngLat([f.lon, f.lat])
+                        .setPopup(new maplibregl.Popup({ offset: 14 }).setHTML(popupHtml))
+                        .addTo(map);
+                    activeMarkers.push(marker);
+
+                    const card = document.createElement("div");
+                    card.className = `card parked ${isMatched ? "summit_match" : ""}`;
+                    card.innerHTML = `
+                        <div class="card-top">
+                            <div class="card-title">${escapeHtml(f.registration)} · ${escapeHtml(f.country_code)}</div>
+                            <span class="badge parked">PARKED</span>
+                        </div>
+                        <div class="card-meta">
+                            ${escapeHtml(f.country)} · ${escapeHtml(f.aircraft_type)}<br/>
+                            Última señal: <b>${escapeHtml(agoLabel)}</b> · Coords: ${escapeHtml(formatCoords(f.lat, f.lon))}
+                        </div>
+                    `;
+                    card.addEventListener("click", () => {
+                        map.flyTo({ center: [f.lon, f.lat], zoom: 9, speed: 1.2 });
+                        marker.togglePopup();
+                    });
+                    parkedContainer.appendChild(card);
                 });
             }
         }

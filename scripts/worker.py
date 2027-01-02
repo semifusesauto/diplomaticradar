@@ -8,12 +8,17 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FLEET_PATH = os.path.join(BASE_DIR, "data", "fleet.json")
 AGENDA_PATH = os.path.join(BASE_DIR, "data", "agenda.json")
 CRISIS_CONTEXT_PATH = os.path.join(BASE_DIR, "data", "crisis_context.json")
+LAST_SEEN_PATH = os.path.join(BASE_DIR, "data", "last_seen.json")
 STATE_PATH = os.path.join(BASE_DIR, "data", "state.json")
 
 # Radios de detección (km)
 EVENT_RADIUS_KM = 150.0        # Proximidad a un evento de agenda.json
 ANOMALY_RADIUS_KM = 100.0      # Convergencia de 2+ países sin evento público
 NEUTRAL_HUB_RADIUS_KM = 65.0   # Proximidad a un hub neutral clásico de mediación
+
+# Persistencia de aeronaves estacionadas (transpondedor apagado tras aterrizar)
+PARKED_MAX_AGE_HOURS = 36.0
+PARKED_APPROACH_ALT_FT = 10000
 
 # Hubs neutrales históricos de diplomacia discreta / backchannels
 NEUTRAL_HUBS = [
@@ -56,6 +61,18 @@ def load_json(path, default=None):
         return default
 
 
+def parse_iso_utc(value):
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
 def fetch_aircraft_positions(icao_list):
     """Consulta ADSB.lol (ODbL 1.0) en lotes de 25 códigos ICAO24."""
     results = []
@@ -77,16 +94,24 @@ def fetch_aircraft_positions(icao_list):
     return results
 
 
-def get_active_events(agenda):
+def get_active_events(agenda, now=None):
     """Filtra los eventos cuya ventana de fechas incluye el momento actual."""
-    now = datetime.now(timezone.utc)
+    now = now or datetime.now(timezone.utc)
     active = []
     for ev in agenda:
-        start = datetime.fromisoformat(ev["date_start"].replace("Z", "+00:00"))
-        end = datetime.fromisoformat(ev["date_end"].replace("Z", "+00:00"))
-        if start <= now <= end:
+        start = parse_iso_utc(ev.get("date_start"))
+        end = parse_iso_utc(ev.get("date_end"))
+        if start and end and start <= now <= end:
             active.append(ev)
     return active
+
+
+def find_matched_event_ids(lat, lon, active_events):
+    return [
+        ev["id"]
+        for ev in active_events
+        if haversine(lat, lon, ev["lat"], ev["lon"]) <= EVENT_RADIUS_KM
+    ]
 
 
 def find_neutral_hub(lat, lon):
@@ -161,8 +186,8 @@ def match_crisis_context(countries, crisis_context, hub=None):
 
 
 def detect_anomalies(flights, crisis_context=None):
-    """Detecta 2+ aeronaves de distintos países a menos de ANOMALY_RADIUS_KM sin evento asociado."""
-    unmatched = [f for f in flights if not f["matched_events"]]
+    """Detecta 2+ aeronaves (en vivo o PARKED) de distintos países a menos de ANOMALY_RADIUS_KM sin evento."""
+    unmatched = [f for f in flights if not f.get("matched_events")]
     alerts = []
     visited = set()
 
@@ -184,17 +209,23 @@ def detect_anomalies(flights, crisis_context=None):
             mid_lon = round(sum(c["lon"] for c in cluster) / len(cluster), 4)
             hub = find_neutral_hub(mid_lat, mid_lon)
             crisis_hit = match_crisis_context(distinct_countries, crisis_context, hub=hub)
+            parked_count = sum(1 for c in cluster if c.get("status") == "PARKED")
+
+            note_parts = (
+                f"{len(cluster)} official aircraft from {len(distinct_countries)} countries "
+                f"within {int(ANOMALY_RADIUS_KM)} km with no public summit in agenda.json"
+            )
+            if parked_count:
+                note_parts += f" ({parked_count} parked)"
 
             alert_base = {
                 "lat": mid_lat,
                 "lon": mid_lon,
                 "aircraft_count": len(cluster),
+                "parked_count": parked_count,
                 "countries": distinct_countries,
                 "icao24_list": [c["icao24"] for c in cluster],
-                "note": (
-                    f"{len(cluster)} official aircraft from {len(distinct_countries)} countries "
-                    f"within {int(ANOMALY_RADIUS_KM)} km with no public summit in agenda.json"
-                ),
+                "note": note_parts,
             }
             if hub:
                 alert_base["city"] = hub["name"]
@@ -228,7 +259,8 @@ def detect_anomalies(flights, crisis_context=None):
                         "title": f"Unscheduled Convergence — {hub['name']} (Neutral Hub)",
                         "context_reason": (
                             f"{len(cluster)} official aircraft from {', '.join(distinct_countries)} "
-                            f"converging at neutral mediation hub {hub['name']} with no public summit in agenda.json."
+                            f"converging at neutral mediation hub {hub['name']} with no public summit in agenda.json"
+                            + (f" ({parked_count} recently parked)." if parked_count else ".")
                         ),
                         "context_headline": None,
                         "source_url": None,
@@ -249,22 +281,103 @@ def detect_anomalies(flights, crisis_context=None):
     return alerts
 
 
+def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, now):
+    """Actualiza el registro de últimas posiciones y devuelve (updated_last_seen, parked_flights)."""
+    updated_last_seen = {}
+    seen_now_icaos = set()
+
+    for f in active_flights:
+        icao = f["icao24"].lower()
+        seen_now_icaos.add(icao)
+        updated_last_seen[icao] = {
+            "icao24": icao,
+            "registration": f["registration"],
+            "country": f["country"],
+            "country_code": f["country_code"],
+            "aircraft_type": f["aircraft_type"],
+            "operator": f["operator"],
+            "lat": f["lat"],
+            "lon": f["lon"],
+            "altitude_ft": f["altitude_ft"],
+            "last_seen_at": f["last_seen_at"],
+            "status": f["status"],
+        }
+
+    parked_flights = []
+    for icao, rec in (prev_last_seen or {}).items():
+        icao_l = icao.lower()
+        if icao_l in seen_now_icaos:
+            continue
+
+        last_dt = parse_iso_utc(rec.get("last_seen_at"))
+        lat = rec.get("lat")
+        lon = rec.get("lon")
+        if last_dt is None or lat is None or lon is None:
+            continue
+
+        age_hours = max(0.0, (now - last_dt).total_seconds() / 3600.0)
+        if age_hours > PARKED_MAX_AGE_HOURS:
+            continue
+
+        prev_status = rec.get("status", "")
+        prev_alt = rec.get("altitude_ft", 0)
+        eligible = (
+            prev_status in ("ON_GROUND", "PARKED")
+            or (isinstance(prev_alt, (int, float)) and prev_alt <= PARKED_APPROACH_ALT_FT)
+        )
+        if not eligible:
+            continue
+
+        parked_record = {
+            "icao24": icao_l,
+            "registration": rec["registration"],
+            "country": rec["country"],
+            "country_code": rec["country_code"],
+            "aircraft_type": rec["aircraft_type"],
+            "operator": rec["operator"],
+            "lat": lat,
+            "lon": lon,
+            "altitude_ft": int(prev_alt) if isinstance(prev_alt, (int, float)) else 0,
+            "last_seen_at": rec["last_seen_at"],
+            "status": "PARKED",
+        }
+        updated_last_seen[icao_l] = parked_record
+
+        matched_event_ids = find_matched_event_ids(lat, lon, active_events)
+        parked_flights.append(
+            {
+                **parked_record,
+                "callsign": "",
+                "on_ground": True,
+                "speed_kt": 0,
+                "track": None,
+                "age_hours": round(age_hours, 2),
+                "matched_events": matched_event_ids,
+            }
+        )
+
+    parked_flights.sort(key=lambda x: x["age_hours"])
+    return updated_last_seen, parked_flights
+
+
 def main():
+    now = datetime.now(timezone.utc)
+    now_iso = now.isoformat().replace("+00:00", "Z")
+
     fleet = load_json(FLEET_PATH, default=[])
     agenda = load_json(AGENDA_PATH, default=[])
     crisis_context = load_json(CRISIS_CONTEXT_PATH, default={}) or {}
+    prev_last_seen = load_json(LAST_SEEN_PATH, default={}) or {}
 
     fleet_map = {item["icao24"].lower(): item for item in fleet}
     icao_list = list(fleet_map.keys())
-    active_events = get_active_events(agenda)
+    active_events = get_active_events(agenda, now=now)
 
     print(f"Consultando {len(icao_list)} aeronaves en ADSB.lol...")
     raw_ac = fetch_aircraft_positions(icao_list)
     print(f"Aeronaves activas detectadas ahora mismo: {len(raw_ac)}")
 
     active_flights = []
-    matches = []
-
     for ac in raw_ac:
         hex_code = ac.get("hex", "").lower()
         lat = ac.get("lat")
@@ -273,40 +386,51 @@ def main():
             continue
 
         meta = fleet_map[hex_code]
-        matched_event_ids = []
-
-        for ev in active_events:
-            dist = haversine(lat, lon, ev["lat"], ev["lon"])
-            if dist <= EVENT_RADIUS_KM:
-                matched_event_ids.append(ev["id"])
+        matched_event_ids = find_matched_event_ids(lat, lon, active_events)
 
         raw_alt = ac.get("alt_baro", 0)
         on_ground = raw_alt == "ground"
         altitude_ft = 0 if on_ground or not isinstance(raw_alt, (int, float)) else int(raw_alt)
+        status = "ON_GROUND" if on_ground else "IN_FLIGHT"
 
-        flight_obj = {
-            "icao24": hex_code,
-            "registration": meta["registration"],
-            "callsign": (ac.get("flight") or "").strip(),
-            "country": meta["country"],
-            "country_code": meta["country_code"],
-            "aircraft_type": meta["aircraft_type"],
-            "operator": meta["operator"],
-            "lat": lat,
-            "lon": lon,
-            "altitude_ft": altitude_ft,
-            "on_ground": on_ground,
-            "speed_kt": round(ac.get("gs", 0) or 0),
-            "track": ac.get("track"),
-            "matched_events": matched_event_ids,
-        }
-        active_flights.append(flight_obj)
+        active_flights.append(
+            {
+                "icao24": hex_code,
+                "registration": meta["registration"],
+                "callsign": (ac.get("flight") or "").strip(),
+                "country": meta["country"],
+                "country_code": meta["country_code"],
+                "aircraft_type": meta["aircraft_type"],
+                "operator": meta["operator"],
+                "lat": lat,
+                "lon": lon,
+                "altitude_ft": altitude_ft,
+                "on_ground": on_ground,
+                "speed_kt": round(ac.get("gs", 0) or 0),
+                "track": ac.get("track"),
+                "status": status,
+                "last_seen_at": now_iso,
+                "matched_events": matched_event_ids,
+            }
+        )
 
-    # Agrupar coincidencias por evento
+    # Memoria de últimas posiciones (<= 36h en tierra / aproximación / despegue -> PARKED)
+    updated_last_seen, parked_flights = update_last_seen_and_parked(
+        prev_last_seen, active_flights, active_events, now
+    )
+
+    with open(LAST_SEEN_PATH, "w", encoding="utf-8") as f:
+        json.dump(updated_last_seen, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    # Cruzar eventos y backchannels considerando tanto vuelos en vivo como PARKED recientes
+    tracked_flights = active_flights + parked_flights
+    matches = []
     for ev in active_events:
-        ev_flights = [f for f in active_flights if ev["id"] in f["matched_events"]]
+        ev_flights = [f for f in tracked_flights if ev["id"] in f.get("matched_events", [])]
         if ev_flights:
             countries = sorted(list({f["country_code"] for f in ev_flights}))
+            parked_count = sum(1 for f in ev_flights if f.get("status") == "PARKED")
             matches.append(
                 {
                     "id": f"match-{ev['id']}",
@@ -316,6 +440,7 @@ def main():
                     "lat": ev["lat"],
                     "lon": ev["lon"],
                     "aircraft_count": len(ev_flights),
+                    "parked_count": parked_count,
                     "countries": countries,
                     "icao24_list": [f["icao24"] for f in ev_flights],
                     "event_id": ev["id"],
@@ -324,7 +449,7 @@ def main():
                 }
             )
 
-    anomalies = detect_anomalies(active_flights, crisis_context=crisis_context)
+    anomalies = detect_anomalies(tracked_flights, crisis_context=crisis_context)
 
     severity_rank = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3}
     all_alerts = sorted(
@@ -344,11 +469,12 @@ def main():
     }
 
     state = {
-        "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        "generated_at": now_iso,
         "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
         "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
         "crisis_summary": crisis_summary,
         "active_flights": active_flights,
+        "parked_flights": parked_flights,
         "matches_and_anomalies": all_alerts,
         "active_events": active_events,
     }
@@ -361,8 +487,8 @@ def main():
     regular_anomalies = len(anomalies) - backchannels
     print(
         f"OK -> Guardado {STATE_PATH} "
-        f"({len(active_flights)} vuelos, {len(matches)} matches, "
-        f"{backchannels} backchannels, {regular_anomalies} anomalías)"
+        f"({len(active_flights)} activos, {len(parked_flights)} parked, "
+        f"{len(matches)} matches, {backchannels} backchannels, {regular_anomalies} anomalías)"
     )
 
 
