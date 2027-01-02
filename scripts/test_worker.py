@@ -8,6 +8,9 @@ import worker
 def run_tests():
     fleet = worker.load_json(worker.FLEET_PATH, default=[])
     assert len(fleet) >= 100, "Se esperaba la flota ampliada en data/fleet.json"
+    assert {"Brussels", "Washington", "Paris", "London"}.issubset(worker.HOST_HUBS)
+    configured_agenda = worker.load_json(worker.AGENDA_PATH, default=[])
+    assert all(event["id"] != "nato-hq-brussels-2027" for event in configured_agenda)
 
     by_cc = {}
     for ac in fleet:
@@ -141,21 +144,32 @@ def run_tests():
         now.isoformat().replace("+00:00", "Z"),
     )
     assert baseline_flight["novel_hub"] is True
-    second_visit_time = now + timedelta(hours=1)
+    repeat_poll_time = now + timedelta(hours=1)
     worker.update_hub_baseline(
         baseline,
         [baseline_flight],
-        second_visit_time,
-        second_visit_time.isoformat().replace("+00:00", "Z"),
+        repeat_poll_time,
+        repeat_poll_time.isoformat().replace("+00:00", "Z"),
     )
     assert baseline_flight["novel_hub"] is True
-    third_visit_time = now + timedelta(hours=2)
+    assert baseline["testicao"]["Geneva"]["count"] == 1
+    second_episode_time = now + timedelta(hours=14)
     worker.update_hub_baseline(
         baseline,
         [baseline_flight],
-        third_visit_time,
-        third_visit_time.isoformat().replace("+00:00", "Z"),
+        second_episode_time,
+        second_episode_time.isoformat().replace("+00:00", "Z"),
     )
+    assert baseline["testicao"]["Geneva"]["count"] == 2
+    assert baseline_flight["novel_hub"] is True
+    third_episode_time = now + timedelta(hours=27)
+    worker.update_hub_baseline(
+        baseline,
+        [baseline_flight],
+        third_episode_time,
+        third_episode_time.isoformat().replace("+00:00", "Z"),
+    )
+    assert baseline["testicao"]["Geneva"]["count"] == 3
     assert baseline_flight["novel_hub"] is False
     expired_baseline = {
         "testicao": {
@@ -195,7 +209,7 @@ def run_tests():
         now,
         now.isoformat().replace("+00:00", "Z"),
     )
-    assert host_baseline["hostvisitor"]["Brussels"]["count"] == 4
+    assert host_baseline["hostvisitor"]["Brussels"]["count"] == 3
     assert host_visit_flight["baseline_hub"] == "Brussels"
     assert host_visit_flight["novel_hub"] is False
     hot_host_visit = worker.detect_unannounced_host_visits(
@@ -408,6 +422,7 @@ def run_tests():
     with tempfile.TemporaryDirectory() as tmp:
         ls_path = os.path.join(tmp, "last_seen.json")
         hist_path = os.path.join(tmp, "history.json")
+        agenda_path = os.path.join(tmp, "agenda.json")
         ctx_path = os.path.join(tmp, "crisis_context.json")
         state_path = os.path.join(tmp, "state.json")
         baseline_path = os.path.join(tmp, "baseline.json")
@@ -507,12 +522,27 @@ def run_tests():
             (hist_path, prev_history),
             (ctx_path, crisis_ctx),
             (state_path, prev_state),
+            (
+                agenda_path,
+                [
+                    {
+                        "id": "test-public-meeting",
+                        "title": "Test public meeting",
+                        "city": "Brussels",
+                        "lat": worker.HOST_HUBS["Brussels"]["lat"],
+                        "lon": worker.HOST_HUBS["Brussels"]["lon"],
+                        "date_start": (now - timedelta(days=1)).isoformat(),
+                        "date_end": (now + timedelta(days=1)).isoformat(),
+                        "source_url": "https://example.com/public-meeting",
+                    }
+                ],
+            ),
         ):
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(payload, f, indent=2)
 
         fake_adsb_data = [
-            # Bruselas (evento activo NATO HQ) -> summit_match (HIGH)
+            # Bruselas (evento público de prueba con fechas) -> summit_match (HIGH)
             {"hex": by_cc["FR"]["icao24"], "flight": "CTM01", "lat": 50.901, "lon": 4.484, "alt_baro": "ground", "gs": 0, "track": 250},
             {"hex": by_cc["DE"]["icao24"], "flight": "GAF01", "lat": 50.895, "lon": 4.479, "alt_baro": 1200, "gs": 140, "track": 270},
             # Ginebra (hub neutral + par TR-US + US PARKED) -> backchannel_alert (CRITICAL)
@@ -525,6 +555,7 @@ def run_tests():
         orig = (
             worker.LAST_SEEN_PATH,
             worker.HISTORY_PATH,
+            worker.AGENDA_PATH,
             worker.CRISIS_CONTEXT_PATH,
             worker.STATE_PATH,
             worker.BASELINE_PATH,
@@ -534,6 +565,7 @@ def run_tests():
         try:
             worker.LAST_SEEN_PATH = ls_path
             worker.HISTORY_PATH = hist_path
+            worker.AGENDA_PATH = agenda_path
             worker.CRISIS_CONTEXT_PATH = ctx_path
             worker.STATE_PATH = state_path
             worker.BASELINE_PATH = baseline_path
@@ -544,6 +576,7 @@ def run_tests():
             (
                 worker.LAST_SEEN_PATH,
                 worker.HISTORY_PATH,
+                worker.AGENDA_PATH,
                 worker.CRISIS_CONTEXT_PATH,
                 worker.STATE_PATH,
                 worker.BASELINE_PATH,

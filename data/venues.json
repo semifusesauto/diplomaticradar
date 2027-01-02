@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "coverage_note": "Coarse public institutional or government-region geofences. Proximity is not evidence that an event occurred or identifies anyone aboard an aircraft.",
+  "venues": [
+    {
+      "name": "Brussels",
+      "venue_type": "institutional_region",
+      "lat": 50.9014,
+      "lon": 4.4844,
+      "radius_km": 100.0,
+      "airports": ["EBBR"],
+      "hosts": ["EU", "NATO", "BE"]
+    },
+    {
+      "name": "Washington",
+      "venue_type": "government_region",
+      "lat": 38.8108,
+      "lon": -76.867,
+      "radius_km": 100.0,
+      "airports": ["KADW", "KIAD"],
+      "hosts": ["US"]
+    },
+    {
+      "name": "Paris",
+      "venue_type": "government_region",
+      "lat": 48.9694,
+      "lon": 2.4414,
+      "radius_km": 100.0,
+      "airports": ["LFPB"],
+      "hosts": ["FR"]
+    },
+    {
+      "name": "London",
+      "venue_type": "government_region",
+      "lat": 51.553,
+      "lon": -0.4182,
+      "radius_km": 100.0,
+      "airports": ["EGWU"],
+      "hosts": ["GB"]
+    }
+  ]
+}

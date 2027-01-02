@@ -8,6 +8,7 @@ import requests
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FLEET_PATH = os.path.join(BASE_DIR, "data", "fleet.json")
 AGENDA_PATH = os.path.join(BASE_DIR, "data", "agenda.json")
+VENUES_PATH = os.path.join(BASE_DIR, "data", "venues.json")
 CRISIS_CONTEXT_PATH = os.path.join(BASE_DIR, "data", "crisis_context.json")
 LAST_SEEN_PATH = os.path.join(BASE_DIR, "data", "last_seen.json")
 HISTORY_PATH = os.path.join(BASE_DIR, "data", "history.json")
@@ -61,6 +62,8 @@ PARKED_MAX_AGE_HOURS = 36.0
 PARKED_APPROACH_ALT_FT = 10000
 TRAIL_MAX_POINTS = 8
 TRAIL_MIN_MOVE_KM = 0.5
+BASELINE_MAX_AGE_DAYS = 90
+BASELINE_VISIT_GAP_HOURS = 12.0
 
 # Historial de alertas
 HISTORY_MAX_DAYS = 30.0
@@ -81,32 +84,6 @@ NEUTRAL_HUBS = [
     {"name": "Singapore", "country_code": "SG", "lat": 1.3521, "lon": 103.8198},
 ]
 
-HOST_HUBS = {
-    "Brussels": {
-        "airports": ["EBBR"],
-        "lat": 50.9014,
-        "lon": 4.4844,
-        "hosts": ["EU", "NATO", "BE"],
-    },
-    "Washington": {
-        "airports": ["KADW", "KIAD"],
-        "lat": 38.8108,
-        "lon": -76.8670,
-        "hosts": ["US"],
-    },
-    "Paris": {
-        "airports": ["LFPB"],
-        "lat": 48.9694,
-        "lon": 2.4414,
-        "hosts": ["FR"],
-    },
-    "London": {
-        "airports": ["EGWU"],
-        "lat": 51.5530,
-        "lon": -0.4182,
-        "hosts": ["GB"],
-    },
-}
 HOST_HUB_RADIUS_KM = 100.0
 EU_COUNTRY_CODES = {
     "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE",
@@ -200,6 +177,54 @@ def load_json(path, default=None):
     except Exception as e:
         print(f"[WARN] No se pudo leer {path}: {e}")
         return default
+
+
+def load_host_venues(path=None):
+    path = path or VENUES_PATH
+    with open(path, "r", encoding="utf-8") as file:
+        catalog = json.load(file)
+    if (
+        not isinstance(catalog, dict)
+        or catalog.get("schema_version") != 1
+        or not isinstance(catalog.get("venues"), list)
+    ):
+        raise ValueError(f"Invalid venue catalog format: {path}")
+
+    venues = {}
+    required = ("name", "venue_type", "lat", "lon", "radius_km", "airports", "hosts")
+    for venue in catalog["venues"]:
+        if not isinstance(venue, dict) or any(key not in venue for key in required):
+            raise ValueError(f"Venue is missing required fields: {path}")
+        if (
+            not isinstance(venue["name"], str)
+            or not venue["name"].strip()
+            or not isinstance(venue["venue_type"], str)
+            or not venue["venue_type"].strip()
+            or not isinstance(venue["lat"], (int, float))
+            or not isinstance(venue["lon"], (int, float))
+            or not math.isfinite(venue["lat"])
+            or not math.isfinite(venue["lon"])
+            or not -90 <= venue["lat"] <= 90
+            or not -180 <= venue["lon"] <= 180
+            or not isinstance(venue["radius_km"], (int, float))
+            or not math.isfinite(venue["radius_km"])
+            or venue["radius_km"] <= 0
+            or not isinstance(venue["airports"], list)
+            or not venue["airports"]
+            or not all(isinstance(code, str) and code for code in venue["airports"])
+            or not isinstance(venue["hosts"], list)
+            or not venue["hosts"]
+            or not all(isinstance(host, str) and host for host in venue["hosts"])
+        ):
+            raise ValueError(f"Venue has invalid fields: {venue.get('name', '<unknown>')}")
+        name = venue["name"].strip()
+        if name in venues:
+            raise ValueError(f"Duplicate venue name in catalog: {name}")
+        venues[name] = {**venue, "name": name}
+    return venues
+
+
+HOST_HUBS = load_host_venues()
 
 
 def parse_iso_utc(value):
@@ -383,7 +408,8 @@ def find_host_hub(lat, lon, approaching_hub=None):
     nearest = None
     for name, hub in HOST_HUBS.items():
         distance = haversine(lat, lon, hub["lat"], hub["lon"])
-        if distance < HOST_HUB_RADIUS_KM and (
+        radius_km = hub.get("radius_km", HOST_HUB_RADIUS_KM)
+        if distance < radius_km and (
             nearest is None or distance < nearest["distance_km"]
         ):
             nearest = {"name": name, **hub, "distance_km": distance}
@@ -393,15 +419,19 @@ def find_host_hub(lat, lon, approaching_hub=None):
 def update_hub_baseline(baseline, flights, now, now_iso):
     baseline = baseline if isinstance(baseline, dict) else {}
 
+    max_age_seconds = BASELINE_MAX_AGE_DAYS * 24 * 60 * 60
+    visit_gap_seconds = BASELINE_VISIT_GAP_HOURS * 60 * 60
     for icao, hubs in list(baseline.items()):
         if not isinstance(hubs, dict):
             del baseline[icao]
             continue
         for hub_name, record in list(hubs.items()):
             last_seen = parse_iso_utc(record.get("last_seen") if isinstance(record, dict) else None)
+            age_seconds = (now - last_seen).total_seconds() if last_seen else None
             if (
-                last_seen is None
-                or (now - last_seen).total_seconds() > 90 * 24 * 60 * 60
+                age_seconds is None
+                or age_seconds < 0
+                or age_seconds > max_age_seconds
             ):
                 del hubs[hub_name]
         if not hubs:
@@ -426,13 +456,18 @@ def update_hub_baseline(baseline, flights, now, now_iso):
         previous = aircraft_baseline.get(hub_name, {})
         previous_seen = parse_iso_utc(previous.get("last_seen"))
         count = previous.get("count", 0)
-        if (
-            previous_seen is None
-            or (now - previous_seen).total_seconds() > 90 * 24 * 60 * 60
-            or not isinstance(count, int)
-        ):
+        elapsed = (now - previous_seen).total_seconds() if previous_seen else None
+        valid_previous = (
+            elapsed is not None
+            and 0 <= elapsed <= max_age_seconds
+            and type(count) is int
+            and count >= 1
+        )
+        if not valid_previous:
             count = 0
-        count += 1
+        same_visit = valid_previous and elapsed <= visit_gap_seconds
+        if not same_visit:
+            count += 1
         aircraft_baseline[hub_name] = {"count": count, "last_seen": now_iso}
         flight["novel_hub"] = count <= 2
         flight["baseline_hub"] = hub_name
@@ -647,10 +682,12 @@ def detect_unannounced_host_visits(flights, crisis_context=None, baseline=None, 
         count = hub_baseline.get("count")
         recent_baseline = bool(
             baseline_seen
-            and 0 <= (now - baseline_seen).total_seconds() <= 90 * 24 * 60 * 60
+            and 0
+            <= (now - baseline_seen).total_seconds()
+            <= BASELINE_MAX_AGE_DAYS * 24 * 60 * 60
         )
         novel_hub = (
-            isinstance(count, int)
+            type(count) is int
             and 1 <= count <= 2
             and recent_baseline
         )

@@ -1,17 +1,5 @@
 [
   {
-    "id": "nato-hq-brussels-2027",
-    "title": "NATO Headquarters — North Atlantic Council (Recurring Hub)",
-    "organization": "NATO",
-    "city": "Brussels",
-    "country_code": "BE",
-    "lat": 50.8768,
-    "lon": 4.422,
-    "date_start": "2027-01-01T00:00:00Z",
-    "date_end": "2027-12-31T23:59:59Z",
-    "source_url": "https://www.nato.int/"
-  },
-  {
     "id": "wef-davos-2027",
     "title": "World Economic Forum Annual Meeting 2027",
     "organization": "World Economic Forum (WEF)",
