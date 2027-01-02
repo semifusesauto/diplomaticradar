@@ -9,8 +9,9 @@ FLEET_PATH = os.path.join(BASE_DIR, "data", "fleet.json")
 AGENDA_PATH = os.path.join(BASE_DIR, "data", "agenda.json")
 STATE_PATH = os.path.join(BASE_DIR, "data", "state.json")
 
-# Radio máximo de coincidencia (km)
-MATCH_RADIUS_KM = 50.0
+# Radios de detección (km)
+EVENT_RADIUS_KM = 150.0      # Proximidad a un evento de agenda.json
+ANOMALY_RADIUS_KM = 100.0    # Convergencia de 2+ países sin evento público
 
 
 def haversine(lat1, lon1, lat2, lon2):
@@ -24,6 +25,7 @@ def haversine(lat1, lon1, lat2, lon2):
         * math.cos(math.radians(lat2))
         * math.sin(dlon / 2) ** 2
     )
+    a = min(1.0, max(0.0, a))
     c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
     return R * c
 
@@ -67,7 +69,7 @@ def get_active_events(agenda):
 
 
 def detect_anomalies(flights):
-    """Detecta 2+ aeronaves de distintos países a menos de 50km sin evento asociado."""
+    """Detecta 2+ aeronaves de distintos países a menos de ANOMALY_RADIUS_KM sin evento asociado."""
     unmatched = [f for f in flights if not f["matched_events"]]
     anomalies = []
     visited = set()
@@ -79,23 +81,30 @@ def detect_anomalies(flights):
         for j, f2 in enumerate(unmatched):
             if i != j and j not in visited:
                 dist = haversine(f1["lat"], f1["lon"], f2["lat"], f2["lon"])
-                if dist <= MATCH_RADIUS_KM:
+                if dist <= ANOMALY_RADIUS_KM:
                     cluster.append(f2)
                     visited.add(j)
 
         distinct_countries = sorted(list({c["country_code"] for c in cluster}))
         if len(distinct_countries) >= 2:
             visited.add(i)
+            mid_lat = round(sum(c["lat"] for c in cluster) / len(cluster), 4)
+            mid_lon = round(sum(c["lon"] for c in cluster) / len(cluster), 4)
+            severity = "HIGH" if len(distinct_countries) >= 3 else "MEDIUM"
             anomalies.append(
                 {
-                    "id": f"anomaly-{int(f1['lat']*100)}-{int(f1['lon']*100)}",
+                    "id": f"anomaly-{int(mid_lat * 100)}-{int(mid_lon * 100)}",
                     "type": "anomaly",
-                    "lat": f1["lat"],
-                    "lon": f1["lon"],
+                    "severity": severity,
+                    "lat": mid_lat,
+                    "lon": mid_lon,
                     "aircraft_count": len(cluster),
                     "countries": distinct_countries,
                     "icao24_list": [c["icao24"] for c in cluster],
-                    "note": "Multiple official aircraft within 50km with no public summit in agenda.json",
+                    "note": (
+                        f"{len(cluster)} official aircraft from {len(distinct_countries)} countries "
+                        f"within {int(ANOMALY_RADIUS_KM)} km with no public summit in agenda.json"
+                    ),
                 }
             )
     return anomalies
@@ -128,20 +137,27 @@ def main():
 
         for ev in active_events:
             dist = haversine(lat, lon, ev["lat"], ev["lon"])
-            if dist <= MATCH_RADIUS_KM:
+            if dist <= EVENT_RADIUS_KM:
                 matched_event_ids.append(ev["id"])
+
+        raw_alt = ac.get("alt_baro", 0)
+        on_ground = raw_alt == "ground"
+        altitude_ft = 0 if on_ground or not isinstance(raw_alt, (int, float)) else int(raw_alt)
 
         flight_obj = {
             "icao24": hex_code,
             "registration": meta["registration"],
+            "callsign": (ac.get("flight") or "").strip(),
             "country": meta["country"],
             "country_code": meta["country_code"],
             "aircraft_type": meta["aircraft_type"],
             "operator": meta["operator"],
             "lat": lat,
             "lon": lon,
-            "altitude_ft": ac.get("alt_baro", 0),
-            "speed_kt": ac.get("gs", 0),
+            "altitude_ft": altitude_ft,
+            "on_ground": on_ground,
+            "speed_kt": round(ac.get("gs", 0) or 0),
+            "track": ac.get("track"),
             "matched_events": matched_event_ids,
         }
         active_flights.append(flight_obj)
@@ -150,15 +166,18 @@ def main():
     for ev in active_events:
         ev_flights = [f for f in active_flights if ev["id"] in f["matched_events"]]
         if ev_flights:
+            countries = sorted(list({f["country_code"] for f in ev_flights}))
             matches.append(
                 {
                     "id": f"match-{ev['id']}",
                     "type": "summit_match",
+                    "severity": "HIGH" if len(countries) >= 2 else "LOW",
                     "city": ev["city"],
                     "lat": ev["lat"],
                     "lon": ev["lon"],
                     "aircraft_count": len(ev_flights),
-                    "countries": sorted(list({f["country_code"] for f in ev_flights})),
+                    "countries": countries,
+                    "icao24_list": [f["icao24"] for f in ev_flights],
                     "event_id": ev["id"],
                     "title": ev["title"],
                     "source_url": ev["source_url"],
@@ -179,7 +198,10 @@ def main():
     with open(STATE_PATH, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=2, ensure_ascii=False)
 
-    print(f"OK -> Guardado {STATE_PATH}")
+    print(
+        f"OK -> Guardado {STATE_PATH} "
+        f"({len(active_flights)} vuelos, {len(matches)} matches, {len(anomalies)} anomalías)"
+    )
 
 
 if __name__ == "__main__":
