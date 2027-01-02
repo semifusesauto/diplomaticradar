@@ -1,9 +1,8 @@
 {
-  "updated_at": "2027-01-02T13:28:48.693482Z",
+  "updated_at": "2027-01-02T13:40:57.727025Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
-    "Google News Diplomacy",
     "Google News Diplomatic Voices",
     "Google News Cuba-US Diplomacy",
     "US State Department Official Statements (Google News RSS)",
@@ -236,14 +235,6 @@
       "title": "Newsroom - OSCE Newsroom",
       "source": "OSCE Official Statements (Google News RSS)",
       "source_type": "official_statement",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTXd4R25RTGdTb1lfMzRaODdhbElWQlhDNmpTeXNKcDdOSGJxcE5aV3BHb2VRTFhyX3pNMTh3ZXFIcWg0ZkZuT1ZVSkptcXYwLXFhSERVOVhIX2k1RHhVUGZOOG83c0Vod0tUYXAzRWhENUxHY05tZlNLN3pqbFdHcUxPZTFsR094RHZabzlrWkJDZw?oc=5",
-      "published_at": "2027-01-01T00:45:34Z",
-      "countries": []
-    },
-    {
-      "title": "Newsroom - OSCE Newsroom",
-      "source": "OSCE Official Statements (Google News RSS)",
-      "source_type": "official_statement",
       "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHMXRuUVVNb3FZVThYU3ctdUdmRFFiZC11TUVOM25QQ2tPTEM2WFY1TlhqR1NLbWpTbzRQVmVRdmNmVERlcFVJRGRSdFJLdXNjei1MTWNRbHh2NEpLNjRlZFlXLUYzaVI0TlBXa1QtUmJrOGloZFRSN090dDQ?oc=5",
       "published_at": "2027-01-01T03:01:33Z",
       "countries": []
@@ -278,6 +269,14 @@
       "source_type": "official_statement",
       "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJOXVLMWtuY0s1UmVEWEw2MlZuWWl1MGVZS1VqbDhOcXl6SVEtaW5EYkVmZkVzcEhvRlNGempHRWNfOXlYLTF4YmxTR2hGcGJBeHZtSXZaUzh5dDE0WS1SQ3FMUnFnakdMZWhLcVpWUFVUeDQ2?oc=5",
       "published_at": "2027-01-02T09:23:32Z",
+      "countries": []
+    },
+    {
+      "title": "Newsroom - OSCE Newsroom",
+      "source": "OSCE Official Statements (Google News RSS)",
+      "source_type": "official_statement",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aOWNoNkpIYzZpZGFsZ1cxZHJnS0ppb1ZVUktERVczWHVhVEdSWGpvSFRzaVlKVnZPMF9McWY4dWpxaWtZbzdBUkVaT0Y5alZjdUZYR1lxcm1MUFpKT0tnUWtpTlVEdHRzVlF4SlRFV0wwNDZ2Qy1YUDJGQnM?oc=5",
+      "published_at": "2027-01-01T08:50:59Z",
       "countries": []
     },
     {
@@ -381,14 +380,14 @@
         "US"
       ],
       "search_since": "1979-01-01",
-      "reported_at": "2026-12-06T08:00:00Z",
-      "title": "Doha Forum lays bare uncertainty over how to end US-Iran war - The Arab Weekly",
+      "reported_at": "2026-11-19T08:00:00Z",
+      "title": "JOINT STATEMENT – AGENDA ITEM 3f– IAEA BOARD OF GOVERNORS MEETING – November 2026 - U.S. Mission to International Organizations in Vienna (.gov)",
       "source": "Historical meeting search: Iran-US relations",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkhoTDZZZGRuc0p6RmRhS1VtZDYybjROZjRzWWEzQjVFUVRQc2RGV2hyOWJBUlZjYXFTV2s4a1FMTmFvUHBOTmpoZWRJckpwdGlkbjRWUnlUbDZnUU1XV3d5Vm1zVjBfcWp4RW5VYVVKb1VJQ1dxdGcxZTR6X3FzOHZ3dFhSMEFERUZF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWJ0NEh5T3JNSU9Wc0dpMVlNRmpmUmxPTkYyM3B2cTRDc3BoN0tKNUdPZ09LWVRxOE5OU0I5TzNsU1VCZGdVYm9SbHVWWXAxRXRWenZJN2pkOHE1TDRQU3BSRjhQb3hIZUlRUkNUSUhTT1Z3MElrbE1uQkF1MHJQVEdGcnVhZ2Z3ZmVVM0k0Ung4TDFiT3hMaU9KVEc1c2tyTVkydXVlMnFtQQ?oc=5",
       "venue_matches": [
-        "Doha"
+        "Vienna"
       ],
-      "meeting_language": false,
+      "meeting_language": true,
       "denial_language": false,
       "evidence_level": "unverified_archive_search_result"
     },
@@ -406,6 +405,23 @@
         "Doha"
       ],
       "meeting_language": true,
+      "denial_language": false,
+      "evidence_level": "unverified_archive_search_result"
+    },
+    {
+      "pair": [
+        "IR",
+        "US"
+      ],
+      "search_since": "1979-01-01",
+      "reported_at": "2026-12-06T08:00:00Z",
+      "title": "Doha Forum lays bare uncertainty over how to end US-Iran war - The Arab Weekly",
+      "source": "Historical meeting search: Iran-US relations",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkhoTDZZZGRuc0p6RmRhS1VtZDYybjROZjRzWWEzQjVFUVRQc2RGV2hyOWJBUlZjYXFTV2s4a1FMTmFvUHBOTmpoZWRJckpwdGlkbjRWUnlUbDZnUU1XV3d5Vm1zVjBfcWp4RW5VYVVKb1VJQ1dxdGcxZTR6X3FzOHZ3dFhSMEFERUZF?oc=5",
+      "venue_matches": [
+        "Doha"
+      ],
+      "meeting_language": false,
       "denial_language": false,
       "evidence_level": "unverified_archive_search_result"
     },
@@ -467,23 +483,6 @@
       ],
       "search_since": "1979-01-01",
       "reported_at": "2026-11-02T08:00:00Z",
-      "title": "Can a New US-Iran Deal Reopen the Strait of Hormuz as Tehran Leaves Doha Talks? - Modern Diplomacy",
-      "source": "Historical meeting search: Iran-US relations",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbC1fZl9LbDRJSF9fUDhZV1d3bVl6YVY1VFhrM3VMalVWeHZTRXlySzdiVVZJNzhOUktSb1poQnlURFdWc0NqQjltcnlBbTNvZTZ3Sy1mMUNMd1pFM20wWDJMWmlJYmxodW05Tkt6RUh3OTVUeTM1YmpqbzhwUjd6MW9oc3gyczlSb3BQSy01SDEyd253Q3BTTnZNRXR0c2pRTkRpY1M5RUY5dHFlaFVFeFlNTFB5TndN?oc=5",
-      "venue_matches": [
-        "Doha"
-      ],
-      "meeting_language": true,
-      "denial_language": false,
-      "evidence_level": "unverified_archive_search_result"
-    },
-    {
-      "pair": [
-        "IR",
-        "US"
-      ],
-      "search_since": "1979-01-01",
-      "reported_at": "2026-11-02T08:00:00Z",
       "title": "Iranians have left Doha talks, draft proposal for US deal being circulated, official says - New York Post",
       "source": "Historical meeting search: Iran-US relations",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZjg0eWRELXREb3U2dC0yZ2VUZkJyMG9UTVBvX2lMUVJSalB5MVJWLXR0cU1ORS1FUGZJcXNEWk9oeTZPYVQ2WlRUMVFBZlJsSWpNRWozZi1NNmxMd2RDVlNEVTVsY1JLSmtmNHpIeXprME9TZXVoamZBRU1YakJVcEFURml3SDlLa25yb1RjS3hZSS1NLTM0aUJnajRwQ2JBdDNCVFJ4cG5kTUhtV0E0TXIzYXBDeUQxNGNOVzlMQnpMUU9BNjlrZw?oc=5",
@@ -500,10 +499,10 @@
         "US"
       ],
       "search_since": "1979-01-01",
-      "reported_at": "2026-11-23T08:00:00Z",
-      "title": "Qatar seeks to revive US-Iran talks as Doha warns against escalation - Middle East Online",
+      "reported_at": "2026-11-02T08:00:00Z",
+      "title": "Can a New US-Iran Deal Reopen the Strait of Hormuz as Tehran Leaves Doha Talks? - Modern Diplomacy",
       "source": "Historical meeting search: Iran-US relations",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOai1mdXRzc3pDUlp3NnZic0lOVW9XYkhDdk1WUXZwUUthT19XeG0xM053THV4Wl9mNXoyRHhRUVRwZ3R1d09HZ1ZDMFRTM3dKbHM3TkM2NmFTWTliTnlRV0VQcF91ZjM5dzEtdFE3QUdVOGxNR3FsY2trOW5YMjgyZTNGYlQ1Y05ULUQtMjlXZVNNLVl2cFVpSUotbUU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbC1fZl9LbDRJSF9fUDhZV1d3bVl6YVY1VFhrM3VMalVWeHZTRXlySzdiVVZJNzhOUktSb1poQnlURFdWc0NqQjltcnlBbTNvZTZ3Sy1mMUNMd1pFM20wWDJMWmlJYmxodW05Tkt6RUh3OTVUeTM1YmpqbzhwUjd6MW9oc3gyczlSb3BQSy01SDEyd253Q3BTTnZNRXR0c2pRTkRpY1M5RUY5dHFlaFVFeFlNTFB5TndN?oc=5",
       "venue_matches": [
         "Doha"
       ],
@@ -686,65 +685,47 @@
     {
       "country_code": "US",
       "country": "United States",
-      "mentions": 158,
-      "score": 441.3,
-      "corroboration_count": 5,
-      "sample_title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-      "sample_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5"
+      "mentions": 127,
+      "score": 300.9999999999997,
+      "corroboration_count": 3,
+      "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
       "country_code": "IR",
       "country": "Iran",
-      "mentions": 94,
-      "score": 394.2,
-      "corroboration_count": 4,
-      "sample_title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-      "sample_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5"
-    },
-    {
-      "country_code": "IL",
-      "country": "Israel",
-      "mentions": 48,
-      "score": 204.0,
-      "corroboration_count": 0,
-      "sample_title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-      "sample_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5"
+      "mentions": 51,
+      "score": 184.89999999999992,
+      "corroboration_count": 2,
+      "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
       "country_code": "CU",
       "country": "Cuba",
-      "mentions": 112,
-      "score": 184.2999999999999,
+      "mentions": 110,
+      "score": 175.79999999999995,
       "corroboration_count": 3,
       "sample_title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
       "sample_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5"
     },
     {
-      "country_code": "RU",
-      "country": "Russia",
-      "mentions": 38,
-      "score": 158.39999999999995,
+      "country_code": "IL",
+      "country": "Israel",
+      "mentions": 24,
+      "score": 100.0,
       "corroboration_count": 0,
-      "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-      "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
-    },
-    {
-      "country_code": "UA",
-      "country": "Ukraine",
-      "mentions": 36,
-      "score": 148.89999999999995,
-      "corroboration_count": 1,
-      "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-      "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
+      "sample_title": "What we know about US and Israel's latest strikes on Iran",
+      "sample_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     {
       "country_code": "NATO",
       "country": "NATO",
-      "mentions": 44,
-      "score": 42.600000000000016,
+      "mentions": 42,
+      "score": 36.00000000000001,
       "corroboration_count": 0,
-      "sample_title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
-      "sample_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5"
+      "sample_title": "The Hague Summit Declaration - North Atlantic Treaty Organization | NATO",
+      "sample_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHBTTkVIQUVXTGVIdG54d0IzbUttMllMb09FSWIxdThVcU5ORFJndHpMeWdkclZfWTRvX1oxcUk0dDNBcEVIMG9uWnFQeEEzYTlSTVFfbFp3OTk4UEo1TmhKT2E4QkltTkhkcGFkSlBvaXJ2ZWhkMGkxTHE0Sm8tU1pEVXN3aThLN1Z6MV9PM0liQlBzYnY1X01tR1gyU0E1MDBoOHducnhSZWVpNmhlTUNQRElMa1U?oc=5"
     },
     {
       "country_code": "QA",
@@ -756,31 +737,40 @@
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
-      "country_code": "TR",
-      "country": "Turkey",
-      "mentions": 7,
-      "score": 30.0,
+      "country_code": "RU",
+      "country": "Russia",
+      "mentions": 12,
+      "score": 26.900000000000002,
       "corroboration_count": 0,
-      "sample_title": "Türkiye rules out border congestion as Iran conflict intensifies | Daily Sabah - Daily Sabah",
-      "sample_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE5ycG5KSE0yalBRNkMxcldpSGt6cUVsX2stdFI3T3hwSGttOUZIay05RnAwM1RBYUFiMi0yX01hczVESXA4SFd6Rk9kZ1pmcXJCMEtEM2Fzb1dhc0hTN3R6Sm9ZSDI5SUZhcmhKclRpQ2hzVXhhZWZOQllwSzluTEEyQTFJVmUtZUxXemZVaHNrVW5fREpxWGhPQlNMQ3ZHYzRkYlp2X0pfRlEtdFZj0gG0AUFVX3lxTFB6bTJ0OXdwc0NaRVJtSE1Ja1pVTnE4NEx2WklhZTBlRGFTd19Rd1hjQ3V2cUxlc3lPTFo4TFlVSjRwZkZ4NlNOMkRQMGI5UUtMMEQ0SFJxTHVLcE42M3p5QWlncUNXQy1Qc1VxOVkwZk56ak5tS2xYMHFkdzZmc3JETWVqZG9DMlYzbzNycDJmVDhwX0s5NmpxMUVuUVlFR2I0MGFRVFpqMmlvRGFoa0ItbTA5dQ?oc=5"
+      "sample_title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "sample_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "country_code": "CN",
+      "country": "China",
+      "mentions": 14,
+      "score": 22.299999999999997,
+      "corroboration_count": 0,
+      "sample_title": "Xinhua News | China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
+      "sample_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQWw1OEI5ZVFGTEVubTVOVVNNSzNsYWxSTEkwZ0NrdDlTbDF5TE1hNkx2NHZlSUZzXzdmb0w3a3F3UXNkSmdCenRQTHV5TXZmeVZLeWJ5bGdyRzVmaXF2WEFrckxXZnB3Zkl2WHZaZFpZMXdaaVFNamZHdzM?oc=5"
     },
     {
       "country_code": "SA",
       "country": "Saudi Arabia",
-      "mentions": 4,
-      "score": 29.0,
+      "mentions": 3,
+      "score": 21.5,
       "corroboration_count": 1,
       "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
-      "country_code": "CN",
-      "country": "China",
-      "mentions": 15,
-      "score": 23.499999999999996,
+      "country_code": "UA",
+      "country": "Ukraine",
+      "mentions": 11,
+      "score": 21.400000000000002,
       "corroboration_count": 0,
-      "sample_title": "Xinhua News | China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
-      "sample_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQWw1OEI5ZVFGTEVubTVOVVNNSzNsYWxSTEkwZ0NrdDlTbDF5TE1hNkx2NHZlSUZzXzdmb0w3a3F3UXNkSmdCenRQTHV5TXZmeVZLeWJ5bGdyRzVmaXF2WEFrckxXZnB3Zkl2WHZaZFpZMXdaaVFNamZHdzM?oc=5"
+      "sample_title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "sample_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
     },
     {
       "country_code": "PK",
@@ -792,31 +782,13 @@
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
-      "country_code": "EU",
-      "country": "European Union",
-      "mentions": 4,
-      "score": 19.5,
+      "country_code": "PS",
+      "country": "Palestine",
+      "mentions": 6,
+      "score": 15.1,
       "corroboration_count": 0,
-      "sample_title": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas - ClashReport",
-      "sample_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVF9TYXRycWppUFdtM3JxOWhRZkdKYVVKUnE2M1d3Zm9nSDVWM1JaRGhuV09LSF9FaGhLR0ktcEsyOWp1NzY4VlBfTnFHdjJLVlg0ZHJPMUkwVkJSd1dvOW1MN21JUWlYOVJtNFI3NnJiQjNGV01pOTdlWTdEZnJ6SmZVdE9oTzBZQUhrRXRqb2RVN3dpNnEzMUp1cWV2LWNYQUx0U1ZsdnBpY05UOS1QM243akRYM2hobThNUlQzbw?oc=5"
-    },
-    {
-      "country_code": "LB",
-      "country": "Lebanon",
-      "mentions": 3,
-      "score": 14.0,
-      "corroboration_count": 0,
-      "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
-      "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
-    },
-    {
-      "country_code": "AE",
-      "country": "UAE",
-      "mentions": 2,
-      "score": 13.5,
-      "corroboration_count": 0,
-      "sample_title": "How fresh attacks on Iran by US and Israel have unfolded",
-      "sample_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+      "sample_title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "sample_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss"
     },
     {
       "country_code": "CA",
@@ -828,40 +800,67 @@
       "sample_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5"
     },
     {
-      "country_code": "BE",
-      "country": "Belgium",
-      "mentions": 4,
-      "score": 10.8,
+      "country_code": "AE",
+      "country": "UAE",
+      "mentions": 1,
+      "score": 7.5,
       "corroboration_count": 0,
-      "sample_title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
-      "sample_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5"
+      "sample_title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "sample_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "country_code": "JP",
-      "country": "Japan",
-      "mentions": 3,
-      "score": 10.2,
+      "country_code": "JO",
+      "country": "Jordan",
+      "mentions": 1,
+      "score": 7.5,
       "corroboration_count": 0,
-      "sample_title": "U.S. and Israel reignite Iran conflict with wave of attacks - The Japan Times",
-      "sample_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5"
+      "sample_title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "sample_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "country_code": "DE",
+      "country": "Germany",
+      "mentions": 2,
+      "score": 6.6,
+      "corroboration_count": 0,
+      "sample_title": "Germany’s Merz holds talks with key ministers on Iran situation - The Times of Israel",
+      "sample_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmVmcENEdzA0al9GdkExMWVLaEg0MEtLY0xlVHlxZ0tnVXg4dFl6Nkd1Z1UzS3ZoWW9zQVBQVEpHdmJBYmdOc3pGYzBndnhFTzdFQ1BIWW03THpnbUtsb29SVmxMOTBWTlZJc2lwZUdCalZNRUYtRENTNHIxWXZiZVR1bERBajdJMWpVVkIxTm94dmtJYWlpRVVfeHlFeHdpTnJKMnE4UGM0UnMx?oc=5"
+    },
+    {
+      "country_code": "LB",
+      "country": "Lebanon",
+      "mentions": 2,
+      "score": 6.0,
+      "corroboration_count": 0,
+      "sample_title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "sample_url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss"
+    },
+    {
+      "country_code": "NL",
+      "country": "Netherlands",
+      "mentions": 3,
+      "score": 5.3999999999999995,
+      "corroboration_count": 0,
+      "sample_title": "Video: Foreign ministry warns Dutch in Iran to be careful as U.S., Israel resume strikes - NL Times",
+      "sample_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9KcGVsRi12UC1DMDVodzZGVTRaYnEyMVJmYTJZYlJRVmlFZ3hYSDBLY3gxV1dlVkFDbmp1OG5wWHFsaUxndjdDUXlVTDlNbkxrSWFuT3RMQkxHaktwNkx1VG9ZOTdGZEFuRXdtLXlMMHRVYVIzcXNiQU5RcFdBSzVlSDctTnVQYXRnZ3Utb2dfQ2ZOMU9HN1NqOHVYeE4zbENjZA?oc=5"
+    },
+    {
+      "country_code": "SY",
+      "country": "Syria",
+      "mentions": 1,
+      "score": 4.0,
+      "corroboration_count": 0,
+      "sample_title": "Why have talks over Russia’s presence on the Syrian coast resumed? - The Syrian Observer",
+      "sample_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1JOSWdqSF85UGM2TFNMS05TbU5aWFJDbWJIRl9MOHdfTnJEYnd6VmRQMWphdS1VdGI2TkRKdXUtT1ZJSFRISUlGRDhYNkVxOU12WHZCV1REZnluZzV5c2xOaGh2RG8yQ1cyckNfNGE3UFBscXFMNlpMSW1hNFctMVNEbGxnSDhkU1ZydkxKUHp3MUtnX2Q2cXptSWZSdHlxX3RVYzUxNA?oc=5"
     },
     {
       "country_code": "FR",
       "country": "France",
-      "mentions": 4,
-      "score": 8.6,
+      "mentions": 3,
+      "score": 3.6,
       "corroboration_count": 0,
-      "sample_title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
-      "sample_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5"
-    },
-    {
-      "country_code": "PS",
-      "country": "Palestine",
-      "mentions": 5,
-      "score": 7.6000000000000005,
-      "corroboration_count": 0,
-      "sample_title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "sample_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      "sample_title": "Cuba’s UN envoy says island has no offensive weapons to attack the US - France 24",
+      "sample_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWldaM01jMXNzVXpvaXZCbVI0YU03NzJtdk9UeDBDN1F0UHhrQjYwcWUzdUZVZXRjbzliRGtPSm5iU1JFQy1WWUkxdHJCa1paRlItUGtRMk5jWVVaYnJXXzZNMmdvSUp2aW9OOG9XaFByQThvV3BmTXU5cWJvY1NrWGlBMkhFdVNiWGVEa2l2N1dSeG1uaEV4akZTQ3VGbUNZNUdkQTFpcGNrTUVKNlJDOW9kM2FaQXpZR0E?oc=5"
     }
   ],
   "active_country_pairs": [
@@ -870,40 +869,22 @@
         "IR",
         "US"
       ],
-      "mentions": 65,
-      "score": 283.99999999999994,
-      "corroboration_count": 4,
-      "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-      "published_at": "2027-01-02T12:45:00Z",
+      "mentions": 39,
+      "score": 155.99999999999997,
+      "corroboration_count": 2,
+      "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
+      "published_at": "2027-01-02T10:43:01Z",
       "countries": [
         "IR",
+        "PK",
+        "QA",
+        "SA",
         "US"
       ],
       "keywords": [
-        "negotiations",
-        "war",
-        "nuclear"
-      ]
-    },
-    {
-      "pair": [
-        "IL",
-        "IR"
-      ],
-      "mentions": 42,
-      "score": 190.5,
-      "corroboration_count": 0,
-      "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
-      "published_at": "2027-01-02T08:27:25Z",
-      "countries": [
-        "IL",
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "war",
+        "mediation",
+        "tensions",
         "conflict"
       ]
     },
@@ -912,8 +893,8 @@
         "CU",
         "US"
       ],
-      "mentions": 87,
-      "score": 148.00000000000003,
+      "mentions": 85,
+      "score": 142.50000000000003,
       "corroboration_count": 1,
       "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5",
@@ -930,91 +911,41 @@
     {
       "pair": [
         "IL",
-        "US"
+        "IR"
       ],
-      "mentions": 30,
-      "score": 133.5,
+      "mentions": 19,
+      "score": 89.5,
       "corroboration_count": 0,
-      "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
-      "published_at": "2027-01-02T08:27:25Z",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T13:36:05Z",
       "countries": [
         "IL",
         "IR",
         "US"
       ],
       "keywords": [
-        "war",
-        "conflict"
+        "nuclear"
       ]
     },
     {
       "pair": [
-        "RU",
-        "UA"
+        "IL",
+        "US"
       ],
-      "mentions": 29,
-      "score": 132.49999999999997,
+      "mentions": 16,
+      "score": 76.5,
       "corroboration_count": 0,
-      "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-      "published_at": "2027-01-02T00:39:00Z",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T13:36:05Z",
       "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire",
-        "truce",
-        "war"
-      ]
-    },
-    {
-      "pair": [
+        "IL",
         "IR",
-        "SA"
-      ],
-      "mentions": 4,
-      "score": 29.0,
-      "corroboration_count": 1,
-      "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
-      "published_at": "2027-01-02T10:43:01Z",
-      "countries": [
-        "IR",
-        "PK",
-        "QA",
-        "SA",
         "US"
       ],
       "keywords": [
-        "mediation",
-        "tensions",
-        "conflict"
-      ]
-    },
-    {
-      "pair": [
-        "SA",
-        "US"
-      ],
-      "mentions": 4,
-      "score": 29.0,
-      "corroboration_count": 1,
-      "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
-      "published_at": "2027-01-02T10:43:01Z",
-      "countries": [
-        "IR",
-        "PK",
-        "QA",
-        "SA",
-        "US"
-      ],
-      "keywords": [
-        "mediation",
-        "tensions",
-        "conflict"
+        "nuclear"
       ]
     },
     {
@@ -1068,48 +999,55 @@
     {
       "pair": [
         "IR",
-        "TR"
+        "SA"
       ],
-      "mentions": 4,
-      "score": 24.0,
-      "corroboration_count": 0,
-      "title": "Türkiye rules out border congestion as Iran conflict intensifies | Daily Sabah - Daily Sabah",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE5ycG5KSE0yalBRNkMxcldpSGt6cUVsX2stdFI3T3hwSGttOUZIay05RnAwM1RBYUFiMi0yX01hczVESXA4SFd6Rk9kZ1pmcXJCMEtEM2Fzb1dhc0hTN3R6Sm9ZSDI5SUZhcmhKclRpQ2hzVXhhZWZOQllwSzluTEEyQTFJVmUtZUxXemZVaHNrVW5fREpxWGhPQlNMQ3ZHYzRkYlp2X0pfRlEtdFZj0gG0AUFVX3lxTFB6bTJ0OXdwc0NaRVJtSE1Ja1pVTnE4NEx2WklhZTBlRGFTd19Rd1hjQ3V2cUxlc3lPTFo4TFlVSjRwZkZ4NlNOMkRQMGI5UUtMMEQ0SFJxTHVLcE42M3p5QWlncUNXQy1Qc1VxOVkwZk56ak5tS2xYMHFkdzZmc3JETWVqZG9DMlYzbzNycDJmVDhwX0s5NmpxMUVuUVlFR2I0MGFRVFpqMmlvRGFoa0ItbTA5dQ?oc=5",
-      "published_at": "2027-01-02T12:47:31Z",
+      "mentions": 3,
+      "score": 21.5,
+      "corroboration_count": 1,
+      "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
+      "published_at": "2027-01-02T10:43:01Z",
       "countries": [
         "IR",
-        "TR"
-      ],
-      "keywords": [
-        "border",
-        "conflict"
-      ]
-    },
-    {
-      "pair": [
-        "CU",
-        "IR"
-      ],
-      "mentions": 7,
-      "score": 23.3,
-      "corroboration_count": 0,
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T03:28:53Z",
-      "countries": [
-        "CU",
-        "IR",
+        "PK",
+        "QA",
+        "SA",
         "US"
       ],
       "keywords": [
-        "war",
-        "military"
+        "mediation",
+        "tensions",
+        "conflict"
       ]
     },
     {
       "pair": [
         "QA",
         "SA"
+      ],
+      "mentions": 3,
+      "score": 21.5,
+      "corroboration_count": 1,
+      "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
+      "published_at": "2027-01-02T10:43:01Z",
+      "countries": [
+        "IR",
+        "PK",
+        "QA",
+        "SA",
+        "US"
+      ],
+      "keywords": [
+        "mediation",
+        "tensions",
+        "conflict"
+      ]
+    },
+    {
+      "pair": [
+        "SA",
+        "US"
       ],
       "mentions": 3,
       "score": 21.5,
@@ -1204,6 +1142,49 @@
     },
     {
       "pair": [
+        "RU",
+        "UA"
+      ],
+      "mentions": 7,
+      "score": 17.5,
+      "corroboration_count": 0,
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:01:22Z",
+      "countries": [
+        "CU",
+        "RU",
+        "UA",
+        "US"
+      ],
+      "keywords": [
+        "invasion",
+        "strike"
+      ]
+    },
+    {
+      "pair": [
+        "CU",
+        "IR"
+      ],
+      "mentions": 6,
+      "score": 17.299999999999997,
+      "corroboration_count": 0,
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T03:28:53Z",
+      "countries": [
+        "CU",
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "war",
+        "military"
+      ]
+    },
+    {
+      "pair": [
         "CN",
         "CU"
       ],
@@ -1219,46 +1200,6 @@
         "US"
       ],
       "keywords": []
-    },
-    {
-      "pair": [
-        "CN",
-        "US"
-      ],
-      "mentions": 11,
-      "score": 14.299999999999997,
-      "corroboration_count": 0,
-      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
-      "published_at": "2027-01-02T12:00:10Z",
-      "countries": [
-        "CN",
-        "CU",
-        "US"
-      ],
-      "keywords": []
-    },
-    {
-      "pair": [
-        "IR",
-        "LB"
-      ],
-      "mentions": 3,
-      "score": 14.0,
-      "corroboration_count": 0,
-      "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
-      "published_at": "2027-01-02T00:51:39Z",
-      "countries": [
-        "IL",
-        "IR",
-        "LB"
-      ],
-      "keywords": [
-        "border",
-        "troops",
-        "conflict"
-      ]
     },
     {
       "pair": [
@@ -1286,89 +1227,42 @@
     },
     {
       "pair": [
-        "AE",
-        "IR"
+        "CN",
+        "US"
       ],
-      "mentions": 2,
-      "score": 13.5,
+      "mentions": 10,
+      "score": 13.099999999999998,
       "corroboration_count": 0,
-      "title": "How fresh attacks on Iran by US and Israel have unfolded",
-      "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T11:15:04Z",
+      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+      "published_at": "2027-01-02T12:00:10Z",
       "countries": [
-        "AE",
+        "CN",
+        "CU",
+        "US"
+      ],
+      "keywords": []
+    },
+    {
+      "pair": [
+        "IL",
+        "PS"
+      ],
+      "mentions": 4,
+      "score": 13.0,
+      "corroboration_count": 0,
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T13:24:32Z",
+      "countries": [
         "IL",
         "IR",
-        "JO",
-        "QA",
-        "SA",
+        "PS",
         "US"
       ],
       "keywords": [
         "missile"
       ]
-    },
-    {
-      "pair": [
-        "TR",
-        "US"
-      ],
-      "mentions": 2,
-      "score": 12.0,
-      "corroboration_count": 0,
-      "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
-      "published_at": "2027-01-02T08:13:23Z",
-      "countries": [
-        "IR",
-        "NATO",
-        "TR",
-        "US"
-      ],
-      "keywords": [
-        "summit"
-      ]
-    },
-    {
-      "pair": [
-        "IL",
-        "LB"
-      ],
-      "mentions": 2,
-      "score": 11.0,
-      "corroboration_count": 0,
-      "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
-      "published_at": "2027-01-02T00:51:39Z",
-      "countries": [
-        "IL",
-        "IR",
-        "LB"
-      ],
-      "keywords": [
-        "border",
-        "troops",
-        "conflict"
-      ]
-    },
-    {
-      "pair": [
-        "BE",
-        "US"
-      ],
-      "mentions": 4,
-      "score": 10.8,
-      "corroboration_count": 0,
-      "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
-      "published_at": "2027-01-02T10:01:09Z",
-      "countries": [
-        "BE",
-        "IL",
-        "IR",
-        "US"
-      ],
-      "keywords": []
     },
     {
       "pair": [
@@ -1392,26 +1286,199 @@
     },
     {
       "pair": [
-        "IL",
-        "JP"
+        "CU",
+        "RU"
       ],
       "mentions": 2,
-      "score": 9.0,
+      "score": 7.6,
       "corroboration_count": 0,
-      "title": "U.S. and Israel reignite Iran conflict with wave of attacks - The Japan Times",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5",
-      "published_at": "2027-01-02T10:44:36Z",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:01:22Z",
       "countries": [
-        "IL",
-        "IR",
-        "JP"
+        "CU",
+        "RU",
+        "UA",
+        "US"
       ],
       "keywords": [
-        "conflict"
+        "invasion",
+        "strike"
+      ]
+    },
+    {
+      "pair": [
+        "RU",
+        "US"
+      ],
+      "mentions": 2,
+      "score": 7.6,
+      "corroboration_count": 0,
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:01:22Z",
+      "countries": [
+        "CU",
+        "RU",
+        "UA",
+        "US"
+      ],
+      "keywords": [
+        "invasion",
+        "strike"
+      ]
+    },
+    {
+      "pair": [
+        "AE",
+        "IL"
+      ],
+      "mentions": 1,
+      "score": 7.5,
+      "corroboration_count": 0,
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:15:04Z",
+      "countries": [
+        "AE",
+        "IL",
+        "IR",
+        "JO",
+        "QA",
+        "SA",
+        "US"
+      ],
+      "keywords": [
+        "missile"
+      ]
+    },
+    {
+      "pair": [
+        "AE",
+        "IR"
+      ],
+      "mentions": 1,
+      "score": 7.5,
+      "corroboration_count": 0,
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:15:04Z",
+      "countries": [
+        "AE",
+        "IL",
+        "IR",
+        "JO",
+        "QA",
+        "SA",
+        "US"
+      ],
+      "keywords": [
+        "missile"
+      ]
+    },
+    {
+      "pair": [
+        "AE",
+        "JO"
+      ],
+      "mentions": 1,
+      "score": 7.5,
+      "corroboration_count": 0,
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:15:04Z",
+      "countries": [
+        "AE",
+        "IL",
+        "IR",
+        "JO",
+        "QA",
+        "SA",
+        "US"
+      ],
+      "keywords": [
+        "missile"
+      ]
+    },
+    {
+      "pair": [
+        "AE",
+        "QA"
+      ],
+      "mentions": 1,
+      "score": 7.5,
+      "corroboration_count": 0,
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "source_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T11:15:04Z",
+      "countries": [
+        "AE",
+        "IL",
+        "IR",
+        "JO",
+        "QA",
+        "SA",
+        "US"
+      ],
+      "keywords": [
+        "missile"
       ]
     }
   ],
   "meeting_candidates": [
+    {
+      "pair": [
+        "CU",
+        "US"
+      ],
+      "hub": "Havana",
+      "country_code": "CU",
+      "lat": 22.9892,
+      "lon": -82.4091,
+      "role": "party_host",
+      "airport": "MUHA",
+      "score": 72,
+      "signal_score": 72,
+      "precedent_score": 0,
+      "archive_score": 0,
+      "confidence": "medium",
+      "signals": [
+        "active_country_pair",
+        "configured_scenario_venue",
+        "diplomatic_language",
+        "mediator_country_mentioned",
+        "venue_mentioned"
+      ],
+      "evidence": [
+        {
+          "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
+          "source": "Google News Cuba-US Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+          "published_at": "2027-01-02T12:00:10Z"
+        },
+        {
+          "title": "New Congress Takes Office Sunday: Can Congress Stop Trump's Wars in Iran and Cuba? - Diplomacy and Law",
+          "source": "Google News Cuba-US Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMFB1NzhDYUtuSmxyUkhLQm93Y0hGWUpzNjFQc2lLNnB5Q2lJdTkzZnVqbW9YX3BNa08zdldodzlHWXZWc3p2T2txMll0d2FBSmZ0RUxWUnlzRUYzcWpzeFYwOGxCSVNycXl0OVlKSnNYY1JRazhfTQ?oc=5",
+          "published_at": "2027-01-02T11:17:57Z"
+        },
+        {
+          "title": "America’s military supremacy is exposing the limits of its power",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+          "published_at": "2027-01-02T11:02:26Z"
+        }
+      ],
+      "historical_evidence": [],
+      "direct_precedent_count": 0,
+      "same_country_precedent_count": 0,
+      "analogous_precedent_count": 0,
+      "archive_hit_count": 0,
+      "history_since": "1959-01-01",
+      "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
+      "last_signal_at": "2027-01-02T12:00:10Z",
+      "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
+    },
     {
       "pair": [
         "IR",
@@ -1423,8 +1490,8 @@
       "lon": 51.6081,
       "role": "mediator",
       "airport": "OTHH",
-      "score": 58,
-      "signal_score": 53,
+      "score": 54,
+      "signal_score": 49,
       "precedent_score": 0,
       "archive_score": 5,
       "confidence": "medium",
@@ -1436,22 +1503,22 @@
       ],
       "evidence": [
         {
-          "title": "US, Israel agreed Iran strikes during talks between Eisenkot and Trump: Govt spokesman - Al Arabiya English",
-          "source": "Google News Diplomatic Voices",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW9DSkhQbzBEUmhYX2x4d0hlZGUzVzl5RTRWVGxUWDNGRFh0YzNJS1RFMWFoblM2Z2k0cDFxemtfSVF5OWFnTTBLLVg2RXR5R1g5NWd5eGZ2cTNna2Y5UzlxNzkzOWdKZ0ZDNmgtVEJhRFppNUd0Z1NkT0E2U1I4Mkpjd1kzRXhxWUV6aUhwaERBanBUYmY3OWphNkwwUzF5RFE0U1dWcW1nRkZSM2xIc1EwaGQ0SGl1YngtS0JLMlBXZlA4SnlBSWQ0TkhPcmpEZkgwdGtsdEV4d9IB3wFBVV95cUxNLXY5UHQtdENacFZ2bzVQU0FsTDkydnVuV2VfMXY1NnhsTjEyRl9oeVlXcXBfZ2xiVFRnZ2NxX1lTQWRIUXFwdTJuX1p4bVZyM1ZMN0dGZzYyZmpSS1N4ZXVUalV5YzdINkNKZlF6NDRGdXVsVTFfTVFpZnNBUTVGTVY0eVY5Y2J1eHdWdnNvZEdkX1poZG1rb1RpSF8tMUEyZ21OUUVCZDZhc2o3Qk04VWQ0b1NNNFNCSG5kWTZvM014Ri15SUlJNEtkX193cWt6RHNkSFEwQjZ1dVE4Znow?oc=5",
-          "published_at": "2027-01-02T12:58:00Z"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T13:36:05Z"
         },
         {
-          "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-          "published_at": "2027-01-02T12:45:00Z"
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published_at": "2027-01-02T13:24:32Z"
         },
         {
-          "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-          "published_at": "2027-01-02T12:43:13Z"
+          "title": "How Trump calculated it was time to launch strikes against Iran again",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+          "published_at": "2027-01-02T13:10:36Z"
         }
       ],
       "historical_evidence": [
@@ -1473,10 +1540,10 @@
         },
         {
           "relation": "archive_search",
-          "title": "Doha working to revive Iran-US talks: PM - Mehr News Agency",
+          "title": "Qatar Says Doha Forum Meeting Includes Iran, Saudi Arabia, Egypt, Turkey, and Pakistan: how 17 outlets framed it - NewsCord",
           "source": "Historical meeting search: Iran-US relations",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOVJDalgtWTViZWFQRWJ2OUVON2I4YVhVTWhOcmpwaWN3QTZUdXB6QmNxd21wR1ZiV0hDcm9uMU1ROWFOMlRmeHBwbVRZWkdyMVZLdnZDZkxQaVFUUmsyU3JyQkxHY3Q4WEVxRkctdXkwN3dZOUkzZFp6VDc4TXprMg?oc=5",
-          "date": "2026-11-24T08:00:00Z",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeF9IazFTcWpEWkNjanp4MGcyS01Pck1XdUJhc3EzejBPSzNOWXptS3VEd2k5LUFDQ3l6Q1dyNm5uQWZUSTBCT2M0TmZha3dWSU85c3ZuMGcyOWw2cGpjVFE5VkY2TEpadUpMLTBvYWVDTlFCTmlHM0ZoZXoxTzdfWTl6UGphQ1ZnNDdhdVdpZjZKY0JSaEY4N2JQM1N1ZDFKZG04MWh3d015VXZ1NWpTMkI0NkpVRDZub3Q5MVFxZzJzdGVHdTVLUHRaTFFyV2ZENDFLelRmMjB5dHlyNm5XQzhyeEFOZlhoZFE?oc=5",
+          "date": "2026-12-06T08:00:00Z",
           "verified": false
         },
         {
@@ -1489,10 +1556,10 @@
         },
         {
           "relation": "archive_search",
-          "title": "Vance, Rezaei eye Iran talks in Doha as Trump meets Qatar PM - Region - World - Ahram Online",
+          "title": "Qatar rejects reports on PM-FM’s remarks as “false and misleading”, says U.S.-Iran talks continue - Doha News",
           "source": "Historical meeting search: Iran-US relations",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uMzZkM2daZWFrTzBabUlkb05EbEdES3Vkdk9RaFBsZkEtZUxnZWVWX3ZjUzhFbmdTak1YTlA2Q3hRUXZkS1hMMHlUVFhRenhTRnlabjl1Tlo?oc=5",
-          "date": "2026-11-09T08:00:00Z",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeENsbWFHUXEwRHNQWEp5Um1LWkJzTHRNM2ZTNV9VUS12ZGw1Z2h3NG16ZVJlOFdNSVZJLTF3YUM1cmhobTJfbDJaNDRiX2IwQjZMdW5BcE5za1NXWC16cHBBY212SkFnNlgtYldsZlFpbUo2RU1yemhpQ0ZXSWY1VXJQT1R2cmRoVTRULUIwb1BLQTJfRUxNYTVPX2Nad2l4X0laZ2VzbTRvWDFxSmhpTkFnZw?oc=5",
+          "date": "2026-11-06T08:00:00Z",
           "verified": false
         }
       ],
@@ -1502,7 +1569,7 @@
       "archive_hit_count": 23,
       "history_since": "1979-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:58:00Z",
+      "last_signal_at": "2027-01-02T13:36:05Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1529,22 +1596,22 @@
       ],
       "evidence": [
         {
-          "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
+          "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
           "source": "Google News Cuba-US Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5",
-          "published_at": "2027-01-02T07:46:38Z"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+          "published_at": "2027-01-02T12:00:10Z"
         },
         {
-          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T06:01:22Z"
+          "title": "New Congress Takes Office Sunday: Can Congress Stop Trump's Wars in Iran and Cuba? - Diplomacy and Law",
+          "source": "Google News Cuba-US Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMFB1NzhDYUtuSmxyUkhLQm93Y0hGWUpzNjFQc2lLNnB5Q2lJdTkzZnVqbW9YX3BNa08zdldodzlHWXZWc3p2T2txMll0d2FBSmZ0RUxWUnlzRUYzcWpzeFYwOGxCSVNycXl0OVlKSnNYY1JRazhfTQ?oc=5",
+          "published_at": "2027-01-02T11:17:57Z"
         },
         {
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T03:28:53Z"
+          "title": "America’s military supremacy is exposing the limits of its power",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+          "published_at": "2027-01-02T11:02:26Z"
         }
       ],
       "historical_evidence": [],
@@ -1554,59 +1621,7 @@
       "archive_hit_count": 0,
       "history_since": "1959-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T07:46:38Z",
-      "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
-    },
-    {
-      "pair": [
-        "CU",
-        "US"
-      ],
-      "hub": "Havana",
-      "country_code": "CU",
-      "lat": 22.9892,
-      "lon": -82.4091,
-      "role": "party_host",
-      "airport": "MUHA",
-      "score": 47,
-      "signal_score": 47,
-      "precedent_score": 0,
-      "archive_score": 0,
-      "confidence": "medium",
-      "signals": [
-        "active_country_pair",
-        "configured_scenario_venue",
-        "diplomatic_language",
-        "mediator_country_mentioned"
-      ],
-      "evidence": [
-        {
-          "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
-          "source": "Google News Cuba-US Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5",
-          "published_at": "2027-01-02T07:46:38Z"
-        },
-        {
-          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T06:01:22Z"
-        },
-        {
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T03:28:53Z"
-        }
-      ],
-      "historical_evidence": [],
-      "direct_precedent_count": 0,
-      "same_country_precedent_count": 0,
-      "analogous_precedent_count": 0,
-      "archive_hit_count": 0,
-      "history_since": "1959-01-01",
-      "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T07:46:38Z",
+      "last_signal_at": "2027-01-02T12:00:10Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1620,10 +1635,10 @@
       "lon": 16.5697,
       "role": "neutral",
       "airport": "LOWW",
-      "score": 40,
-      "signal_score": 38,
+      "score": 39,
+      "signal_score": 34,
       "precedent_score": 0,
-      "archive_score": 2,
+      "archive_score": 5,
       "confidence": "low",
       "signals": [
         "active_country_pair",
@@ -1632,25 +1647,33 @@
       ],
       "evidence": [
         {
-          "title": "US, Israel agreed Iran strikes during talks between Eisenkot and Trump: Govt spokesman - Al Arabiya English",
-          "source": "Google News Diplomatic Voices",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW9DSkhQbzBEUmhYX2x4d0hlZGUzVzl5RTRWVGxUWDNGRFh0YzNJS1RFMWFoblM2Z2k0cDFxemtfSVF5OWFnTTBLLVg2RXR5R1g5NWd5eGZ2cTNna2Y5UzlxNzkzOWdKZ0ZDNmgtVEJhRFppNUd0Z1NkT0E2U1I4Mkpjd1kzRXhxWUV6aUhwaERBanBUYmY3OWphNkwwUzF5RFE0U1dWcW1nRkZSM2xIc1EwaGQ0SGl1YngtS0JLMlBXZlA4SnlBSWQ0TkhPcmpEZkgwdGtsdEV4d9IB3wFBVV95cUxNLXY5UHQtdENacFZ2bzVQU0FsTDkydnVuV2VfMXY1NnhsTjEyRl9oeVlXcXBfZ2xiVFRnZ2NxX1lTQWRIUXFwdTJuX1p4bVZyM1ZMN0dGZzYyZmpSS1N4ZXVUalV5YzdINkNKZlF6NDRGdXVsVTFfTVFpZnNBUTVGTVY0eVY5Y2J1eHdWdnNvZEdkX1poZG1rb1RpSF8tMUEyZ21OUUVCZDZhc2o3Qk04VWQ0b1NNNFNCSG5kWTZvM014Ri15SUlJNEtkX193cWt6RHNkSFEwQjZ1dVE4Znow?oc=5",
-          "published_at": "2027-01-02T12:58:00Z"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T13:36:05Z"
         },
         {
-          "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-          "published_at": "2027-01-02T12:45:00Z"
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published_at": "2027-01-02T13:24:32Z"
         },
         {
-          "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-          "published_at": "2027-01-02T12:43:13Z"
+          "title": "How Trump calculated it was time to launch strikes against Iran again",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+          "published_at": "2027-01-02T13:10:36Z"
         }
       ],
       "historical_evidence": [
+        {
+          "relation": "archive_search",
+          "title": "JOINT STATEMENT – AGENDA ITEM 3f– IAEA BOARD OF GOVERNORS MEETING – November 2026 - U.S. Mission to International Organizations in Vienna (.gov)",
+          "source": "Historical meeting search: Iran-US relations",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWJ0NEh5T3JNSU9Wc0dpMVlNRmpmUmxPTkYyM3B2cTRDc3BoN0tKNUdPZ09LWVRxOE5OU0I5TzNsU1VCZGdVYm9SbHVWWXAxRXRWenZJN2pkOHE1TDRQU3BSRjhQb3hIZUlRUkNUSUhTT1Z3MElrbE1uQkF1MHJQVEdGcnVhZ2Z3ZmVVM0k0Ung4TDFiT3hMaU9KVEc1c2tyTVkydXVlMnFtQQ?oc=5",
+          "date": "2026-11-19T08:00:00Z",
+          "verified": false
+        },
         {
           "relation": "archive_search",
           "title": "US blocks Iran nuclear chief from Vienna meeting - South China Morning Post",
@@ -1666,15 +1689,31 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1EyckdkZXhkclJXNFNmQ21VT3ZoM2RDWHlQQTNkd3VxQ1VqN2hFMU1pemdMTjdCRWhXdzJwNGxCeUJXV3ZtZWR1QVNzTTA5Wm9SbU5neEVpSnBEWGE3b2FkYU0tNWhUdnZMWVlPSWRuLVNfZkxGUWIyMDJ4Rkh5SEZVTkF5RmhwbnZYMkY0Sml1elBWY2ZSWmp3?oc=5",
           "date": "2026-09-14T07:00:00Z",
           "verified": false
+        },
+        {
+          "relation": "archive_search",
+          "title": "Iran nuclear chief blocked by US from Vienna meeting - L'Orient Today",
+          "source": "Historical meeting search: Iran-US relations",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUFdUQ0VEaXZJb3ZtVUw3b1NZLV82MEdtSTZLMUNXS0NJT21LY1lmSDdqdVpreGNtOTZoRmpxV2lXd0lEQjhqMEsweVM1UE9USm00UEdjX0V2Q2JlTjZDb3NKUlVodlZlc3JxQlZxZ0ZGOWJrN3pYSFdYb2dGQjRmRTQ5U3BLZG12TmFYZ1NscGdDUlhKS2xlb05XZC1GbXQ1QkxfRC1VOVg?oc=5",
+          "date": "2026-09-14T07:00:00Z",
+          "verified": false
+        },
+        {
+          "relation": "archive_search",
+          "title": "Iran nuclear chief blocked by US from Vienna meeting: state TV - Arab News PK",
+          "source": "Historical meeting search: Iran-US relations",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0dQU3BQZ1lRaDVoTDA3d3l0ZmQxNFJGd3V2a1JUOFE5cFF1ZndXSXZlSFVTaWVNcFdjSVZSMHROMWVIWDBlbjQ1OW1BZzljRVFyczBqcG1tREFpVE9KNGlJeVdtbkhacXEwREV2WUtQeGRhY2VUNmNQODVmR3M5Mk9VbVJoTWdVNGlodmNJclY5clpPTVltWm9oejMyNDMzUnNGaHNNc1Q?oc=5",
+          "date": "2026-09-14T07:00:00Z",
+          "verified": false
         }
       ],
       "direct_precedent_count": 0,
       "same_country_precedent_count": 0,
       "analogous_precedent_count": 0,
-      "archive_hit_count": 2,
+      "archive_hit_count": 5,
       "history_since": "1979-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:58:00Z",
+      "last_signal_at": "2027-01-02T13:36:05Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1688,10 +1727,10 @@
       "lon": 58.2844,
       "role": "mediator",
       "airport": "OOMS",
-      "score": 40,
-      "signal_score": 38,
+      "score": 35,
+      "signal_score": 34,
       "precedent_score": 0,
-      "archive_score": 2,
+      "archive_score": 1,
       "confidence": "low",
       "signals": [
         "active_country_pair",
@@ -1700,22 +1739,22 @@
       ],
       "evidence": [
         {
-          "title": "US, Israel agreed Iran strikes during talks between Eisenkot and Trump: Govt spokesman - Al Arabiya English",
-          "source": "Google News Diplomatic Voices",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW9DSkhQbzBEUmhYX2x4d0hlZGUzVzl5RTRWVGxUWDNGRFh0YzNJS1RFMWFoblM2Z2k0cDFxemtfSVF5OWFnTTBLLVg2RXR5R1g5NWd5eGZ2cTNna2Y5UzlxNzkzOWdKZ0ZDNmgtVEJhRFppNUd0Z1NkT0E2U1I4Mkpjd1kzRXhxWUV6aUhwaERBanBUYmY3OWphNkwwUzF5RFE0U1dWcW1nRkZSM2xIc1EwaGQ0SGl1YngtS0JLMlBXZlA4SnlBSWQ0TkhPcmpEZkgwdGtsdEV4d9IB3wFBVV95cUxNLXY5UHQtdENacFZ2bzVQU0FsTDkydnVuV2VfMXY1NnhsTjEyRl9oeVlXcXBfZ2xiVFRnZ2NxX1lTQWRIUXFwdTJuX1p4bVZyM1ZMN0dGZzYyZmpSS1N4ZXVUalV5YzdINkNKZlF6NDRGdXVsVTFfTVFpZnNBUTVGTVY0eVY5Y2J1eHdWdnNvZEdkX1poZG1rb1RpSF8tMUEyZ21OUUVCZDZhc2o3Qk04VWQ0b1NNNFNCSG5kWTZvM014Ri15SUlJNEtkX193cWt6RHNkSFEwQjZ1dVE4Znow?oc=5",
-          "published_at": "2027-01-02T12:58:00Z"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T13:36:05Z"
         },
         {
-          "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-          "published_at": "2027-01-02T12:45:00Z"
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published_at": "2027-01-02T13:24:32Z"
         },
         {
-          "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-          "published_at": "2027-01-02T12:43:13Z"
+          "title": "How Trump calculated it was time to launch strikes against Iran again",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+          "published_at": "2027-01-02T13:10:36Z"
         }
       ],
       "historical_evidence": [
@@ -1726,23 +1765,15 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZFZtTWphS29IZmJ6Y1pjUVBqUnFFRGhFdzNlU3BFWjM5aloxT3ZHYnRUREtwMFN3cF90WUVfdW02MjhFRmh4dE01SG5zRGRrQmNldE1xSjVlcFRZRGh4VnNESUNRSTBoUC1rRTBXM3VTVXhlSVpNUUVubGJTbmp5bjdLNGtDQWd5OGNOcVE2cEVxMGpvZVNuVC16UmhyUmwtakZZ0gGoAUFVX3lxTE80RUg0ZTNRVWs0VzFreUJWNVZfVUZsSnJyLU1jYUZlcC1obXprdndZeEg4Ynp3b0RkUVU0YUNWUHE1NHlIMXN4U0ZlNDY5R0dvMlUyVS1xemVwRzR3MXVHc25jb0NINE9IcEJmejIwa1VURktZQU9jVkh6MlpkckhsLVJkVTU3QmVUT1Z3ai0yM1ZvLWZYLWU4X25uRnNzSkV0QVpxTVk0eg?oc=5",
           "date": "2026-09-13T07:00:00Z",
           "verified": false
-        },
-        {
-          "relation": "archive_search",
-          "title": "Iran's FM says Tehran, Muscat \"very close\" to agreement on temporary route in Hormuz Strait - Xinhua",
-          "source": "Historical meeting search: Iran-US relations",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WNUN4SnBkOTJJalZZQ1NEWGluQ1plLXdISUlIcEYtQ3dtZHlKcjc5RkFrVExpTDJpaFBUeHEyd1hKVzVwYmJhb2ZyVWJYMlJncVI4Q1A5QUNIcDV2ZTl5aXBCYnRlV0dqcGNsRjZfZlZIc0VySkhiSVNMank?oc=5",
-          "date": "2026-08-08T07:00:00Z",
-          "verified": false
         }
       ],
       "direct_precedent_count": 0,
       "same_country_precedent_count": 0,
       "analogous_precedent_count": 0,
-      "archive_hit_count": 2,
+      "archive_hit_count": 1,
       "history_since": "1979-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:58:00Z",
+      "last_signal_at": "2027-01-02T13:36:05Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1756,8 +1787,8 @@
       "lon": 6.109,
       "role": "neutral",
       "airport": "LSGG",
-      "score": 38,
-      "signal_score": 38,
+      "score": 34,
+      "signal_score": 34,
       "precedent_score": 0,
       "archive_score": 0,
       "confidence": "low",
@@ -1768,22 +1799,22 @@
       ],
       "evidence": [
         {
-          "title": "US, Israel agreed Iran strikes during talks between Eisenkot and Trump: Govt spokesman - Al Arabiya English",
-          "source": "Google News Diplomatic Voices",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZW9DSkhQbzBEUmhYX2x4d0hlZGUzVzl5RTRWVGxUWDNGRFh0YzNJS1RFMWFoblM2Z2k0cDFxemtfSVF5OWFnTTBLLVg2RXR5R1g5NWd5eGZ2cTNna2Y5UzlxNzkzOWdKZ0ZDNmgtVEJhRFppNUd0Z1NkT0E2U1I4Mkpjd1kzRXhxWUV6aUhwaERBanBUYmY3OWphNkwwUzF5RFE0U1dWcW1nRkZSM2xIc1EwaGQ0SGl1YngtS0JLMlBXZlA4SnlBSWQ0TkhPcmpEZkgwdGtsdEV4d9IB3wFBVV95cUxNLXY5UHQtdENacFZ2bzVQU0FsTDkydnVuV2VfMXY1NnhsTjEyRl9oeVlXcXBfZ2xiVFRnZ2NxX1lTQWRIUXFwdTJuX1p4bVZyM1ZMN0dGZzYyZmpSS1N4ZXVUalV5YzdINkNKZlF6NDRGdXVsVTFfTVFpZnNBUTVGTVY0eVY5Y2J1eHdWdnNvZEdkX1poZG1rb1RpSF8tMUEyZ21OUUVCZDZhc2o3Qk04VWQ0b1NNNFNCSG5kWTZvM014Ri15SUlJNEtkX193cWt6RHNkSFEwQjZ1dVE4Znow?oc=5",
-          "published_at": "2027-01-02T12:58:00Z"
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T13:36:05Z"
         },
         {
-          "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-          "published_at": "2027-01-02T12:45:00Z"
+          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "published_at": "2027-01-02T13:24:32Z"
         },
         {
-          "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-          "published_at": "2027-01-02T12:43:13Z"
+          "title": "How Trump calculated it was time to launch strikes against Iran again",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+          "published_at": "2027-01-02T13:10:36Z"
         }
       ],
       "historical_evidence": [],
@@ -1793,7 +1824,7 @@
       "archive_hit_count": 0,
       "history_since": "1979-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:58:00Z",
+      "last_signal_at": "2027-01-02T13:36:05Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1819,22 +1850,22 @@
       ],
       "evidence": [
         {
-          "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
+          "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
           "source": "Google News Cuba-US Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5",
-          "published_at": "2027-01-02T07:46:38Z"
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+          "published_at": "2027-01-02T12:00:10Z"
         },
         {
-          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T06:01:22Z"
+          "title": "New Congress Takes Office Sunday: Can Congress Stop Trump's Wars in Iran and Cuba? - Diplomacy and Law",
+          "source": "Google News Cuba-US Diplomacy",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMFB1NzhDYUtuSmxyUkhLQm93Y0hGWUpzNjFQc2lLNnB5Q2lJdTkzZnVqbW9YX3BNa08zdldodzlHWXZWc3p2T2txMll0d2FBSmZ0RUxWUnlzRUYzcWpzeFYwOGxCSVNycXl0OVlKSnNYY1JRazhfTQ?oc=5",
+          "published_at": "2027-01-02T11:17:57Z"
         },
         {
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T03:28:53Z"
+          "title": "America’s military supremacy is exposing the limits of its power",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+          "published_at": "2027-01-02T11:02:26Z"
         }
       ],
       "historical_evidence": [],
@@ -1844,7 +1875,7 @@
       "archive_hit_count": 0,
       "history_since": "1959-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T07:46:38Z",
+      "last_signal_at": "2027-01-02T12:00:10Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1869,22 +1900,16 @@
       ],
       "evidence": [
         {
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - New Castle News",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWdYMUlXMjZZYjVyWFlJTmlTa29OZ1lMWG5aM0sxRV90blhPZUxwbE1VV3VHb3RRWExHWWpEWWlaM0diZDRNS3ROaHYtWWRGU2VfZVJJTEVsWjIzMzVsWWF2Wk9Rd3N6d1Y3dFlUQk9ESkZ6WnphaU0tNG9HUG42bnYxeXhsS1drSlBWak5kNnVaQUVSUGZZdFdELURqeHdnRW4tZjNIQlhKSEQ4T09MczVKaldnLXo2MENNRkRsdFA5MEF2ZHJMSnZpMkprZFpMOXZHX3YxVVFqazF6SnFJREIwbEhuVmFrYWlvSTFrWFBIQzN1bHdHajdPZGRMWU5kZDJkTXZwVQ?oc=5",
-          "published_at": "2027-01-02T12:25:07Z"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:01:22Z"
         },
         {
-          "title": "Ukrainian drones hit twelve infiltrating Russian troops per hour during New Year ceasefire - Українська правда",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sazBUTDgxTGFCVklCLW9zRVVnSUo2MUt4QWhBOEt5VGU2c3ppcmp3a1NkVXB3WkF6eG4xZEtSTzh2dEpWdDktTUJxTGxZWFpEdUl6T0M2YkNCWVR5bks0QVE3SlXSAXBBVV95cUxQZ3VhdUhJOGYxai1Wa0tNUGl6eGtTc0ZiS1ZUeEtWSXJBMmplOHktT2VaZ2k0UlJPWC1lX000N0c0UjFTSUs4TURBc0FTYk1ickxGWV9aYUZuYndiaGJKMkdURUhXLUJQbFFKbk8wVHF0?oc=5",
-          "published_at": "2027-01-02T12:11:00Z"
-        },
-        {
-          "title": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends - Kyiv Post",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqS0dkMVBnd1dXbmVkMWdQeENpcnpkb2VUdkNwNHlUd3VGbC04YW9kd3VZUHZwcFk0c0R1dlhqazZmWUU4NHduQ1poTQ?oc=5",
-          "published_at": "2027-01-02T10:57:11Z"
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T20:15:31Z"
         }
       ],
       "historical_evidence": [
@@ -1935,7 +1960,7 @@
       "archive_hit_count": 13,
       "history_since": "2014-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:25:07Z",
+      "last_signal_at": "2027-01-02T06:01:22Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -1960,22 +1985,16 @@
       ],
       "evidence": [
         {
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - New Castle News",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWdYMUlXMjZZYjVyWFlJTmlTa29OZ1lMWG5aM0sxRV90blhPZUxwbE1VV3VHb3RRWExHWWpEWWlaM0diZDRNS3ROaHYtWWRGU2VfZVJJTEVsWjIzMzVsWWF2Wk9Rd3N6d1Y3dFlUQk9ESkZ6WnphaU0tNG9HUG42bnYxeXhsS1drSlBWak5kNnVaQUVSUGZZdFdELURqeHdnRW4tZjNIQlhKSEQ4T09MczVKaldnLXo2MENNRkRsdFA5MEF2ZHJMSnZpMkprZFpMOXZHX3YxVVFqazF6SnFJREIwbEhuVmFrYWlvSTFrWFBIQzN1bHdHajdPZGRMWU5kZDJkTXZwVQ?oc=5",
-          "published_at": "2027-01-02T12:25:07Z"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:01:22Z"
         },
         {
-          "title": "Ukrainian drones hit twelve infiltrating Russian troops per hour during New Year ceasefire - Українська правда",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sazBUTDgxTGFCVklCLW9zRVVnSUo2MUt4QWhBOEt5VGU2c3ppcmp3a1NkVXB3WkF6eG4xZEtSTzh2dEpWdDktTUJxTGxZWFpEdUl6T0M2YkNCWVR5bks0QVE3SlXSAXBBVV95cUxQZ3VhdUhJOGYxai1Wa0tNUGl6eGtTc0ZiS1ZUeEtWSXJBMmplOHktT2VaZ2k0UlJPWC1lX000N0c0UjFTSUs4TURBc0FTYk1ickxGWV9aYUZuYndiaGJKMkdURUhXLUJQbFFKbk8wVHF0?oc=5",
-          "published_at": "2027-01-02T12:11:00Z"
-        },
-        {
-          "title": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends - Kyiv Post",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqS0dkMVBnd1dXbmVkMWdQeENpcnpkb2VUdkNwNHlUd3VGbC04YW9kd3VZUHZwcFk0c0R1dlhqazZmWUU4NHduQ1poTQ?oc=5",
-          "published_at": "2027-01-02T10:57:11Z"
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T20:15:31Z"
         }
       ],
       "historical_evidence": [
@@ -2026,7 +2045,7 @@
       "archive_hit_count": 12,
       "history_since": "2014-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:25:07Z",
+      "last_signal_at": "2027-01-02T06:01:22Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     },
     {
@@ -2051,22 +2070,16 @@
       ],
       "evidence": [
         {
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - New Castle News",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWdYMUlXMjZZYjVyWFlJTmlTa29OZ1lMWG5aM0sxRV90blhPZUxwbE1VV3VHb3RRWExHWWpEWWlaM0diZDRNS3ROaHYtWWRGU2VfZVJJTEVsWjIzMzVsWWF2Wk9Rd3N6d1Y3dFlUQk9ESkZ6WnphaU0tNG9HUG42bnYxeXhsS1drSlBWak5kNnVaQUVSUGZZdFdELURqeHdnRW4tZjNIQlhKSEQ4T09MczVKaldnLXo2MENNRkRsdFA5MEF2ZHJMSnZpMkprZFpMOXZHX3YxVVFqazF6SnFJREIwbEhuVmFrYWlvSTFrWFBIQzN1bHdHajdPZGRMWU5kZDJkTXZwVQ?oc=5",
-          "published_at": "2027-01-02T12:25:07Z"
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:01:22Z"
         },
         {
-          "title": "Ukrainian drones hit twelve infiltrating Russian troops per hour during New Year ceasefire - Українська правда",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sazBUTDgxTGFCVklCLW9zRVVnSUo2MUt4QWhBOEt5VGU2c3ppcmp3a1NkVXB3WkF6eG4xZEtSTzh2dEpWdDktTUJxTGxZWFpEdUl6T0M2YkNCWVR5bks0QVE3SlXSAXBBVV95cUxQZ3VhdUhJOGYxai1Wa0tNUGl6eGtTc0ZiS1ZUeEtWSXJBMmplOHktT2VaZ2k0UlJPWC1lX000N0c0UjFTSUs4TURBc0FTYk1ickxGWV9aYUZuYndiaGJKMkdURUhXLUJQbFFKbk8wVHF0?oc=5",
-          "published_at": "2027-01-02T12:11:00Z"
-        },
-        {
-          "title": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends - Kyiv Post",
-          "source": "Google News Diplomacy",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqS0dkMVBnd1dXbmVkMWdQeENpcnpkb2VUdkNwNHlUd3VGbC04YW9kd3VZUHZwcFk0c0R1dlhqazZmWUU4NHduQ1poTQ?oc=5",
-          "published_at": "2027-01-02T10:57:11Z"
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-31T20:15:31Z"
         }
       ],
       "historical_evidence": [
@@ -2093,29 +2106,11 @@
       "archive_hit_count": 2,
       "history_since": "2014-01-01",
       "history_coverage_note": "Historical RSS results are indexed samples, not an exhaustive archive; only source-linked curated records are treated as verified precedents.",
-      "last_signal_at": "2027-01-02T12:25:07Z",
+      "last_signal_at": "2027-01-02T06:01:22Z",
       "disclaimer": "Heuristic scenario only; this does not confirm that talks are planned."
     }
   ],
   "headlines": [
-    {
-      "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
-      "published_at": "2027-01-02T12:45:00Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "negotiations",
-        "war",
-        "nuclear"
-      ],
-      "score": 15.0,
-      "corroboration_count": 0
-    },
     {
       "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "source": "Google News Diplomatic Voices",
@@ -2138,115 +2133,10 @@
       "corroboration_count": 1
     },
     {
-      "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-      "published_at": "2027-01-02T00:39:00Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire",
-        "truce",
-        "war"
-      ],
-      "score": 11.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Ukrainian drones hit twelve infiltrating Russian troops per hour during New Year ceasefire - Українська правда",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sazBUTDgxTGFCVklCLW9zRVVnSUo2MUt4QWhBOEt5VGU2c3ppcmp3a1NkVXB3WkF6eG4xZEtSTzh2dEpWdDktTUJxTGxZWFpEdUl6T0M2YkNCWVR5bks0QVE3SlXSAXBBVV95cUxQZ3VhdUhJOGYxai1Wa0tNUGl6eGtTc0ZiS1ZUeEtWSXJBMmplOHktT2VaZ2k0UlJPWC1lX000N0c0UjFTSUs4TURBc0FTYk1ickxGWV9aYUZuYndiaGJKMkdURUhXLUJQbFFKbk8wVHF0?oc=5",
-      "published_at": "2027-01-02T12:11:00Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire",
-        "troops"
-      ],
-      "score": 10.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
-      "published_at": "2027-01-02T08:27:25Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "war",
-        "conflict"
-      ],
-      "score": 10.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Türkiye rules out border congestion as Iran conflict intensifies | Daily Sabah - Daily Sabah",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE5ycG5KSE0yalBRNkMxcldpSGt6cUVsX2stdFI3T3hwSGttOUZIay05RnAwM1RBYUFiMi0yX01hczVESXA4SFd6Rk9kZ1pmcXJCMEtEM2Fzb1dhc0hTN3R6Sm9ZSDI5SUZhcmhKclRpQ2hzVXhhZWZOQllwSzluTEEyQTFJVmUtZUxXemZVaHNrVW5fREpxWGhPQlNMQ3ZHYzRkYlp2X0pfRlEtdFZj0gG0AUFVX3lxTFB6bTJ0OXdwc0NaRVJtSE1Ja1pVTnE4NEx2WklhZTBlRGFTd19Rd1hjQ3V2cUxlc3lPTFo4TFlVSjRwZkZ4NlNOMkRQMGI5UUtMMEQ0SFJxTHVLcE42M3p5QWlncUNXQy1Qc1VxOVkwZk56ak5tS2xYMHFkdzZmc3JETWVqZG9DMlYzbzNycDJmVDhwX0s5NmpxMUVuUVlFR2I0MGFRVFpqMmlvRGFoa0ItbTA5dQ?oc=5",
-      "published_at": "2027-01-02T12:47:31Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "TR"
-      ],
-      "keywords": [
-        "border",
-        "conflict"
-      ],
-      "score": 9.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
-      "published_at": "2027-01-02T00:51:39Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR",
-        "LB"
-      ],
-      "keywords": [
-        "border",
-        "troops",
-        "conflict"
-      ],
-      "score": 8.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "published_at": "2027-01-02T12:32:39Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "war"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T12:31:31Z",
+      "published_at": "2027-01-02T13:36:05Z",
       "source_type": "news",
       "countries": [
         "IL",
@@ -2260,17 +2150,19 @@
       "corroboration_count": 0
     },
     {
-      "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - New Castle News",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWdYMUlXMjZZYjVyWFlJTmlTa29OZ1lMWG5aM0sxRV90blhPZUxwbE1VV3VHb3RRWExHWWpEWWlaM0diZDRNS3ROaHYtWWRGU2VfZVJJTEVsWjIzMzVsWWF2Wk9Rd3N6d1Y3dFlUQk9ESkZ6WnphaU0tNG9HUG42bnYxeXhsS1drSlBWak5kNnVaQUVSUGZZdFdELURqeHdnRW4tZjNIQlhKSEQ4T09MczVKaldnLXo2MENNRkRsdFA5MEF2ZHJMSnZpMkprZFpMOXZHX3YxVVFqazF6SnFJREIwbEhuVmFrYWlvSTFrWFBIQzN1bHdHajdPZGRMWU5kZDJkTXZwVQ?oc=5",
-      "published_at": "2027-01-02T12:25:07Z",
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "published_at": "2027-01-02T13:24:32Z",
       "source_type": "news",
       "countries": [
-        "RU",
-        "UA"
+        "IL",
+        "IR",
+        "PS",
+        "US"
       ],
       "keywords": [
-        "ceasefire"
+        "missile"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -2314,71 +2206,6 @@
       "corroboration_count": 0
     },
     {
-      "title": "Saudi Arabia calls for return to diplomacy amid US-Iran escalation - Anadolu Ajansı",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1o5dGl2SGk4U3d2MnpnYnFFajVZYXcydDNTRXJnZ2x2OGoxWk92aWQ2UXJIOVBRNmpsRVAxdGtBUFVZY3lwbGM5TW5oMjdXcXpQMWdpbkRSLTNkdzEwTE9aLUttZmdWRGpHZ2w3RmoxV3ptcHZOd3I4bUpacnZzRlZBamxqelFWVTYzcF9lUHkxZXR4aDdqdTFCM2U5MlMyYmNvYjFPQUNySnBzbXoyOQ?oc=5",
-      "published_at": "2027-01-02T11:09:41Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "SA",
-        "US"
-      ],
-      "keywords": [
-        "escalation"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends - Kyiv Post",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqS0dkMVBnd1dXbmVkMWdQeENpcnpkb2VUdkNwNHlUd3VGbC04YW9kd3VZUHZwcFk0c0R1dlhqazZmWUU4NHduQ1poTQ?oc=5",
-      "published_at": "2027-01-02T10:57:11Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Russia resumes strikes on Ukraine as New Year’s ceasefire expires - TVP World",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnp4ZnQ2VnkzUzdkR2FJNFJ6SFYyUTBGSlp6NzVxT0FRQlg5V2pIdWk1V3dwa0tCYUVGUTMxVE1uMktkcWg1ZnNlc2Z3UFlVYUl3TS1uVGpZbDNzMmlJWTJuVXRDX0tuY2c5a2RmYUNodWRYWTFBZXF0bG1qWW5vWVphR01UQ1BjSk4w?oc=5",
-      "published_at": "2027-01-02T10:49:00Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas - ClashReport",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVF9TYXRycWppUFdtM3JxOWhRZkdKYVVKUnE2M1d3Zm9nSDVWM1JaRGhuV09LSF9FaGhLR0ktcEsyOWp1NzY4VlBfTnFHdjJLVlg0ZHJPMUkwVkJSd1dvOW1MN21JUWlYOVJtNFI3NnJiQjNGV01pOTdlWTdEZnJ6SmZVdE9oTzBZQUhrRXRqb2RVN3dpNnEzMUp1cWV2LWNYQUx0U1ZsdnBpY05UOS1QM243akRYM2hobThNUlQzbw?oc=5",
-      "published_at": "2027-01-02T10:35:00Z",
-      "source_type": "news",
-      "countries": [
-        "EU",
-        "RU"
-      ],
-      "keywords": [
-        "sanctions"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
       "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
@@ -2390,70 +2217,6 @@
       ],
       "keywords": [
         "nuclear"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire - The Kyiv Independent",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzRnUnU0ZGUxaTUySnJlaThxRDNrbmg4Y0xvNi1CWTVmMzV1emVHWEVURzhFaDkwM2dGMnV2WDVkSWxOdnZ6WkV4RFBlckYtQzZPbTluazZnc2dWdFN0YXVteVZSblRuVWxhNzAtOWpnWUw4bkFSWDVLNm1pUFczT2JRbXZoYXI4bmREeUdUbmtqZDZLblNTVS1iVDNuODJsS05yb0Rvb1JFY1NvV1NfUW5n?oc=5",
-      "published_at": "2027-01-02T08:38:34Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Russian attacks killed six in Ukraine during New Year ceasefire - commonspace.eu",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDJNSlZVa1d3dDhXeVlBdHVvcjFaUDVGb0p6ZzFlSHdEdElEWHZweGtZUWMwcF9YMVFJSnF6cXB3eUY5ZzEzRDViRi1YVHVEbV9FU240anpVMy1Vek1Id1lFWXhrS3FjQ3FaTGdHYkJMM3dMUjdpTHUydlp2aDFLYkF6a1RXcjhDRGNxWXpaWElaZkd2cDFJ?oc=5",
-      "published_at": "2027-01-02T08:36:00Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire - Euronews.com",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1dVRUlOOHhPYlVkOGtYdFRMazJManZtVU4tNmQyVHFCWWxzb2FRZHZFMC1Ud3dHMEllS0J1OWNwanByS3MtSkdFakJNNDkycWg1eElTLXo0QkpqYV9wcjJGMUdPaFBnWE1kWjhHRUVoNWQ0SnhWTUxTRlZNc3kwQ2ZSNWktMS13WFFVV3pGbGlqVGp5RGl1OHNhWUZIelN1NEE?oc=5",
-      "published_at": "2027-01-02T08:18:11Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Video. Ukraine says Russian attacks killed 16 during New Year ceasefire - Euronews.com",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUUZwU3k1Wkc3R1RBVno2ZkFVbzBxSkxRSm5RV1VIbE55aWVpdXdFZWFNaEhUUGl2SzRjWGVQaUs5ZVJnRHpNRFg4SjhLRUEzYks3TXpkMWdpWXE5VTZzZk9ESnRGUmxBWEtxelBrbFA4Qko5czZvbTI5ajlhbmRNTGE1VFhvdC12WDVLLVl0T3BZN1hPeE9jMGhWSGFVWFc3b1J1V0RqN3JhUQ?oc=5",
-      "published_at": "2027-01-02T08:18:11Z",
-      "source_type": "news",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -2506,8 +2269,8 @@
         "missile",
         "drone"
       ],
-      "score": 7.5,
-      "corroboration_count": 1
+      "score": 7.0,
+      "corroboration_count": 0
     },
     {
       "title": "Kazakhstan Offers to Host US-Iran Peace Talks - Caspian Post",
@@ -2546,24 +2309,6 @@
       "corroboration_count": 0
     },
     {
-      "title": "US, Israel launch Iran airstrikes in major escalation of conflict - Nikkei Asia",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5",
-      "published_at": "2027-01-02T00:02:00Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "escalation",
-        "conflict"
-      ],
-      "score": 7.0,
-      "corroboration_count": 0
-    },
-    {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
@@ -2577,22 +2322,6 @@
       "keywords": [
         "war",
         "military"
-      ],
-      "score": 6.5,
-      "corroboration_count": 1
-    },
-    {
-      "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
-      "published_at": "2027-01-01T22:03:58Z",
-      "source_type": "news",
-      "countries": [
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire",
-        "missile"
       ],
       "score": 6.5,
       "corroboration_count": 1
@@ -2615,56 +2344,6 @@
       "corroboration_count": 0
     },
     {
-      "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites - Bloomberg",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
-      "published_at": "2027-01-02T12:43:13Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "conflict"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Türkiye offers to revive Iran diplomacy as US-Israeli strikes fuel regional tensions - Türkiye Today",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFpESWtsLVJleHBxbXVUcFZmWFRRMUR6Y3pqMDdkcjRaVUVhc3M4N2hiNm5vQXFldENHU1NIWE81S1lNMGtUMDJxNWdBNzc1ZEtrbEhyamZRSFBVYUZmeV94eTBzYUxrYWItWDNMS1pfTGJ6NDZ1VjVOd0dmSUtmRFBaTWhfd3ZuODdxNTdQTEtRU0x3c2syVUtDRVhsSTlnaWZWTjFGTTlwSUZUdVZFd1JfelA4MnpIYk90OVZ2Mm5SMjE5Z2RV?oc=5",
-      "published_at": "2027-01-02T12:20:00Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR",
-        "TR",
-        "US"
-      ],
-      "keywords": [
-        "tensions"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Iran conflict could backfire on US in the long run, expert warns - CGTN",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlVOWF95dFFuRkpJS2ZRLWp2U2lFOHY3bDdQckJXRUxMS01RRnFYNTFTdmRZd0dSdnZRa3RnRXVhcm1BQ015UDc0ajlvajh3elRYNndzbF9uT1Nwc1AtQUZBUXNSeTJ3QlA1VjRLTmJIRGg3VURPazdBdmRMMGNCREdRQWlJSFZVMV9Kdk5QSU1kOG1GV3dmb0thNGcyUC02VGhzTlBCanlvb2lZdnNNa3JFdHJkQVBOXzN5MA?oc=5",
-      "published_at": "2027-01-02T11:43:38Z",
-      "source_type": "news",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "conflict"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
       "title": "Iran’s top security official vows retaliation",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
@@ -2677,41 +2356,6 @@
       ],
       "keywords": [
         "strike"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Italy’s Meloni calls for emergency EU summit on Iran and Cuba - The Times of Israel",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXVmSVN0NWtCR19fQ2RKa0pDc21EMjdkNk1GcV8wSTNjX20zRGF5WjFfc2FwLVJzRlNCQjNrN0pjMjdKb1gxY0lSbnV1MDNBM2VIaEVVcEJGckVqWXpSSnNGSENreURsWHA5d2k2dy1iSVViUVRvb2pSNjZoVklaeElvSmxfdDlrTTFhMTdjYkxkX1hlaVRMNWV3MUpIUVZ5LUdvSGhnd1B0Zw?oc=5",
-      "published_at": "2027-01-02T11:31:39Z",
-      "source_type": "news",
-      "countries": [
-        "CU",
-        "EU",
-        "IL",
-        "IR",
-        "IT"
-      ],
-      "keywords": [
-        "summit"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Russians used Red Cross emblem to recover bodies during ceasefire, Ukrainian military says - Українська правда",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FN0lDMzczMGxGcjNlZFhuV21IUmVWSUZQck9RUzd6X0tRQlBRWXhzOWFraWlyelI5UzhibUdBYzNES081Q0Y3cFoxd2RhOGtPQ2pQLXN3VHZlZ2o4SGZtX1YxOWHSAXBBVV95cUxNVGNURnowMGVHTFIyMzRtZUxSTEtLMTFTZVBnV3hWdjYxemltbnl2bnBkZ3FmeU9oWjRvcFpVbUFpV0p0bWtZdnVlNDNJZm4wZ2Q4Z18tMDNJRWl3dkY1MnI4VzZuMGNFNlpxdi1xWHhE?oc=5",
-      "published_at": "2027-01-02T11:00:00Z",
-      "source_type": "news",
-      "countries": [
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire",
-        "military"
       ],
       "score": 6.0,
       "corroboration_count": 0
@@ -2735,52 +2379,396 @@
       "corroboration_count": 0
     },
     {
-      "title": "U.S. and Israel reignite Iran conflict with wave of attacks - The Japan Times",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5",
-      "published_at": "2027-01-02T10:44:36Z",
-      "source_type": "news",
+      "title": "Germany’s Merz holds talks with key ministers on Iran situation - The Times of Israel",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmVmcENEdzA0al9GdkExMWVLaEg0MEtLY0xlVHlxZ0tnVXg4dFl6Nkd1Z1UzS3ZoWW9zQVBQVEpHdmJBYmdOc3pGYzBndnhFTzdFQ1BIWW03THpnbUtsb29SVmxMOTBWTlZJc2lwZUdCalZNRUYtRENTNHIxWXZiZVR1bERBajdJMWpVVkIxTm94dmtJYWlpRVVfeHlFeHdpTnJKMnE4UGM0UnMx?oc=5",
+      "published_at": "2027-01-02T09:30:59Z",
+      "source_type": "diplomatic_monitoring",
       "countries": [
+        "DE",
         "IL",
-        "IR",
-        "JP"
+        "IR"
       ],
       "keywords": [
-        "conflict"
+        "talks"
       ],
       "score": 6.0,
       "corroboration_count": 0
     },
     {
-      "title": "Oil price spike feared as US-Iran conflict resumes - Bangkok Post",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhMMklfVGVQSW8zVXA1aDNacU1SR2RzZkZGUHFSbF9PUnVTTU5LcXZLNHZoZlg5U0gybnQ0OGhiakJiNDJoaXkxOE9zWFE5RUxra3JxS3FVQ2RUYnl4ZVFtRjZnM1RaNHNSa2RJc3doeDY3YXFGTU5hR01sQ25NYldfUUhaYlVuaFdSYkd1cVQwTnk4cXB5X2Y2UHdVQUVwMUdUYg?oc=5",
-      "published_at": "2027-01-02T10:42:00Z",
-      "source_type": "news",
+      "title": "Trump Says He Wants Victory, Not Talks With Iran - 조선일보",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFhTNDJRSlE2U2J1SkdVbzZjOWpnYTJUMXBrOEdhbGd4Sk9rcGwwT21KWno3Rmw0OTZNVFJTX0p3WEdOdVBYcHBVaE40WFYtX3ZWY3RhQ2U0djhFc1VBLXpfNDY5WG1tQmNHcW8yTDA1aFY4ZVM3Vkk3UWJoRjNEdDhaSzI?oc=5",
+      "published_at": "2027-01-02T09:27:49Z",
+      "source_type": "diplomatic_monitoring",
       "countries": [
         "IR",
         "US"
       ],
       "keywords": [
-        "conflict"
+        "talks"
       ],
       "score": 6.0,
       "corroboration_count": 0
     },
     {
-      "title": "Israel’s cyber directorate warns: cyberattacks in Iran conflict will be more powerful and faster than ever - Calcalist Tech",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZEJ5M3NGVGxqQjExZF83MzRrOUR2bTZtb2VVdUZ4NmdnQ0xqM1ZnNFNQNTA5ZDJ5cGE2MkViRXNkZkNLNk12N25nX2RYMnpEdW12aVp4OEJCZ2MzRTUtNlhGNURqNkRq?oc=5",
-      "published_at": "2027-01-02T10:39:00Z",
+      "title": "Cuba Signals Room for Talks With U.S. as Raúl Castro Breaks Silence on Strike - Around Prague",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNURpS2QyNkVNN2lYVm5oNWhHQVpHVndseWtfZnFLMXFYNHNhTDlBcmZ4Z3U5OHVSRmVvRjFkdlNkdDFkZWd6N1hNS1RVeGY0U1E3SkJsOFZoWHpNMTF2NGV4M2R1bnhhelNCcTZvN2ZaaTNoeHl4dWU2LUEtbjdRUXdkWU9mcFJYU3Rxc2wxYnNpbmtQTkxoaXl5N2FOR2lXZi00eDUtbDhlbGFNZk5jcA?oc=5",
+      "published_at": "2027-01-02T08:23:02Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CU"
+      ],
+      "keywords": [
+        "talks",
+        "strike"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+      "published_at": "2027-01-01T23:59:00Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "keywords": [
+        "talks",
+        "tariff"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T17:12:38Z",
       "source_type": "news",
+      "countries": [
+        "CU",
+        "US"
+      ],
+      "keywords": [
+        "strike",
+        "military"
+      ],
+      "score": 5.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-31T20:15:31Z",
+      "source_type": "news",
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "keywords": [
+        "ceasefire",
+        "truce"
+      ],
+      "score": 4.8,
+      "corroboration_count": 0
+    },
+    {
+      "title": "America’s military supremacy is exposing the limits of its power",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "published_at": "2027-01-02T11:02:26Z",
+      "source_type": "news",
+      "countries": [
+        "CU",
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "military"
+      ],
+      "score": 4.5,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "published_at": "2027-01-02T09:03:12Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "military"
+      ],
+      "score": 4.5,
+      "corroboration_count": 0
+    },
+    {
+      "title": "The New York Times. . The Trump administration’s attack Monday on a Cuban naval base followed an oil blockade and sanctions that have caused a humanitarian crisis. Jack Nicas, our Mexico City bureau chief, explains what the strike could mean for Cuba now. - Facebook",
+      "source": "Google News Cuba-US Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1JsaEY5dTNoZVZfbjJSZ2huMzdiM2pOOTVNMFhtdkhzQlF2OUdBcUtLRm01WUp3cXlQb2RlMVlZLUdndHZYU2ItZnQ3OFdKTHRlOXR0Sk5lU0dXNnZwTk5TVDF5UkRycVR1UWtCT1NZMTFOOVRjTURscmxTTHMwajY3U1NZRUVZeldSa05YZDMwdVV5TlY4ZExuQThYRWM?oc=5",
+      "published_at": "2026-12-29T02:32:03Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CU",
+        "US"
+      ],
+      "keywords": [
+        "strike",
+        "sanctions",
+        "crisis",
+        "blockade"
+      ],
+      "score": 4.1,
+      "corroboration_count": 1
+    },
+    {
+      "title": "Why have talks over Russia’s presence on the Syrian coast resumed? - The Syrian Observer",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1JOSWdqSF85UGM2TFNMS05TbU5aWFJDbWJIRl9MOHdfTnJEYnd6VmRQMWphdS1VdGI2TkRKdXUtT1ZJSFRISUlGRDhYNkVxOU12WHZCV1REZnluZzV5c2xOaGh2RG8yQ1cyckNfNGE3UFBscXFMNlpMSW1hNFctMVNEbGxnSDhkU1ZydkxKUHp3MUtnX2Q2cXptSWZSdHlxX3RVYzUxNA?oc=5",
+      "published_at": "2027-01-02T06:01:43Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "RU",
+        "SY"
+      ],
+      "keywords": [
+        "talks"
+      ],
+      "score": 4.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran - Fox News",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDZESDJFM0lNb0Z2cFV6TDdFTkxxdUtaeVRGeFJJWHJaem9lQ2hXY0g3U0FSZGlsTktfc1V2M1NlcDdtcG9NYjZtaUprdmJQZ3lEa1BRZS1XSkFiakFuaGtkR0RWOWRnNVZkT1BxdHgxQ1h4WGMzdmJEc1djMjl2VU11elU3VU1TUHZ2WHBUazFodVdzdy0xbnAyRkZDRVZFLUpZaTRoWW9PMHRCRzFCb1JmZzUyRm15TUdrQ9IBwgFBVV95cUxOLXFQQ19zNGVuQzRpTVo3NzI3RXRzYjFXMUJwV0RzYzFWLTBGOWF5Q2xuMjluc0hXY09EVjdEZThhS3lmZDNrSmxSSnlqQzUzYV9WQmhaNllTUkJzUDNqaDRpUHRVanpZeFBaRVViTFlLT2kxbHU3NlplSU54cFZfZS1QN3FUSG9kemVSMnhUTjVhSG9nUk1jQ1JjSDVFSjNJTWN1emtEd3RqQjdZUDdxWFVTODNLTy1pS3lPempYV1FXUQ?oc=5",
+      "published_at": "2027-01-01T22:59:50Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "talks"
+      ],
+      "score": 4.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Cuba signals potential for talks with US despite ‘brutal act of aggression’ - The Irish Times",
+      "source": "Google News Cuba-US Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTFpwMWNxemY3VnhHSUFvbXozVi1lYWNfVS1CczhWdGs0OF9sR2pYcUxPdVhvSlVxS3NqS1JibmtweUV1d2Q3Qmh3MFFtME1LTzlnZldkRUhwZU9mWE1BV0NJbmF5UGFDa0wyVTh3dmg1Y3ZScTVmbW44anI2cFBLX2JvR0pmOHFVZDNuRnBCODlRVngyeXFrZGZBb2N1cnFFOU1RRVFDM3hiOGZWUWxJUnhDQldTOTFYcEFSXzRQZ1lpc3RiRkNZ?oc=5",
+      "published_at": "2027-01-01T14:34:14Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CU",
+        "US"
+      ],
+      "keywords": [
+        "talks"
+      ],
+      "score": 4.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+      "published_at": "2027-01-02T13:10:36Z",
+      "source_type": "news",
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Financial Times columnist Edward Luce on the global fallout from U.S. strike on Cuba - NPR",
+      "source": "Google News Cuba-US Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMUl1MU04RUdjSHdjMnNZTmVkT1c2NlB6dktKU0o2YjBicnY2NDdjUVczTWlYYlVCZ3lzNG1Ib1NFU1FzZG84UVliNjVVVjlySWExN0ZEalIzbHFCVENFVWl1YzEyLURkWlJhU1g1WlpTc0xxbEJ0WWh0WW16MFRZajVmcF9ob2RqZThreG9TcllPWHpIRW9KQzlzcnRCN3p5R1B1ZlFmSzhKSlBnbnRVc2N0eUs4aVhDOVoyenBvR2l3RlMzOVhr?oc=5",
+      "published_at": "2027-01-02T12:40:31Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CU"
+      ],
+      "keywords": [
+        "strike"
+      ],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+      "published_at": "2027-01-02T12:36:43Z",
+      "source_type": "news",
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
+      "source": "Google News Cuba-US Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+      "published_at": "2027-01-02T12:00:10Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CN",
+        "CU",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - 巴士的報",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUVFTkQweFNwa0FmWTJHWUVLX3pzREIwWWRHZ2oxOThoN1MybFl5N0p3VWNaOW1mVFBsQ1I5LUxOcy1YMWFlYmloMF8xWDd0cEtWLXI3Y3lidUgzQkpMS01UX182RUhkVjFXdk4wSk1TZkNXdmNhWmpCZ0NiZUhKU1Q3Uk1va3M0blNTWVF3ZHJhN3VpR29nOVFrc2t2U1p0SVZ1dXFQM1dkbHJwTDJmdGtpeWc4aXNSWmc?oc=5",
+      "published_at": "2027-01-02T11:28:00Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CN",
+        "IL",
+        "IR"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T11:19:59Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "New Congress Takes Office Sunday: Can Congress Stop Trump's Wars in Iran and Cuba? - Diplomacy and Law",
+      "source": "Google News Cuba-US Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tMFB1NzhDYUtuSmxyUkhLQm93Y0hGWUpzNjFQc2lLNnB5Q2lJdTkzZnVqbW9YX3BNa08zdldodzlHWXZWc3p2T2txMll0d2FBSmZ0RUxWUnlzRUYzcWpzeFYwOGxCSVNycXl0OVlKSnNYY1JRazhfTQ?oc=5",
+      "published_at": "2027-01-02T11:17:57Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CU",
+        "IR",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Bulgaria’s Foreign Ministry: Do not travel to Israel and Iran - The Sofia Globe",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMm5kX1BIbE9wQ3NwYjIxX0RYOGVaUU15Vk4wSk1oRmZnQWhCemJtTWFnQ0VMRWpwRHFGSExaVlZqU0ROdi10TjFIZUZUdVRUUER1Q0ZfY3plQkNvOHBKLXlYZ2x1TlhKQ1ZfWnVPVVcwZW5SN3d6eGxIcEJuYm1JdUxrcmZKb0xhZGNLMUMyamFaZGNSUVZoYjRR?oc=5",
+      "published_at": "2027-01-02T11:11:39Z",
+      "source_type": "diplomatic_monitoring",
       "countries": [
         "IL",
         "IR"
       ],
-      "keywords": [
-        "conflict"
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "published_at": "2027-01-02T10:43:57Z",
+      "source_type": "news",
+      "countries": [
+        "IR",
+        "US"
       ],
-      "score": 6.0,
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Xinhua News | China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQWw1OEI5ZVFGTEVubTVOVVNNSzNsYWxSTEkwZ0NrdDlTbDF5TE1hNkx2NHZlSUZzXzdmb0w3a3F3UXNkSmdCenRQTHV5TXZmeVZLeWJ5bGdyRzVmaXF2WEFrckxXZnB3Zkl2WHZaZFpZMXdaaVFNamZHdzM?oc=5",
+      "published_at": "2027-01-02T10:26:16Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "CN",
+        "IL",
+        "IR"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Middle East crisis updates",
+      "source": "UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/government/news/middle-east-crisis-updates",
+      "published_at": "2027-01-02T10:18:14Z",
+      "source_type": "official_statement",
+      "countries": [
+        "GB"
+      ],
+      "keywords": [
+        "crisis"
+      ],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "published_at": "2027-01-02T10:00:45Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "published_at": "2027-01-02T09:43:48Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR",
+        "LB",
+        "US"
+      ],
+      "keywords": [],
+      "score": 3.0,
       "corroboration_count": 0
     }
   ]

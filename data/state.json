@@ -1,13 +1,12 @@
 {
-  "generated_at": "2027-01-02T13:28:48.829855Z",
+  "generated_at": "2027-01-02T13:40:57.832334Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T13:28:48.693482Z",
+    "updated_at": "2027-01-02T13:40:57.727025Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
-      "Google News Diplomacy",
       "Google News Diplomatic Voices",
       "Google News Cuba-US Diplomacy",
       "US State Department Official Statements (Google News RSS)",
@@ -25,27 +24,27 @@
     "top_hotspots": [
       {
         "country_code": "US",
-        "score": 441.3
+        "score": 300.9999999999997
       },
       {
         "country_code": "IR",
-        "score": 394.2
-      },
-      {
-        "country_code": "IL",
-        "score": 204.0
+        "score": 184.89999999999992
       },
       {
         "country_code": "CU",
-        "score": 184.2999999999999
+        "score": 175.79999999999995
       },
       {
-        "country_code": "RU",
-        "score": 158.39999999999995
+        "country_code": "IL",
+        "score": 100.0
       },
       {
-        "country_code": "UA",
-        "score": 148.89999999999995
+        "country_code": "NATO",
+        "score": 36.00000000000001
+      },
+      {
+        "country_code": "QA",
+        "score": 35.0
       }
     ],
     "top_country_pairs": [
@@ -54,52 +53,52 @@
           "IR",
           "US"
         ],
-        "score": 283.99999999999994,
-        "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
-        "corroboration_count": 4
-      },
-      {
-        "pair": [
-          "IL",
-          "IR"
-        ],
-        "score": 190.5,
-        "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
-        "corroboration_count": 0
+        "score": 155.99999999999997,
+        "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+        "corroboration_count": 2
       },
       {
         "pair": [
           "CU",
           "US"
         ],
-        "score": 148.00000000000003,
+        "score": 142.50000000000003,
         "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
         "corroboration_count": 1
       },
       {
         "pair": [
           "IL",
-          "US"
+          "IR"
         ],
-        "score": 133.5,
-        "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
+        "score": 89.5,
+        "title": "What we know about US and Israel's latest strikes on Iran",
         "corroboration_count": 0
       },
       {
         "pair": [
-          "RU",
-          "UA"
+          "IL",
+          "US"
         ],
-        "score": 132.49999999999997,
-        "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
+        "score": 76.5,
+        "title": "What we know about US and Israel's latest strikes on Iran",
         "corroboration_count": 0
       },
       {
         "pair": [
           "IR",
-          "SA"
+          "QA"
         ],
-        "score": 29.0,
+        "score": 27.5,
+        "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+        "corroboration_count": 1
+      },
+      {
+        "pair": [
+          "QA",
+          "US"
+        ],
+        "score": 27.5,
         "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
         "corroboration_count": 1
       }
