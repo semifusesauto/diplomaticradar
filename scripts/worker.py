@@ -9,6 +9,7 @@ FLEET_PATH = os.path.join(BASE_DIR, "data", "fleet.json")
 AGENDA_PATH = os.path.join(BASE_DIR, "data", "agenda.json")
 CRISIS_CONTEXT_PATH = os.path.join(BASE_DIR, "data", "crisis_context.json")
 LAST_SEEN_PATH = os.path.join(BASE_DIR, "data", "last_seen.json")
+HISTORY_PATH = os.path.join(BASE_DIR, "data", "history.json")
 STATE_PATH = os.path.join(BASE_DIR, "data", "state.json")
 
 # Radios de detección (km)
@@ -16,9 +17,17 @@ EVENT_RADIUS_KM = 150.0        # Proximidad a un evento de agenda.json
 ANOMALY_RADIUS_KM = 100.0      # Convergencia de 2+ países sin evento público
 NEUTRAL_HUB_RADIUS_KM = 65.0   # Proximidad a un hub neutral clásico de mediación
 
-# Persistencia de aeronaves estacionadas (transpondedor apagado tras aterrizar)
+# Persistencia de aeronaves estacionadas y trazas
 PARKED_MAX_AGE_HOURS = 36.0
 PARKED_APPROACH_ALT_FT = 10000
+TRAIL_MAX_POINTS = 8
+TRAIL_MIN_MOVE_KM = 0.5
+
+# Historial de alertas
+HISTORY_MAX_DAYS = 30.0
+HISTORY_MAX_ENTRIES = 200
+HISTORY_DEDUPE_HOURS = 6.0
+HISTORY_STATE_LIMIT = 30
 
 # Hubs neutrales históricos de diplomacia discreta / backchannels
 NEUTRAL_HUBS = [
@@ -281,14 +290,38 @@ def detect_anomalies(flights, crisis_context=None):
     return alerts
 
 
+def append_trail_point(prev_trail, lat, lon, altitude_ft, ts_iso):
+    """Mantiene las últimas TRAIL_MAX_POINTS posiciones relevantes de una aeronave."""
+    trail = list(prev_trail or [])
+    new_pt = {
+        "lat": round(float(lat), 5),
+        "lon": round(float(lon), 5),
+        "altitude_ft": int(altitude_ft),
+        "ts": ts_iso,
+    }
+    if trail:
+        last = trail[-1]
+        dist = haversine(last["lat"], last["lon"], new_pt["lat"], new_pt["lon"])
+        if dist < TRAIL_MIN_MOVE_KM:
+            return trail[-TRAIL_MAX_POINTS:]
+    trail.append(new_pt)
+    return trail[-TRAIL_MAX_POINTS:]
+
+
 def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, now):
-    """Actualiza el registro de últimas posiciones y devuelve (updated_last_seen, parked_flights)."""
+    """Actualiza el registro de últimas posiciones + trazas y devuelve (updated_last_seen, parked_flights)."""
+    prev_map = {k.lower(): v for k, v in (prev_last_seen or {}).items()}
     updated_last_seen = {}
     seen_now_icaos = set()
 
     for f in active_flights:
         icao = f["icao24"].lower()
         seen_now_icaos.add(icao)
+        prev_rec = prev_map.get(icao, {})
+        trail = append_trail_point(
+            prev_rec.get("trail"), f["lat"], f["lon"], f["altitude_ft"], f["last_seen_at"]
+        )
+        f["trail"] = trail
         updated_last_seen[icao] = {
             "icao24": icao,
             "registration": f["registration"],
@@ -301,11 +334,11 @@ def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, n
             "altitude_ft": f["altitude_ft"],
             "last_seen_at": f["last_seen_at"],
             "status": f["status"],
+            "trail": trail,
         }
 
     parked_flights = []
-    for icao, rec in (prev_last_seen or {}).items():
-        icao_l = icao.lower()
+    for icao_l, rec in prev_map.items():
         if icao_l in seen_now_icaos:
             continue
 
@@ -328,6 +361,7 @@ def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, n
         if not eligible:
             continue
 
+        trail = list(rec.get("trail") or [])[-TRAIL_MAX_POINTS:]
         parked_record = {
             "icao24": icao_l,
             "registration": rec["registration"],
@@ -340,6 +374,7 @@ def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, n
             "altitude_ft": int(prev_alt) if isinstance(prev_alt, (int, float)) else 0,
             "last_seen_at": rec["last_seen_at"],
             "status": "PARKED",
+            "trail": trail,
         }
         updated_last_seen[icao_l] = parked_record
 
@@ -360,6 +395,73 @@ def update_last_seen_and_parked(prev_last_seen, active_flights, active_events, n
     return updated_last_seen, parked_flights
 
 
+def update_alert_history(prev_history, current_alerts, now, now_iso):
+    """Mantiene historial deduplicado de los últimos 30 días de alertas."""
+    kept = []
+    for entry in prev_history or []:
+        last_dt = parse_iso_utc(entry.get("last_seen_at") or entry.get("first_seen_at"))
+        if last_dt is None:
+            continue
+        age_days = (now - last_dt).total_seconds() / 86400.0
+        if age_days <= HISTORY_MAX_DAYS:
+            kept.append(dict(entry))
+
+    for alert in current_alerts:
+        matched_entry = None
+        for entry in kept:
+            if entry.get("id") != alert.get("id") or entry.get("type") != alert.get("type"):
+                continue
+            last_dt = parse_iso_utc(entry.get("last_seen_at") or entry.get("first_seen_at"))
+            if last_dt and (now - last_dt).total_seconds() / 3600.0 <= HISTORY_DEDUPE_HOURS:
+                matched_entry = entry
+                break
+
+        if matched_entry:
+            matched_entry["last_seen_at"] = now_iso
+            matched_entry["aircraft_count"] = max(
+                matched_entry.get("aircraft_count", 0), alert.get("aircraft_count", 0)
+            )
+            matched_entry["parked_count"] = max(
+                matched_entry.get("parked_count", 0), alert.get("parked_count", 0)
+            )
+            matched_entry["countries"] = sorted(
+                set(matched_entry.get("countries", [])) | set(alert.get("countries", []))
+            )
+            matched_entry["icao24_list"] = sorted(
+                set(matched_entry.get("icao24_list", [])) | set(alert.get("icao24_list", []))
+            )
+            if alert.get("severity") == "CRITICAL":
+                matched_entry["severity"] = "CRITICAL"
+            if alert.get("context_reason") and not matched_entry.get("context_reason"):
+                matched_entry["context_reason"] = alert.get("context_reason")
+                matched_entry["source_url"] = alert.get("source_url")
+        else:
+            kept.append(
+                {
+                    "id": alert.get("id"),
+                    "type": alert.get("type"),
+                    "severity": alert.get("severity"),
+                    "title": alert.get("title"),
+                    "city": alert.get("city"),
+                    "hub": alert.get("hub"),
+                    "lat": alert.get("lat"),
+                    "lon": alert.get("lon"),
+                    "aircraft_count": alert.get("aircraft_count", 0),
+                    "parked_count": alert.get("parked_count", 0),
+                    "countries": list(alert.get("countries", [])),
+                    "icao24_list": list(alert.get("icao24_list", [])),
+                    "context_reason": alert.get("context_reason"),
+                    "source_url": alert.get("source_url"),
+                    "note": alert.get("note"),
+                    "first_seen_at": now_iso,
+                    "last_seen_at": now_iso,
+                }
+            )
+
+    kept.sort(key=lambda e: e.get("last_seen_at") or e.get("first_seen_at") or "", reverse=True)
+    return kept[:HISTORY_MAX_ENTRIES]
+
+
 def main():
     now = datetime.now(timezone.utc)
     now_iso = now.isoformat().replace("+00:00", "Z")
@@ -368,6 +470,7 @@ def main():
     agenda = load_json(AGENDA_PATH, default=[])
     crisis_context = load_json(CRISIS_CONTEXT_PATH, default={}) or {}
     prev_last_seen = load_json(LAST_SEEN_PATH, default={}) or {}
+    prev_history = load_json(HISTORY_PATH, default=[]) or []
 
     fleet_map = {item["icao24"].lower(): item for item in fleet}
     icao_list = list(fleet_map.keys())
@@ -414,7 +517,7 @@ def main():
             }
         )
 
-    # Memoria de últimas posiciones (<= 36h en tierra / aproximación / despegue -> PARKED)
+    # Memoria de últimas posiciones + trazas (<= 36h en tierra / aproximación / despegue -> PARKED)
     updated_last_seen, parked_flights = update_last_seen_and_parked(
         prev_last_seen, active_flights, active_events, now
     )
@@ -423,7 +526,7 @@ def main():
         json.dump(updated_last_seen, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
-    # Cruzar eventos y backchannels considerando tanto vuelos en vivo como PARKED recientes
+    # Cruzar eventos y backchannels considerando vuelos en vivo + PARKED recientes
     tracked_flights = active_flights + parked_flights
     matches = []
     for ev in active_events:
@@ -457,6 +560,12 @@ def main():
         key=lambda a: (severity_rank.get(a.get("severity", "LOW"), 4), a.get("type", "")),
     )
 
+    # Historial persistente de alertas (30 días)
+    updated_history = update_alert_history(prev_history, all_alerts, now, now_iso)
+    with open(HISTORY_PATH, "w", encoding="utf-8") as f:
+        json.dump(updated_history, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
     crisis_summary = {
         "updated_at": crisis_context.get("updated_at"),
         "sources": crisis_context.get("sources", []),
@@ -476,6 +585,7 @@ def main():
         "active_flights": active_flights,
         "parked_flights": parked_flights,
         "matches_and_anomalies": all_alerts,
+        "alert_history": updated_history[:HISTORY_STATE_LIMIT],
         "active_events": active_events,
     }
 
@@ -488,7 +598,8 @@ def main():
     print(
         f"OK -> Guardado {STATE_PATH} "
         f"({len(active_flights)} activos, {len(parked_flights)} parked, "
-        f"{len(matches)} matches, {backchannels} backchannels, {regular_anomalies} anomalías)"
+        f"{len(matches)} matches, {backchannels} backchannels, {regular_anomalies} anomalías, "
+        f"{len(updated_history)} en historial)"
     )
 
 

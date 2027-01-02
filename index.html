@@ -221,6 +221,13 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .search-row {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 8px;
             margin-bottom: 14px;
         }
 
@@ -231,15 +238,23 @@
             margin-bottom: 4px;
         }
 
-        .filter-group select {
+        .filter-group select,
+        .filter-group input {
             width: 100%;
             padding: 7px 8px;
             background: var(--bg-card);
             color: var(--text-main);
             border: 1px solid var(--border);
             border-radius: 6px;
-            font-size: 0.8rem;
+            font-size: 0.79rem;
+        }
+
+        .filter-group select {
             cursor: pointer;
+        }
+
+        .filter-group input::placeholder {
+            color: #6e7681;
         }
 
         .panel-section {
@@ -324,6 +339,19 @@
 
         .card.event-card {
             border-left-color: var(--accent-purple);
+        }
+
+        .card.history-card {
+            border-left-color: #6e7681;
+            padding: 8px 10px;
+        }
+
+        .card.history-card.sev-CRITICAL {
+            border-left-color: var(--accent-critical);
+        }
+
+        .card.history-card.sev-HIGH {
+            border-left-color: var(--accent-amber);
         }
 
         .card.on-ground {
@@ -706,6 +734,19 @@
                 </div>
             </div>
 
+            <div class="search-row">
+                <div class="filter-group">
+                    <label for="search-input">Buscar</label>
+                    <input id="search-input" type="search" placeholder="Matrícula, callsign, ciudad, ICAO..." />
+                </div>
+                <div class="filter-group">
+                    <label for="filter-country">País / Actor</label>
+                    <select id="filter-country">
+                        <option value="all">Todos</option>
+                    </select>
+                </div>
+            </div>
+
             <section class="panel-section">
                 <div class="panel-section-header">
                     <h2>Alertas Detectadas</h2>
@@ -727,6 +768,13 @@
                     <h2>Estacionadas (≤ 36h)</h2>
                 </div>
                 <div id="parked-list" class="card-list"></div>
+            </section>
+
+            <section class="panel-section">
+                <div class="panel-section-header">
+                    <h2>Historial de Alertas (30d)</h2>
+                </div>
+                <div id="history-list" class="card-list"></div>
             </section>
 
             <section class="panel-section">
@@ -762,6 +810,8 @@
         const STATE_URL = "./data/state.json";
         const DEMO_ROUTES_SOURCE_ID = "demo-routes";
         const DEMO_ROUTES_LAYER_ID = "demo-routes-line";
+        const LIVE_TRAILS_SOURCE_ID = "live-trails";
+        const LIVE_TRAILS_LAYER_ID = "live-trails-line";
 
         const DEMO_STATE = {
             generated_at: new Date().toISOString(),
@@ -821,7 +871,12 @@
                     track: 288,
                     status: "IN_FLIGHT",
                     last_seen_at: new Date().toISOString(),
-                    matched_events: ["nato-hq-brussels-demo"]
+                    matched_events: ["nato-hq-brussels-demo"],
+                    trail: [
+                        { lat: 50.88, lon: 6.80, altitude_ft: 19000 },
+                        { lat: 50.81, lon: 6.02, altitude_ft: 15200 },
+                        { lat: 50.72, lon: 5.15, altitude_ft: 11400 }
+                    ]
                 },
                 {
                     icao24: "43c6f9",
@@ -839,7 +894,12 @@
                     track: 114,
                     status: "IN_FLIGHT",
                     last_seen_at: new Date().toISOString(),
-                    matched_events: ["nato-hq-brussels-demo"]
+                    matched_events: ["nato-hq-brussels-demo"],
+                    trail: [
+                        { lat: 50.88, lon: 6.80, altitude_ft: 19000 },
+                        { lat: 50.81, lon: 6.02, altitude_ft: 15200 },
+                        { lat: 50.72, lon: 5.15, altitude_ft: 11400 }
+                    ]
                 },
                 {
                     icao24: "4bd24b",
@@ -857,7 +917,12 @@
                     track: 298,
                     status: "IN_FLIGHT",
                     last_seen_at: new Date().toISOString(),
-                    matched_events: []
+                    matched_events: [],
+                    trail: [
+                        { lat: 45.25, lon: 9.80, altitude_ft: 32000 },
+                        { lat: 45.78, lon: 8.15, altitude_ft: 18500 },
+                        { lat: 46.12, lon: 6.38, altitude_ft: 8200 }
+                    ]
                 },
                 {
                     icao24: "3b770d",
@@ -875,7 +940,12 @@
                     track: 142,
                     status: "IN_FLIGHT",
                     last_seen_at: new Date().toISOString(),
-                    matched_events: []
+                    matched_events: [],
+                    trail: [
+                        { lat: 45.25, lon: 9.80, altitude_ft: 32000 },
+                        { lat: 45.78, lon: 8.15, altitude_ft: 18500 },
+                        { lat: 46.12, lon: 6.38, altitude_ft: 8200 }
+                    ]
                 },
                 {
                     icao24: "341010",
@@ -893,7 +963,12 @@
                     track: 48,
                     status: "IN_FLIGHT",
                     last_seen_at: new Date().toISOString(),
-                    matched_events: []
+                    matched_events: [],
+                    trail: [
+                        { lat: 45.25, lon: 9.80, altitude_ft: 32000 },
+                        { lat: 45.78, lon: 8.15, altitude_ft: 18500 },
+                        { lat: 46.12, lon: 6.38, altitude_ft: 8200 }
+                    ]
                 },
                 {
                     icao24: "33fff9",
@@ -1010,6 +1085,42 @@
                 { from: [2.19, 48.77], to: [5.95, 46.39], label: "CTM104 (VLN → GVA)", color: "#ff2d75" },
                 { from: [-3.56, 40.49], to: [2.18, 44.32], label: "AME4501 (TOJ → Central EU)", color: "#58a6ff" },
                 { from: [12.59, 41.79], to: [2.48, 44.55], label: "IAM3101 (CIA → Central EU)", color: "#58a6ff" }
+            ],
+            alert_history: [
+                {
+                    id: "backchannel-4624-614",
+                    type: "backchannel_alert",
+                    severity: "CRITICAL",
+                    title: "Possible Backchannel — Geneva",
+                    city: "Geneva",
+                    lat: 46.2493,
+                    lon: 6.1463,
+                    aircraft_count: 3,
+                    parked_count: 1,
+                    countries: ["FR", "TR", "US"],
+                    icao24_list: ["adfeb7", "4bd24b", "3b770d"],
+                    context_reason: "Active crisis pair (TR–US) in OSINT news feed converging near neutral hub Geneva (Demo)",
+                    source_url: "https://www.bbc.com/news/world",
+                    first_seen_at: new Date(Date.now() - 5 * 3600 * 1000).toISOString(),
+                    last_seen_at: new Date().toISOString()
+                },
+                {
+                    id: "backchannel-4812-1655",
+                    type: "backchannel_alert",
+                    severity: "HIGH",
+                    title: "Unscheduled Convergence — Vienna (Neutral Hub)",
+                    city: "Vienna",
+                    lat: 48.12,
+                    lon: 16.55,
+                    aircraft_count: 2,
+                    parked_count: 1,
+                    countries: ["PL", "SE"],
+                    icao24_list: ["48d960", "4a8199"],
+                    context_reason: "2 official aircraft from PL, SE converging at neutral mediation hub Vienna (Demo)",
+                    source_url: null,
+                    first_seen_at: new Date(Date.now() - 3 * 86400 * 1000).toISOString(),
+                    last_seen_at: new Date(Date.now() - 2.8 * 86400 * 1000).toISOString()
+                }
             ]
         };
 
@@ -1166,21 +1277,114 @@
             return isDemoMode ? DEMO_STATE : liveState;
         }
 
+        function clearLiveTrails() {
+            if (!mapReady) return;
+            if (map.getLayer(LIVE_TRAILS_LAYER_ID)) {
+                map.removeLayer(LIVE_TRAILS_LAYER_ID);
+            }
+            if (map.getSource(LIVE_TRAILS_SOURCE_ID)) {
+                map.removeSource(LIVE_TRAILS_SOURCE_ID);
+            }
+        }
+
+        function renderLiveTrails(flights) {
+            clearLiveTrails();
+            if (!mapReady || !flights || flights.length === 0) return;
+
+            const features = [];
+            flights.forEach((f) => {
+                const trail = f.trail || [];
+                if (trail.length < 2) return;
+                const isMatched = f.matched_events && f.matched_events.length > 0;
+                const color = f.status === "PARKED" ? "#e3b341" : (isMatched ? "#2ea043" : "#79c0ff");
+                features.push({
+                    type: "Feature",
+                    properties: { registration: f.registration, color },
+                    geometry: {
+                        type: "LineString",
+                        coordinates: trail.map((pt) => [pt.lon, pt.lat])
+                    }
+                });
+            });
+
+            if (features.length === 0) return;
+            map.addSource(LIVE_TRAILS_SOURCE_ID, {
+                type: "geojson",
+                data: { type: "FeatureCollection", features }
+            });
+            map.addLayer({
+                id: LIVE_TRAILS_LAYER_ID,
+                type: "line",
+                source: LIVE_TRAILS_SOURCE_ID,
+                paint: {
+                    "line-color": ["get", "color"],
+                    "line-width": 2.4,
+                    "line-opacity": 0.78
+                }
+            });
+        }
+
+        function populateCountryFilter(state) {
+            const sel = document.getElementById("filter-country");
+            const prev = sel.value;
+            const codes = new Set();
+            (state.active_flights || []).forEach((f) => f.country_code && codes.add(f.country_code));
+            (state.parked_flights || []).forEach((f) => f.country_code && codes.add(f.country_code));
+            (state.matches_and_anomalies || []).forEach((a) => (a.countries || []).forEach((c) => codes.add(c)));
+            (state.alert_history || []).forEach((h) => (h.countries || []).forEach((c) => codes.add(c)));
+            const sorted = Array.from(codes).sort();
+
+            sel.innerHTML = `<option value="all">Todos</option>` + sorted
+                .map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`)
+                .join("");
+            if (prev === "all" || sorted.includes(prev)) {
+                sel.value = prev;
+            }
+        }
+
+        function matchesSearchAndCountry(haystack, countries, searchTerm, countryFilter) {
+            const countryOk = countryFilter === "all" || (countries || []).includes(countryFilter);
+            if (!countryOk) return false;
+            if (!searchTerm) return true;
+            return haystack.toLowerCase().includes(searchTerm);
+        }
+
         function render(state) {
             if (!state) return;
             clearMarkers();
+            populateCountryFilter(state);
 
             const filterType = document.getElementById("filter-type").value;
             const filterSeverity = document.getElementById("filter-severity").value;
+            const filterCountry = document.getElementById("filter-country").value;
+            const searchTerm = (document.getElementById("search-input").value || "").trim().toLowerCase();
 
-            const flights = state.active_flights || [];
-            const parkedFlights = state.parked_flights || [];
+            const rawFlights = state.active_flights || [];
+            const rawParked = state.parked_flights || [];
             const allAlerts = state.matches_and_anomalies || [];
+            const allHistory = state.alert_history || [];
             const activeEvents = state.active_events || [];
 
+            const flights = rawFlights.filter((f) =>
+                matchesSearchAndCountry(
+                    `${f.registration} ${f.callsign || ""} ${f.country} ${f.country_code} ${f.aircraft_type} ${f.operator} ${f.icao24}`,
+                    [f.country_code],
+                    searchTerm,
+                    filterCountry
+                )
+            );
+            const parkedFlights = rawParked.filter((f) =>
+                matchesSearchAndCountry(
+                    `${f.registration} ${f.country} ${f.country_code} ${f.aircraft_type} ${f.operator} ${f.icao24}`,
+                    [f.country_code],
+                    searchTerm,
+                    filterCountry
+                )
+            );
+
             document.getElementById("last-updated").textContent = `Actualizado: ${formatTime(state.generated_at)}`;
-            document.getElementById("flight-count").textContent = `${flights.length} en vivo`;
-            document.getElementById("parked-count").textContent = `${parkedFlights.length} parked`;
+            document.getElementById("flight-count").textContent = `${rawFlights.length} en vivo`;
+            document.getElementById("parked-count").textContent = `${rawParked.length} parked`;
             document.getElementById("event-count").textContent = `${activeEvents.length} ${activeEvents.length === 1 ? "evento" : "eventos"}`;
             const intel = state.crisis_summary || {};
             const intelEl = document.getElementById("intel-badge");
@@ -1199,6 +1403,7 @@
             } else {
                 clearDemoRoutes();
             }
+            renderLiveTrails(flights.concat(parkedFlights));
 
             // 1. Active Events / Diplomatic Hubs on map & sidebar
             const eventsContainer = document.getElementById("events-list");
@@ -1257,7 +1462,13 @@
             const alerts = allAlerts.filter((item) => {
                 const typeOk = filterType === "all" || item.type === filterType;
                 const sevOk = filterSeverity === "all" || (item.severity || "").toUpperCase() === filterSeverity;
-                return typeOk && sevOk;
+                const searchOk = matchesSearchAndCountry(
+                    `${item.title || ""} ${item.city || ""} ${item.hub || ""} ${(item.countries || []).join(" ")} ${(item.icao24_list || []).join(" ")} ${item.context_reason || ""}`,
+                    item.countries || [],
+                    searchTerm,
+                    filterCountry
+                );
+                return typeOk && sevOk && searchOk;
             });
 
             if (allAlerts.length === 0) {
@@ -1463,6 +1674,66 @@
                     parkedContainer.appendChild(card);
                 });
             }
+
+            // 5. Alert History (30 days)
+            const historyContainer = document.getElementById("history-list");
+            historyContainer.innerHTML = "";
+            const historyItems = allHistory.filter((h) => {
+                const typeOk = filterType === "all" || h.type === filterType;
+                const sevOk = filterSeverity === "all" || (h.severity || "").toUpperCase() === filterSeverity;
+                const searchOk = matchesSearchAndCountry(
+                    `${h.title || ""} ${h.city || ""} ${h.hub || ""} ${(h.countries || []).join(" ")} ${(h.icao24_list || []).join(" ")} ${h.context_reason || ""}`,
+                    h.countries || [],
+                    searchTerm,
+                    filterCountry
+                );
+                return typeOk && sevOk && searchOk;
+            });
+
+            if (historyItems.length === 0) {
+                historyContainer.innerHTML = `
+                    <div class="empty-state">
+                        <strong>Sin alertas históricas en los últimos 30 días</strong>
+                        Las convergencias y backchannels detectados se conservarán aquí aunque los aviones despeguen.
+                    </div>
+                `;
+            } else {
+                historyItems.forEach((h) => {
+                    const sev = (h.severity || "LOW").toUpperCase();
+                    const titleLabel = h.title || h.city || `Coords ${formatCoords(h.lat, h.lon)}`;
+                    const card = document.createElement("div");
+                    card.className = `card history-card sev-${escapeHtml(sev)}`;
+                    card.innerHTML = `
+                        <div class="card-top">
+                            <div class="card-title" style="font-size:0.8rem;">${escapeHtml(titleLabel)}</div>
+                            <span class="badge sev-${escapeHtml(sev)}">${escapeHtml(sev)}</span>
+                        </div>
+                        <div class="card-meta">
+                            ${escapeHtml((h.countries || []).join(", ") || "—")} · ${escapeHtml(h.aircraft_count || 0)} aeronave(s)<br/>
+                            ${escapeHtml(formatTime(h.first_seen_at))} → ${escapeHtml(formatTime(h.last_seen_at))}
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-copy" type="button">Copy Citation</button>
+                            ${h.source_url ? `<a class="btn-link" href="${escapeHtml(h.source_url)}" target="_blank" rel="noopener noreferrer">Fuente ↗</a>` : ""}
+                        </div>
+                    `;
+                    card.addEventListener("click", (e) => {
+                        if (e.target.closest(".btn-copy") || e.target.closest("a")) return;
+                        if (typeof h.lat === "number" && typeof h.lon === "number") {
+                            map.flyTo({ center: [h.lon, h.lat], zoom: 8.5, speed: 1.2 });
+                        }
+                    });
+                    card.querySelector(".btn-copy").addEventListener("click", () => {
+                        const text = buildCitation(h, h.last_seen_at || h.first_seen_at);
+                        navigator.clipboard.writeText(text).then(() => {
+                            const btn = card.querySelector(".btn-copy");
+                            btn.textContent = "¡Copiado!";
+                            setTimeout(() => (btn.textContent = "Copy Citation"), 1500);
+                        });
+                    });
+                    historyContainer.appendChild(card);
+                });
+            }
         }
 
         function updateDemoUI() {
@@ -1517,6 +1788,8 @@
 
         document.getElementById("filter-type").addEventListener("change", () => render(getActiveState()));
         document.getElementById("filter-severity").addEventListener("change", () => render(getActiveState()));
+        document.getElementById("filter-country").addEventListener("change", () => render(getActiveState()));
+        document.getElementById("search-input").addEventListener("input", () => render(getActiveState()));
         document.getElementById("demo-toggle").addEventListener("click", toggleDemoMode);
 
         map.on("load", () => {
