@@ -419,6 +419,10 @@
             background: #30363d;
         }
 
+        .btn-export-briefing {
+            border-color: rgba(88, 166, 255, 0.55);
+        }
+
         .empty-state {
             background: rgba(31, 38, 48, 0.6);
             border: 1px dashed var(--border);
@@ -642,7 +646,9 @@
             font-size: 0.78rem;
             line-height: 1.4;
             min-width: 250px;
-            max-width: 290px;
+            max-width: 420px;
+            max-height: calc(100vh - 40px);
+            overflow-y: auto;
             box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55) !important;
         }
 
@@ -721,6 +727,12 @@
             background: rgba(88, 166, 255, 0.14);
             padding: 1px 6px;
             border-radius: 4px;
+        }
+
+        .popup-icao {
+            color: var(--text-muted);
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 0.66rem;
         }
 
         .popup-photo-wrap {
@@ -879,9 +891,118 @@
             margin-top: 1px;
         }
 
+        .popup-flight-section {
+            margin-top: 9px;
+            padding-top: 8px;
+            border-top: 1px solid rgba(48, 54, 61, 0.9);
+        }
+
+        .popup-section-title {
+            margin: 0 0 6px;
+            color: #e6edf3;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .popup-origin-grid,
+        .popup-tech-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 6px;
+        }
+
+        .popup-origin-cell,
+        .popup-tech-section {
+            min-width: 0;
+            padding: 6px 7px;
+            border: 1px solid rgba(48, 54, 61, 0.65);
+            border-radius: 6px;
+            background: rgba(13, 17, 23, 0.55);
+        }
+
+        .popup-origin-label,
+        .popup-tech-label {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            letter-spacing: 0.035em;
+        }
+
+        .popup-origin-value,
+        .popup-tech-value {
+            display: block;
+            margin-top: 2px;
+            color: #e6edf3;
+            font-size: 0.71rem;
+            font-weight: 600;
+            overflow-wrap: anywhere;
+        }
+
+        .popup-tech-section h4 {
+            margin: 0 0 5px;
+            color: #79c0ff;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.035em;
+        }
+
+        .popup-tech-section--wide {
+            grid-column: 1 / -1;
+        }
+
+        .popup-tech-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 2px 0;
+            font-size: 0.68rem;
+        }
+
+        .popup-tech-row span:first-child {
+            color: var(--text-muted);
+        }
+
+        .popup-tech-row span:last-child {
+            color: #e6edf3;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .popup-footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 9px;
+            padding-top: 8px;
+            border-top: 1px solid rgba(48, 54, 61, 0.9);
+        }
+
+        .popup-footer .btn-copy,
+        .popup-footer .btn-link {
+            padding: 5px 7px;
+            font-size: 0.67rem;
+        }
+
         @media (max-width: 820px) {
             .app-layout {
                 flex-direction: column-reverse;
+            }
+
+            @media (max-width: 480px) {
+                .maplibregl-popup-content {
+                    max-width: calc(100vw - 42px);
+                    min-width: 0;
+                }
+
+                .popup-tech-grid {
+                    grid-template-columns: 1fr;
+                }
+
+                .popup-tech-section--wide {
+                    grid-column: auto;
+                }
             }
 
             .sidebar {
@@ -938,6 +1059,7 @@
                         <option value="all">Todas</option>
                         <option value="backchannel_alert">Backchannels</option>
                         <option value="summit_match">Summit Matches</option>
+                        <option value="hub_approach">Aproximaciones a hubs</option>
                         <option value="anomaly">Anomalías</option>
                     </select>
                 </div>
@@ -1492,6 +1614,162 @@
             return `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(aircraftType)}`;
         }
 
+        function popupTelemetryValue(value, unit = "") {
+            if (value === null || value === undefined || value === "") return "N/D";
+            if (value === "ground") return "ground";
+            if (typeof value === "number") {
+                if (!Number.isFinite(value)) return "N/D";
+                return `${escapeHtml(value.toLocaleString("es-ES", { maximumFractionDigits: 2 }))}${unit ? ` ${escapeHtml(unit)}` : ""}`;
+            }
+            return `${escapeHtml(value)}${unit ? ` ${escapeHtml(unit)}` : ""}`;
+        }
+
+        function popupTelemetryRow(label, value, unit = "") {
+            return `<div class="popup-tech-row"><span>${escapeHtml(label)}</span><span>${popupTelemetryValue(value, unit)}</span></div>`;
+        }
+
+        function popupTelemetrySection(title, rows, wide = false) {
+            return `
+                <section class="popup-tech-section${wide ? " popup-tech-section--wide" : ""}">
+                    <h4>${escapeHtml(title)}</h4>
+                    ${rows.join("")}
+                </section>
+            `;
+        }
+
+        function databaseFlagLabels(dbFlags) {
+            if (dbFlags === null || dbFlags === undefined || dbFlags === "") return "N/D";
+            const flags = Number(dbFlags);
+            if (!Number.isFinite(flags)) return "N/D";
+            const labels = [];
+            if (flags & 1) labels.push("Militar");
+            if (flags & 2) labels.push("Interesting");
+            if (flags & 4) labels.push("PIA");
+            if (flags & 8) labels.push("LADD");
+            const otherFlags = flags & ~15;
+            if (otherFlags) labels.push(`Otros: ${otherFlags}`);
+            return labels.length ? labels.join(", ") : "Sin flags reportados";
+        }
+
+        function formatTakeoffTime(isoString, timeZone) {
+            if (!isoString) return "N/D";
+            const date = new Date(isoString);
+            if (Number.isNaN(date.getTime())) return "N/D";
+            const options = {
+                day: "2-digit",
+                month: "2-digit",
+                year: "numeric",
+                hour: "2-digit",
+                minute: "2-digit"
+            };
+            if (timeZone) options.timeZone = timeZone;
+            return date.toLocaleString("es-ES", options);
+        }
+
+        function formatFlightDuration(minutes) {
+            if (typeof minutes !== "number" || !Number.isFinite(minutes) || minutes < 0) return "N/D";
+            const totalMinutes = Math.floor(minutes);
+            return `${Math.floor(totalMinutes / 60)}h ${totalMinutes % 60}m`;
+        }
+
+        function buildFlightOriginHtml(flight) {
+            const takeoffDetails = flight.takeoff_time
+                ? `
+                    <div class="popup-origin-cell"><span class="popup-origin-label">Estado</span><span class="popup-origin-value">${escapeHtml(flight.takeoff_type === "confirmed" ? "Despegue confirmado" : "En vuelo desde")}</span></div>
+                    <div class="popup-origin-cell"><span class="popup-origin-label">Tiempo en vuelo</span><span class="popup-origin-value">${escapeHtml(formatFlightDuration(flight.flight_duration_min))}</span></div>
+                    <div class="popup-origin-cell"><span class="popup-origin-label">Despegue (UTC)</span><span class="popup-origin-value">${escapeHtml(formatTakeoffTime(flight.takeoff_time, "UTC"))} UTC</span></div>
+                    <div class="popup-origin-cell"><span class="popup-origin-label">Hora local (navegador)</span><span class="popup-origin-value">${escapeHtml(formatTakeoffTime(flight.takeoff_time))}</span></div>
+                    <div class="popup-origin-cell"><span class="popup-origin-label">Origen registrado</span><span class="popup-origin-value">${escapeHtml(formatCoords(flight.origin_lat, flight.origin_lon))}</span></div>
+                `
+                : `
+                    <div class="popup-origin-cell">
+                        <span class="popup-origin-label">Seguimiento de despegue</span>
+                        <span class="popup-origin-value">N/D</span>
+                    </div>
+                `;
+            const hubText = flight.approaching_hub
+                ? `${flight.approaching_hub}${flight.approaching_hub_eta_min != null ? ` · ETA ${flight.approaching_hub_eta_min} min` : ""}`
+                : "N/D";
+            return `
+                <section class="popup-flight-section">
+                    <h3 class="popup-section-title">Vuelo / Origen</h3>
+                    <div class="popup-origin-grid">
+                        ${takeoffDetails}
+                        <div class="popup-origin-cell"><span class="popup-origin-label">Aproximación a hub</span><span class="popup-origin-value">${escapeHtml(hubText)}</span></div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function buildAdvancedTelemetryHtml(flight) {
+            const altitudeRows = [
+                popupTelemetryRow("Baro", flight.alt_baro, "ft"),
+                popupTelemetryRow("Geom", flight.alt_geom, "ft"),
+                popupTelemetryRow("Autopilot MCP", flight.nav_altitude_mcp, "ft"),
+                popupTelemetryRow("QNH", flight.nav_qnh, "hPa")
+            ];
+            const speedRows = [
+                popupTelemetryRow("GS", flight.gs, "kt"),
+                popupTelemetryRow("TAS", flight.tas, "kt"),
+                popupTelemetryRow("IAS", flight.ias, "kt"),
+                popupTelemetryRow("Mach", flight.mach)
+            ];
+            const rateRows = [
+                popupTelemetryRow("Baro", flight.baro_rate, "ft/min"),
+                popupTelemetryRow("Geom", flight.geom_rate, "ft/min")
+            ];
+            const headingRows = [
+                popupTelemetryRow("Track", flight.track, "°"),
+                popupTelemetryRow("True", flight.true_heading, "°"),
+                popupTelemetryRow("Mag", flight.mag_heading, "°"),
+                popupTelemetryRow("Nav", flight.nav_heading, "°")
+            ];
+            const atmosphereRows = [
+                popupTelemetryRow("Viento", flight.wd, "°"),
+                popupTelemetryRow("Vel. viento", flight.ws, "kt"),
+                popupTelemetryRow("Temp. exterior", flight.oat, "°C")
+            ];
+            const signalRows = [
+                popupTelemetryRow("Squawk", flight.squawk),
+                popupTelemetryRow("Emergencia ADS-B", flight.emergency),
+                popupTelemetryRow("Categoría", flight.category),
+                popupTelemetryRow("RSSI", flight.rssi, "dBFS"),
+                popupTelemetryRow("NIC", flight.nic),
+                popupTelemetryRow("NACp", flight.nac_p),
+                popupTelemetryRow("SIL", flight.sil),
+                popupTelemetryRow("Antigüedad de señal", flight.seen, "s"),
+                popupTelemetryRow("dbFlags", flight.dbFlags),
+                popupTelemetryRow("Flags decodificados", databaseFlagLabels(flight.dbFlags))
+            ];
+            return `
+                <details class="popup-details popup-telemetry">
+                    <summary>Telemetría avanzada (ADS-B)</summary>
+                    <div class="popup-details-body popup-tech-grid">
+                        ${popupTelemetrySection("Altitud", altitudeRows)}
+                        ${popupTelemetrySection("Velocidad", speedRows)}
+                        ${popupTelemetrySection("Ascenso / Descenso", rateRows)}
+                        ${popupTelemetrySection("Rumbo", headingRows)}
+                        ${popupTelemetrySection("Viento y temperatura", atmosphereRows)}
+                        ${popupTelemetrySection("Señal y precisión", signalRows, true)}
+                    </div>
+                </details>
+            `;
+        }
+
+        function buildAircraftPopupFooter(flight) {
+            const registration = flight.registration || "";
+            const icao24 = flight.icao24 || "";
+            const planespottersUrl = `https://www.planespotters.net/search?q=${encodeURIComponent(registration)}`;
+            const adsbUrl = `https://globe.adsb.lol/?icao=${encodeURIComponent(icao24)}`;
+            return `
+                <div class="popup-footer">
+                    <a class="btn-link" href="${escapeHtml(planespottersUrl)}" target="_blank" rel="noopener noreferrer">Planespotters ↗</a>
+                    <a class="btn-link" href="${escapeHtml(adsbUrl)}" target="_blank" rel="noopener noreferrer">ADSB.lol ↗</a>
+                    <button class="btn-copy btn-export-briefing" type="button">Exportar briefing</button>
+                </div>
+            `;
+        }
+
         const photoCache = new Map();
 
         async function loadAircraftPhoto(icao24, registration) {
@@ -1578,6 +1856,126 @@
                 return `[Backchannel Alert | ${sev}] ${item.title || location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km with no public summit on ${dateStr}.${reason} Source: ADSB.lol (ODbL 1.0).${src} Official aircraft presence does not confirm passenger identity.`;
             }
             return `[Anomaly | ${sev}] Unscheduled convergence near ${location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Official aircraft presence does not confirm passenger identity.`;
+        }
+
+        function briefingValue(value) {
+            if (value === null || value === undefined || value === "") return "N/D";
+            return String(value).replace(/\|/g, "\\|").replace(/\r?\n/g, " ");
+        }
+
+        function relatedFlightsForAlert(alert, state) {
+            const allFlights = [...(state.active_flights || []), ...(state.parked_flights || [])];
+            const ids = new Set(alert.icao24_list || []);
+            return allFlights.filter((flight) => ids.has(flight.icao24));
+        }
+
+        function findBriefingAlertForFlight(flight, state) {
+            const alerts = state.matches_and_anomalies || [];
+            return alerts.find((alert) => (alert.icao24_list || []).includes(flight.icao24)) || null;
+        }
+
+        function buildBriefingMarkdown(flights, alert, state) {
+            const flightList = Array.isArray(flights) ? flights : [];
+            const generated = state.generated_at ? new Date(state.generated_at) : new Date();
+            const timestamp = Number.isNaN(generated.getTime()) ? new Date().toISOString() : generated.toISOString();
+            const countries = new Set([
+                ...(alert && alert.countries ? alert.countries : []),
+                ...flightList.map((flight) => flight.country_code).filter(Boolean),
+            ]);
+            const pairs = (state.crisis_summary && state.crisis_summary.top_country_pairs) || [];
+            const matchedPair = pairs.find((pair) => (pair.pair || []).every((code) => countries.has(code)));
+            const pairCodes = (alert && alert.matched_crisis_pair)
+                || (matchedPair && matchedPair.pair)
+                || [];
+            const pairScore = alert && alert.context_score != null
+                ? alert.context_score
+                : (matchedPair ? matchedPair.score : null);
+            const headline = (alert && alert.context_headline)
+                || (matchedPair && matchedPair.title)
+                || "N/D";
+            const corroborationCount = alert && alert.corroboration_count != null
+                ? alert.corroboration_count
+                : (matchedPair ? matchedPair.corroboration_count || 0 : 0);
+            const officialStatus = alert && alert.official_status
+                ? alert.official_status
+                : "N/D";
+            const aircraftLines = flightList.length
+                ? flightList.map((flight) => {
+                    const altitude = flight.alt_baro != null ? flight.alt_baro : flight.altitude_ft;
+                    const altitudeLabel = typeof altitude === "number"
+                        ? `${altitude} ft`
+                        : briefingValue(altitude);
+                    return [
+                        `- Callsign: ${briefingValue(flight.callsign)} · Matrícula: ${briefingValue(flight.registration)} · ICAO24: ${briefingValue(flight.icao24)}`,
+                        `  - Modelo: ${briefingValue(flight.aircraft_type)} · País: ${briefingValue(flight.country || flight.country_code)}`,
+                        `  - alt_baro: ${altitudeLabel} · baro_rate: ${briefingValue(flight.baro_rate)} ft/min · gs: ${briefingValue(flight.gs != null ? flight.gs : flight.speed_kt)} kt`,
+                        `  - squawk: ${briefingValue(flight.squawk)} · emergency_squawk: ${flight.emergency_squawk ? "sí" : "no"}`,
+                        `  - approaching_hub: ${briefingValue(flight.approaching_hub)} · novel_hub: ${flight.novel_hub ? "sí" : "no"}`,
+                    ].join("\n");
+                }).join("\n")
+                : "- Datos de aeronave: N/D";
+
+            return [
+                `# Briefing Diplomatic Radar — ${briefingValue((alert && alert.title) || "Aeronave")}`,
+                "",
+                `- Fecha/hora UTC: ${timestamp}`,
+                "",
+                "## Aeronave(s)",
+                aircraftLines,
+                "",
+                "## Contexto geopolítico",
+                `- Par caliente: ${pairCodes.length ? pairCodes.join("–") : "N/D"}`,
+                `- Score del par: ${briefingValue(pairScore)}`,
+                `- Titular principal: ${briefingValue(headline)}`,
+                `- Estado oficial: ${briefingValue(officialStatus)}`,
+                `- Corroboration count: ${corroborationCount}`,
+                "",
+                "> La presencia de la aeronave no confirma quién viaja a bordo.",
+            ].join("\n");
+        }
+
+        async function copyBriefing(button, flights, alert, state) {
+            const text = buildBriefingMarkdown(flights, alert, state);
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(text);
+                } else {
+                    const textarea = document.createElement("textarea");
+                    textarea.value = text;
+                    textarea.style.position = "fixed";
+                    textarea.style.opacity = "0";
+                    document.body.appendChild(textarea);
+                    let copied;
+                    try {
+                        textarea.select();
+                        copied = document.execCommand("copy");
+                    } finally {
+                        textarea.remove();
+                    }
+                    if (!copied) throw new Error("El navegador no permitió copiar al portapapeles.");
+                }
+                button.textContent = "Briefing copiado";
+            } catch (error) {
+                console.error("No se pudo copiar el briefing:", error);
+                button.textContent = "No se pudo copiar";
+            }
+            button.disabled = true;
+            setTimeout(() => {
+                if (!button.isConnected) return;
+                button.textContent = "Exportar briefing";
+                button.disabled = false;
+            }, 1800);
+        }
+
+        function bindBriefingExport(card, flights, alert, state) {
+            const button = card.querySelector(".btn-export-briefing");
+            if (!button || button.dataset.briefingBound === "true") return;
+            button.dataset.briefingBound = "true";
+            button.addEventListener("click", (event) => {
+                event.preventDefault();
+                event.stopPropagation();
+                copyBriefing(button, flights, alert, state);
+            });
         }
 
         function getActiveState() {
@@ -1798,15 +2196,18 @@
                     const sev = (item.severity || "LOW").toUpperCase();
                     const isMatch = item.type === "summit_match";
                     const isBackchannel = item.type === "backchannel_alert";
+                    const isHubApproach = item.type === "hub_approach";
                     const locationLabel = item.city || `Coords ${formatCoords(item.lat, item.lon)}`;
                     const titleLabel = item.title || (isBackchannel
                         ? `Possible Backchannel (${locationLabel})`
                         : `Convergencia no programada (${locationLabel})`);
                     const countriesLabel = (item.countries || []).join(", ") || "—";
                     const icaoList = (item.icao24_list || []).map((c) => `<code>${escapeHtml(c)}</code>`).join(" ");
-                    const typeIcon = isMatch ? "🟢 " : (isBackchannel ? "🕵️ " : "🔴 ");
-                    const typeLabel = isMatch ? "Summit Match" : (isBackchannel ? "Backchannel Alert" : "Anomalía");
-                    const linkLabel = isMatch ? "Agenda ↗" : "Ver noticia ↗";
+                    const typeIcon = isMatch ? "🟢 " : (isBackchannel ? "🕵️ " : (isHubApproach ? "🛬 " : "🔴 "));
+                    const typeLabel = isMatch ? "Summit Match" : (isBackchannel ? "Backchannel Alert" : (isHubApproach ? "Aproximación a hub" : "Anomalía"));
+                    const linkLabel = isMatch
+                        ? (item.official_statement ? "Comunicado ↗" : "Agenda ↗")
+                        : "Ver noticia ↗";
 
                     const elWrap = document.createElement("div");
                     elWrap.className = "marker-alert-wrap";
@@ -1818,6 +2219,12 @@
                         <strong>${escapeHtml(typeLabel)} · ${escapeHtml(sev)}</strong><br/>
                         <b>${escapeHtml(titleLabel)}</b><br/>
                         Aviones: ${escapeHtml(item.aircraft_count)} (${escapeHtml(countriesLabel)})
+                        ${item.score != null ? `<br/>Puntuación: ${escapeHtml(item.score)}` : ""}
+                        ${item.context_score != null ? `<br/>Score del par caliente: ${escapeHtml(item.context_score)}` : ""}
+                        ${item.corroboration_count ? `<br/>Corroboraciones: ${escapeHtml(item.corroboration_count)}` : ""}
+                        ${item.official_silence_bonus ? `<br/>Silencio oficial (+${escapeHtml(item.official_silence_bonus)})` : ""}
+                        ${item.official_status ? `<br/>Estado oficial: <b>${escapeHtml(item.official_status)}</b>` : ""}
+                        ${item.novel_hub ? `<br/><b>Primera visita reciente en 90 días</b>` : ""}
                         ${item.hub ? `<br/>Hub neutral: <b>${escapeHtml(item.hub)}</b>` : ""}
                         ${item.context_reason ? `<br/><span style="color:#ff8fb8;">${escapeHtml(item.context_reason)}</span>` : (item.note ? `<br/><span>${escapeHtml(item.note)}</span>` : "")}
                     `;
@@ -1838,6 +2245,12 @@
                         <div class="card-meta">
                             ${escapeHtml(locationLabel)} · ${escapeHtml(item.aircraft_count)} aeronave(s)${item.parked_count ? ` (${escapeHtml(item.parked_count)} parked)` : ""}<br/>
                             Países: ${escapeHtml(countriesLabel)}
+                            ${item.score != null ? `<br/>Puntuación: ${escapeHtml(item.score)}` : ""}
+                            ${item.context_score != null ? `<br/>Score del par caliente: ${escapeHtml(item.context_score)}` : ""}
+                            ${item.corroboration_count ? `<br/>Corroboraciones: ${escapeHtml(item.corroboration_count)}` : ""}
+                            ${item.official_silence_bonus ? `<br/>Silencio oficial (+${escapeHtml(item.official_silence_bonus)})` : ""}
+                            ${item.official_status ? `<br/>Estado oficial: <b>${escapeHtml(item.official_status)}</b>` : ""}
+                            ${item.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
                             ${item.hub ? `<br/><span class="hub-tag">Hub neutral: ${escapeHtml(item.hub)}</span>` : ""}
                             ${!isBackchannel && item.note ? `<br/>${escapeHtml(item.note)}` : ""}
                             ${icaoList ? `<br/>ICAO24: ${icaoList}` : ""}
@@ -1845,6 +2258,7 @@
                         ${item.context_reason ? `<div class="context-box"><strong>Contexto OSINT:</strong> ${escapeHtml(item.context_reason)}</div>` : ""}
                         <div class="card-actions">
                             <button class="btn-copy" type="button">Copy Citation</button>
+                            <button class="btn-copy btn-export-briefing" type="button">Exportar briefing</button>
                             ${item.source_url ? `<a class="btn-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>` : ""}
                         </div>
                     `;
@@ -1863,6 +2277,7 @@
                             setTimeout(() => (btn.textContent = "Copy Citation"), 1500);
                         });
                     });
+                    bindBriefingExport(card, relatedFlightsForAlert(item, state), item, state);
 
                     alertsContainer.appendChild(card);
                 });
@@ -1906,6 +2321,7 @@
                         <div class="popup-subhead">
                             <span class="popup-reg">${escapeHtml(f.registration)}</span>
                             ${callsign ? `<span class="popup-callsign">${escapeHtml(callsign)}</span>` : ""}
+                            <span class="popup-icao">ICAO24 ${escapeHtml(f.icao24 || "N/D")}</span>
                         </div>
                         <div id="popup-photo-${escapeHtml(photoKey)}" class="popup-photo-wrap"></div>
                         <a class="popup-model" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.aircraft_type)} ↗</a>
@@ -1924,19 +2340,29 @@
                                 <span class="popup-stat-value">${escapeHtml(hdgLabel)}</span>
                             </div>
                         </div>
+                        ${buildFlightOriginHtml(f)}
+                        ${buildAdvancedTelemetryHtml(f)}
                         <details class="popup-details">
-                            <summary>Datos técnicos y OSINT</summary>
+                            <summary>Detalles de seguimiento</summary>
                             <div class="popup-details-body">
-                                <div class="popup-detail-row"><span>ICAO24</span><code>${escapeHtml(f.icao24 || "—")}</code></div>
                                 <div class="popup-detail-row"><span>Coordenadas</span><code>${escapeHtml(formatCoords(f.lat, f.lon))}</code></div>
                                 <div class="popup-detail-row"><span>Última señal</span><span>${escapeHtml(formatTime(f.last_seen_at))}</span></div>
                                 <div class="popup-detail-row"><span>Estado</span><span>${isMatched ? "Match cumbre" : (onGround ? "En tierra" : "En vuelo")}</span></div>
                             </div>
                         </details>
+                        ${buildAircraftPopupFooter(f)}
                     `;
 
-                    const popup = new maplibregl.Popup({ offset: 14 }).setHTML(popupHtml);
-                    popup.on("open", () => loadAircraftPhoto(f.icao24, f.registration));
+                    const popup = new maplibregl.Popup({ offset: 14, maxWidth: "420px" }).setHTML(popupHtml);
+                    popup.on("open", () => {
+                        loadAircraftPhoto(f.icao24, f.registration);
+                        bindBriefingExport(
+                            popup.getElement(),
+                            [f],
+                            findBriefingAlertForFlight(f, state),
+                            state
+                        );
+                    });
 
                     const marker = new maplibregl.Marker({ element: el })
                         .setLngLat([f.lon, f.lat])
@@ -1952,16 +2378,25 @@
                                 ${escapeHtml(f.registration)}${callsign ? ` · <code>${escapeHtml(callsign)}</code>` : ""}
                             </div>
                             <span class="badge ${onGround ? "ground" : "air"}">${onGround ? "TIERRA" : "VUELO"}</span>
+                            ${f.novel_hub ? `<span class="badge sev-${escapeHtml(f.severity || "HIGH")}">HIGH · VISITA NOVEDOSA</span>` : ""}
                         </div>
                         <div class="card-meta">
                             ${escapeHtml(f.country)} (${escapeHtml(f.country_code)}) · ${escapeHtml(f.aircraft_type)}<br/>
                             Alt: ${escapeHtml(altLabel)} | Vel: ${escapeHtml(f.speed_kt)} kt | HDG: ${escapeHtml(hdgLabel)}
+                            ${f.approaching_hub ? `<br/>En descenso hacia ${escapeHtml(f.approaching_hub)} · ${escapeHtml(f.approaching_hub_dist_km)} km · ETA ${escapeHtml(f.approaching_hub_eta_min)} min` : ""}
+                            ${f.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
+                            ${f.emergency_squawk ? `<br/><strong>Squawk de emergencia: ${escapeHtml(f.squawk)}</strong>` : ""}
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-copy btn-export-briefing" type="button">Exportar briefing</button>
                         </div>
                     `;
-                    card.addEventListener("click", () => {
+                    card.addEventListener("click", (event) => {
+                        if (event.target.closest(".btn-export-briefing")) return;
                         map.flyTo({ center: [f.lon, f.lat], zoom: 9, speed: 1.2 });
                         marker.togglePopup();
                     });
+                    bindBriefingExport(card, [f], findBriefingAlertForFlight(f, state), state);
                     flightsContainer.appendChild(card);
                 });
             }
@@ -1994,6 +2429,8 @@
                         </div>
                         <div class="popup-subhead">
                             <span class="popup-reg">${escapeHtml(f.registration)}</span>
+                            ${f.callsign ? `<span class="popup-callsign">${escapeHtml(f.callsign)}</span>` : ""}
+                            <span class="popup-icao">ICAO24 ${escapeHtml(f.icao24 || "N/D")}</span>
                         </div>
                         <div id="popup-photo-${escapeHtml(photoKey)}" class="popup-photo-wrap"></div>
                         <a class="popup-model" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(f.aircraft_type)} ↗</a>
@@ -2012,18 +2449,28 @@
                                 <span class="popup-stat-value">Estacionada</span>
                             </div>
                         </div>
+                        ${buildFlightOriginHtml(f)}
+                        ${buildAdvancedTelemetryHtml(f)}
                         <details class="popup-details">
-                            <summary>Datos técnicos y OSINT</summary>
+                            <summary>Detalles de seguimiento</summary>
                             <div class="popup-details-body">
-                                <div class="popup-detail-row"><span>ICAO24</span><code>${escapeHtml(f.icao24 || "—")}</code></div>
                                 <div class="popup-detail-row"><span>Coordenadas</span><code>${escapeHtml(formatCoords(f.lat, f.lon))}</code></div>
                                 <div class="popup-detail-row"><span>Fecha/Hora</span><span>${escapeHtml(formatTime(f.last_seen_at))}</span></div>
                             </div>
                         </details>
+                        ${buildAircraftPopupFooter(f)}
                     `;
 
-                    const popup = new maplibregl.Popup({ offset: 14 }).setHTML(popupHtml);
-                    popup.on("open", () => loadAircraftPhoto(f.icao24, f.registration));
+                    const popup = new maplibregl.Popup({ offset: 14, maxWidth: "420px" }).setHTML(popupHtml);
+                    popup.on("open", () => {
+                        loadAircraftPhoto(f.icao24, f.registration);
+                        bindBriefingExport(
+                            popup.getElement(),
+                            [f],
+                            findBriefingAlertForFlight(f, state),
+                            state
+                        );
+                    });
 
                     const marker = new maplibregl.Marker({ element: el })
                         .setLngLat([f.lon, f.lat])
@@ -2037,16 +2484,25 @@
                         <div class="card-top">
                             <div class="card-title">${escapeHtml(f.registration)} · ${escapeHtml(f.country_code)}</div>
                             <span class="badge parked">PARKED</span>
+                            ${f.novel_hub ? `<span class="badge sev-${escapeHtml(f.severity || "HIGH")}">HIGH · VISITA NOVEDOSA</span>` : ""}
                         </div>
                         <div class="card-meta">
                             ${escapeHtml(f.country)} · ${escapeHtml(f.aircraft_type)}<br/>
                             Última señal: <b>${escapeHtml(agoLabel)}</b> · Coords: ${escapeHtml(formatCoords(f.lat, f.lon))}
+                            ${f.went_dark_near_hub ? `<br/><strong>Posible aterrizaje: transpondedor desaparecido cerca de un hub</strong>` : ""}
+                            ${f.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
+                            ${f.emergency_squawk ? `<br/><strong>Squawk de emergencia: ${escapeHtml(f.squawk)}</strong>` : ""}
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn-copy btn-export-briefing" type="button">Exportar briefing</button>
                         </div>
                     `;
-                    card.addEventListener("click", () => {
+                    card.addEventListener("click", (event) => {
+                        if (event.target.closest(".btn-export-briefing")) return;
                         map.flyTo({ center: [f.lon, f.lat], zoom: 9, speed: 1.2 });
                         marker.togglePopup();
                     });
+                    bindBriefingExport(card, [f], findBriefingAlertForFlight(f, state), state);
                     parkedContainer.appendChild(card);
                 });
             }
@@ -2087,9 +2543,12 @@
                         <div class="card-meta">
                             ${escapeHtml((h.countries || []).join(", ") || "—")} · ${escapeHtml(h.aircraft_count || 0)} aeronave(s)<br/>
                             ${escapeHtml(formatTime(h.first_seen_at))} → ${escapeHtml(formatTime(h.last_seen_at))}
+                            ${h.official_status ? `<br/>Estado oficial: ${escapeHtml(h.official_status)}` : ""}
+                            ${h.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
                         </div>
                         <div class="card-actions">
                             <button class="btn-copy" type="button">Copy Citation</button>
+                            <button class="btn-copy btn-export-briefing" type="button">Exportar briefing</button>
                             ${h.source_url ? `<a class="btn-link" href="${escapeHtml(h.source_url)}" target="_blank" rel="noopener noreferrer">Fuente ↗</a>` : ""}
                         </div>
                     `;
@@ -2107,6 +2566,7 @@
                             setTimeout(() => (btn.textContent = "Copy Citation"), 1500);
                         });
                     });
+                    bindBriefingExport(card, relatedFlightsForAlert(h, state), h, state);
                     historyContainer.appendChild(card);
                 });
             }
@@ -2126,7 +2586,7 @@
             const pairsHtml = pairs.length
                 ? `<div class="card-meta" style="margin-bottom:6px;">
                      <strong>Pares calientes:</strong>
-                     ${pairs.map((p) => `<span class="badge intel">${escapeHtml(p.pair.join("–"))} (${escapeHtml(p.score)})</span>`).join(" ")}
+                     ${pairs.map((p) => `<span class="badge intel">${escapeHtml(p.pair.join("–"))} (${escapeHtml(p.score)})${p.corroboration_count ? ` · +${escapeHtml(p.corroboration_count)} corr.` : ""}</span>`).join(" ")}
                    </div>`
                 : "";
 
@@ -2138,6 +2598,7 @@
                     </div>
                     <div class="card-meta">
                         ${escapeHtml(h.source)} · ${(h.countries || []).map(escapeHtml).join(", ")} · ${escapeHtml(formatTimeAgo(h.published_at))}
+                        ${h.corroboration_count ? ` · ${escapeHtml(h.corroboration_count)} corroboración(es)` : ""}
                     </div>
                     <div class="card-actions">
                         <a class="btn-link" href="${escapeHtml(h.url)}" target="_blank" rel="noopener noreferrer">Leer noticia ↗</a>
