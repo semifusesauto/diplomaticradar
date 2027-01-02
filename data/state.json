@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T12:32:05.184916Z",
+  "generated_at": "2027-01-02T12:44:05.434206Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T12:32:05.082962Z",
+    "updated_at": "2027-01-02T12:44:05.317496Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
@@ -22,15 +22,15 @@
     "top_hotspots": [
       {
         "country_code": "IR",
-        "score": 371.20000000000005
+        "score": 364.1
       },
       {
         "country_code": "IL",
-        "score": 239.7
+        "score": 209.2
       },
       {
         "country_code": "RU",
-        "score": 165.49999999999994
+        "score": 162.49999999999994
       },
       {
         "country_code": "UA",
@@ -38,7 +38,7 @@
       },
       {
         "country_code": "US",
-        "score": 123.99999999999999
+        "score": 121.39999999999999
       },
       {
         "country_code": "NATO",
@@ -51,8 +51,8 @@
           "IL",
           "IR"
         ],
-        "score": 225.5,
-        "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+        "score": 202.5,
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
         "corroboration_count": 0
       },
       {
@@ -69,7 +69,7 @@
           "IR",
           "US"
         ],
-        "score": 83.00000000000001,
+        "score": 90.9,
         "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
         "corroboration_count": 1
       },

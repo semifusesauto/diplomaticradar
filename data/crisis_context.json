@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:32:05.082962Z",
+  "updated_at": "2027-01-02T12:44:05.317496Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
@@ -315,25 +315,25 @@
       "country_code": "IR",
       "country": "Iran",
       "mentions": 89,
-      "score": 371.20000000000005,
+      "score": 364.1,
       "corroboration_count": 2,
-      "sample_title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "sample_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+      "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
+      "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
       "country_code": "IL",
       "country": "Israel",
-      "mentions": 53,
-      "score": 239.7,
+      "mentions": 49,
+      "score": 209.2,
       "corroboration_count": 0,
-      "sample_title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "sample_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+      "sample_title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "sample_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "country_code": "RU",
       "country": "Russia",
-      "mentions": 43,
-      "score": 165.49999999999994,
+      "mentions": 42,
+      "score": 162.49999999999994,
       "corroboration_count": 0,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
@@ -350,8 +350,8 @@
     {
       "country_code": "US",
       "country": "United States",
-      "mentions": 39,
-      "score": 123.99999999999999,
+      "mentions": 38,
+      "score": 121.39999999999999,
       "corroboration_count": 1,
       "sample_title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
@@ -402,13 +402,13 @@
       "sample_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5"
     },
     {
-      "country_code": "CN",
-      "country": "China",
-      "mentions": 7,
-      "score": 14.700000000000001,
+      "country_code": "TR",
+      "country": "Turkey",
+      "mentions": 5,
+      "score": 18.0,
       "corroboration_count": 0,
-      "sample_title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "sample_url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss"
+      "sample_title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
+      "sample_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5"
     },
     {
       "country_code": "LB",
@@ -427,15 +427,6 @@
       "corroboration_count": 0,
       "sample_title": "How fresh attacks on Iran by US and Israel have unfolded",
       "sample_url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "country_code": "TR",
-      "country": "Turkey",
-      "mentions": 4,
-      "score": 12.0,
-      "corroboration_count": 0,
-      "sample_title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
-      "sample_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5"
     },
     {
       "country_code": "BE",
@@ -463,6 +454,15 @@
       "corroboration_count": 0,
       "sample_title": "U.S. and Israel reignite Iran conflict with wave of attacks - The Japan Times",
       "sample_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5"
+    },
+    {
+      "country_code": "CN",
+      "country": "China",
+      "mentions": 5,
+      "score": 8.7,
+      "corroboration_count": 0,
+      "sample_title": "Xinhua News | China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
+      "sample_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQWw1OEI5ZVFGTEVubTVOVVNNSzNsYWxSTEkwZ0NrdDlTbDF5TE1hNkx2NHZlSUZzXzdmb0w3a3F3UXNkSmdCenRQTHV5TXZmeVZLeWJ5bGdyRzVmaXF2WEFrckxXZnB3Zkl2WHZaZFpZMXdaaVFNamZHdzM?oc=5"
     },
     {
       "country_code": "CA",
@@ -498,12 +498,12 @@
         "IL",
         "IR"
       ],
-      "mentions": 47,
-      "score": 225.5,
+      "mentions": 44,
+      "score": 202.5,
       "corroboration_count": 0,
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "published_at": "2027-01-02T11:26:54Z"
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "source_url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T06:53:12Z"
     },
     {
       "pair": [
@@ -522,8 +522,8 @@
         "IR",
         "US"
       ],
-      "mentions": 19,
-      "score": 83.00000000000001,
+      "mentions": 20,
+      "score": 90.9,
       "corroboration_count": 1,
       "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
@@ -567,18 +567,6 @@
     },
     {
       "pair": [
-        "IL",
-        "US"
-      ],
-      "mentions": 5,
-      "score": 21.5,
-      "corroboration_count": 0,
-      "title": "Saeed Jalili, Leading Opponent of Nuclear Diplomacy with Washington, Killed in US-Israeli Strikes - IranWire",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVBBdENTWE1vQXVrVjZhb1YzWDk3ekJRQ3FqU1J5N3hJazRqUk1LZW8zYkZsa0pwUFVrRE80YkxYZ1ZScVBlNEhvaWJDOUZKdHoxTEZNM3A5OWJCSGVzZWxhTlM2T2tWcjNYN1BHSFF6aGRZZHUteXRJbXhkdEJKaV9BYkdJbTg3cGtnOXdnOW1uTXdYWXM0THJsNW9XakxYY2UtbXdGWGNQVnJPSDhhOFROdXc2WUQtaVZvbFg5LWdPR1UySjEwVnRNeWw?oc=5",
-      "published_at": "2027-01-02T09:15:53Z"
-    },
-    {
-      "pair": [
         "IR",
         "PK"
       ],
@@ -600,6 +588,18 @@
       "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjdZbWRSaFFQekpFZDNoSVVTTGFWN21BeUN6WGtSLTBuN1FNNzNzRFY1TEVENjVoS1A3SkpENk9fY1M3OVE5U0dlWmx2RHN2amVCLUgtbDNDMDZVSEJITU9vRDRGNFp2Yi1FaWNBNWd5RE5lc2NRLUVhcWRBeG9HWDRSYlBBbUdqVHZMSUZFcGJudmFEdFY2dEExS1FNSkJCVS14Q0ZoaTZwYXZWQUJhMXlPb2FaYm4zSlVjOEZWbGRxVWRRSFJmcEdjZWttX2otWnI3dlNkZWROek9id2V4aA?oc=5",
       "published_at": "2027-01-02T10:43:01Z"
+    },
+    {
+      "pair": [
+        "IR",
+        "TR"
+      ],
+      "mentions": 3,
+      "score": 15.0,
+      "corroboration_count": 0,
+      "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
+      "published_at": "2027-01-02T08:13:23Z"
     },
     {
       "pair": [
@@ -700,6 +700,18 @@
     {
       "pair": [
         "IL",
+        "US"
+      ],
+      "mentions": 3,
+      "score": 9.0,
+      "corroboration_count": 0,
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict - The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
+      "published_at": "2027-01-01T22:58:00Z"
+    },
+    {
+      "pair": [
+        "IL",
         "JP"
       ],
       "mentions": 2,
@@ -747,15 +759,15 @@
     },
     {
       "pair": [
-        "IR",
+        "IL",
         "TR"
       ],
       "mentions": 2,
       "score": 9.0,
       "corroboration_count": 0,
-      "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
-      "published_at": "2027-01-02T08:13:23Z"
+      "title": "Türkiye offers to revive Iran diplomacy as US-Israeli strikes fuel regional tensions - Türkiye Today",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFpESWtsLVJleHBxbXVUcFZmWFRRMUR6Y3pqMDdkcjRaVUVhc3M4N2hiNm5vQXFldENHU1NIWE81S1lNMGtUMDJxNWdBNzc1ZEtrbEhyamZRSFBVYUZmeV94eTBzYUxrYWItWDNMS1pfTGJ6NDZ1VjVOd0dmSUtmRFBaTWhfd3ZuODdxNTdQTEtRU0x3c2syVUtDRVhsSTlnaWZWTjFGTTlwSUZUdVZFd1JfelA4MnpIYk90OVZ2Mm5SMjE5Z2RV?oc=5",
+      "published_at": "2027-01-02T12:20:00Z"
     },
     {
       "pair": [
@@ -780,39 +792,9 @@
       "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
       "published_at": "2027-01-02T08:13:23Z"
-    },
-    {
-      "pair": [
-        "CN",
-        "IL"
-      ],
-      "mentions": 3,
-      "score": 9.0,
-      "corroboration_count": 0,
-      "title": "Update: China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MZzZRTmw4MG43bWY1T2gyLXZWSUx2dTM1dzIxTFBDYzNQSkREb21qckpPRkY4SUs4S1pFdFpQQlJVdDNhS2I2QjUxT1ByZ2g2bE1kaVh1YWp6OHR4THlqc29Wbk1XWXlKWXgwdW42bGczMXFDMjhaWTB5R2Y?oc=5",
-      "published_at": "2027-01-02T09:47:17Z"
     }
   ],
   "headlines": [
-    {
-      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "published_at": "2027-01-02T11:26:54Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR"
-      ],
-      "keywords": [
-        "war",
-        "strike",
-        "escalation"
-      ],
-      "score": 15.0,
-      "corroboration_count": 0
-    },
     {
       "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
       "source": "Google News Diplomatic Voices",
@@ -923,6 +905,38 @@
       "corroboration_count": 0
     },
     {
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "published_at": "2027-01-02T12:32:39Z",
+      "source_type": "news",
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "war"
+      ],
+      "score": 7.5,
+      "corroboration_count": 0
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-02T12:31:31Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR"
+      ],
+      "keywords": [
+        "nuclear"
+      ],
+      "score": 7.5,
+      "corroboration_count": 0
+    },
+    {
       "title": "Russia and Ukraine enter 2-day New Year's ceasefire and swap hundreds more prisoners - New Castle News",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTWdYMUlXMjZZYjVyWFlJTmlTa29OZ1lMWG5aM0sxRV90blhPZUxwbE1VV3VHb3RRWExHWWpEWWlaM0diZDRNS3ROaHYtWWRGU2VfZVJJTEVsWjIzMzVsWWF2Wk9Rd3N6d1Y3dFlUQk9ESkZ6WnphaU0tNG9HUG42bnYxeXhsS1drSlBWak5kNnVaQUVSUGZZdFdELURqeHdnRW4tZjNIQlhKSEQ4T09MczVKaldnLXo2MENNRkRsdFA5MEF2ZHJMSnZpMkprZFpMOXZHX3YxVVFqazF6SnFJREIwbEhuVmFrYWlvSTFrWFBIQzN1bHdHajdPZGRMWU5kZDJkTXZwVQ?oc=5",
@@ -934,6 +948,22 @@
       ],
       "keywords": [
         "ceasefire"
+      ],
+      "score": 7.5,
+      "corroboration_count": 0
+    },
+    {
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "published_at": "2027-01-02T12:08:01Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR"
+      ],
+      "keywords": [
+        "escalation"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -954,22 +984,6 @@
       ],
       "keywords": [
         "missile"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T11:13:58Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR"
-      ],
-      "keywords": [
-        "nuclear"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -1050,38 +1064,6 @@
       ],
       "keywords": [
         "sanctions"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "TIMELINE: How 10 months of US-Israeli war on Iran unfolded - TRT World",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56dXh5MWp0bTQ5bXlOcHRxZl8zN3A1T3dLMENZY1p6NkdQQVVpWkx1YlVUQmhDRW56WXhOX09aNHFmTVZ5WkF0RkRlWEItX2NkLWRWQ3NESXM?oc=5",
-      "published_at": "2027-01-02T09:15:58Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "IR"
-      ],
-      "keywords": [
-        "war"
-      ],
-      "score": 7.5,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Saeed Jalili, Leading Opponent of Nuclear Diplomacy with Washington, Killed in US-Israeli Strikes - IranWire",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVBBdENTWE1vQXVrVjZhb1YzWDk3ekJRQ3FqU1J5N3hJazRqUk1LZW8zYkZsa0pwUFVrRE80YkxYZ1ZScVBlNEhvaWJDOUZKdHoxTEZNM3A5OWJCSGVzZWxhTlM2T2tWcjNYN1BHSFF6aGRZZHUteXRJbXhkdEJKaV9BYkdJbTg3cGtnOXdnOW1uTXdYWXM0THJsNW9XakxYY2UtbXdGWGNQVnJPSDhhOFROdXc2WUQtaVZvbFg5LWdPR1UySjEwVnRNeWw?oc=5",
-      "published_at": "2027-01-02T09:15:53Z",
-      "source_type": "news",
-      "countries": [
-        "IL",
-        "US"
-      ],
-      "keywords": [
-        "nuclear"
       ],
       "score": 7.5,
       "corroboration_count": 0
@@ -1250,6 +1232,23 @@
       "corroboration_count": 1
     },
     {
+      "title": "Türkiye offers to revive Iran diplomacy as US-Israeli strikes fuel regional tensions - Türkiye Today",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFpESWtsLVJleHBxbXVUcFZmWFRRMUR6Y3pqMDdkcjRaVUVhc3M4N2hiNm5vQXFldENHU1NIWE81S1lNMGtUMDJxNWdBNzc1ZEtrbEhyamZRSFBVYUZmeV94eTBzYUxrYWItWDNMS1pfTGJ6NDZ1VjVOd0dmSUtmRFBaTWhfd3ZuODdxNTdQTEtRU0x3c2syVUtDRVhsSTlnaWZWTjFGTTlwSUZUdVZFd1JfelA4MnpIYk90OVZ2Mm5SMjE5Z2RV?oc=5",
+      "published_at": "2027-01-02T12:20:00Z",
+      "source_type": "news",
+      "countries": [
+        "IL",
+        "IR",
+        "TR"
+      ],
+      "keywords": [
+        "tensions"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
       "title": "Iran’s top security official vows retaliation",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
@@ -1415,6 +1414,22 @@
       "corroboration_count": 0
     },
     {
+      "title": "Trump Says He Wants Victory, Not Talks With Iran - 조선일보",
+      "source": "Google News Diplomatic Voices",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORFhTNDJRSlE2U2J1SkdVbzZjOWpnYTJUMXBrOEdhbGd4Sk9rcGwwT21KWno3Rmw0OTZNVFJTX0p3WEdOdVBYcHBVaE40WFYtX3ZWY3RhQ2U0djhFc1VBLXpfNDY5WG1tQmNHcW8yTDA1aFY4ZVM3Vkk3UWJoRjNEdDhaSzI?oc=5",
+      "published_at": "2027-01-02T09:27:49Z",
+      "source_type": "diplomatic_monitoring",
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "keywords": [
+        "talks"
+      ],
+      "score": 6.0,
+      "corroboration_count": 0
+    },
+    {
       "title": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel - Türkiye Today",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
@@ -1440,22 +1455,6 @@
       "source_type": "news",
       "countries": [
         "AE",
-        "IR"
-      ],
-      "keywords": [
-        "conflict"
-      ],
-      "score": 6.0,
-      "corroboration_count": 0
-    },
-    {
-      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up - Bloomberg.com",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5",
-      "published_at": "2027-01-02T07:26:00Z",
-      "source_type": "news",
-      "countries": [
-        "IN",
         "IR"
       ],
       "keywords": [
