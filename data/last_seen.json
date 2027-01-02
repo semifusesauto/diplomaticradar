@@ -1,1 +1,23 @@
-{}
+{
+  "33ffaf": {
+    "icao24": "33ffaf",
+    "registration": "MM62243",
+    "country": "Italy",
+    "country_code": "IT",
+    "aircraft_type": "Airbus A319CJ",
+    "operator": "Aeronautica Militare (31 Stormo)",
+    "lat": 40.319275,
+    "lon": 12.817322,
+    "altitude_ft": 27000,
+    "last_seen_at": "2027-01-02T07:46:32.354654Z",
+    "status": "IN_FLIGHT",
+    "trail": [
+      {
+        "lat": 40.31927,
+        "lon": 12.81732,
+        "altitude_ft": 27000,
+        "ts": "2027-01-02T07:46:32.354654Z"
+      }
+    ]
+  }
+}
