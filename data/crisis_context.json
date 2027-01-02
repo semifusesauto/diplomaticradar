@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:26:32.993387Z",
+  "updated_at": "2027-01-02T01:51:04.413773Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
@@ -9,40 +9,40 @@
     {
       "country_code": "UA",
       "country": "Ukraine",
-      "mentions": 44,
-      "score": 241,
+      "mentions": 43,
+      "score": 234,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
     },
     {
       "country_code": "RU",
       "country": "Russia",
-      "mentions": 42,
-      "score": 231,
+      "mentions": 41,
+      "score": 224,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
     },
     {
       "country_code": "IL",
       "country": "Israel",
-      "mentions": 19,
-      "score": 66,
+      "mentions": 18,
+      "score": 64,
       "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
       "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
     },
     {
       "country_code": "IR",
       "country": "Iran",
-      "mentions": 19,
-      "score": 62,
+      "mentions": 20,
+      "score": 64,
       "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
       "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
     },
     {
       "country_code": "US",
       "country": "United States",
-      "mentions": 16,
-      "score": 60,
+      "mentions": 15,
+      "score": 58,
       "sample_title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "sample_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
@@ -95,14 +95,6 @@
       "sample_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "country_code": "AE",
-      "country": "UAE",
-      "mentions": 1,
-      "score": 7,
-      "sample_title": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-      "sample_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0JHYXJzTGUzR2lLMVFyb3VqSlZiMVJsWElueU5xV1NCek82Q1JodmJxR2VLS3dsaUxDY2lXQU9YdlRiLXZtLS1UWkhyNnM3RjcxYjVfYlhzS09xRVo4NkVxYnNGcVEzT0FUczB6YkJvQk1TRGNaZ0VweU1WZmxkcXVJenpzbUFjQXFiSXZ3X015R2paeGI1ZHBqV2MwTGRQUkJCZzRFUUYzdUlDcU96NldjRUZ4ME1zc0JOZXJfTHFxZ2J6SUxjb0dRLTBXelh6TFV4Ny1hOE1IWjlkUHVucHk5OVN4M0J1dFFzSQ?oc=5"
-    },
-    {
       "country_code": "GB",
       "country": "United Kingdom",
       "mentions": 2,
@@ -127,14 +119,6 @@
       "sample_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5"
     },
     {
-      "country_code": "SY",
-      "country": "Syria",
-      "mentions": 1,
-      "score": 2,
-      "sample_title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "sample_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
-    },
-    {
       "country_code": "YE",
       "country": "Yemen",
       "mentions": 1,
@@ -149,11 +133,11 @@
         "RU",
         "UA"
       ],
-      "mentions": 39,
-      "score": 218,
+      "mentions": 38,
+      "score": 211,
       "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-      "published_at": "2027-01-02T00:12:00Z"
+      "published_at": "2027-01-02T00:39:00Z"
     },
     {
       "pair": [
@@ -193,8 +177,8 @@
         "IR",
         "US"
       ],
-      "mentions": 8,
-      "score": 22,
+      "mentions": 7,
+      "score": 20,
       "title": "Did Iran supply Cuba with drones? What we know about US claims",
       "source_url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
       "published_at": "2027-01-01T22:32:50Z"
@@ -322,28 +306,6 @@
     },
     {
       "pair": [
-        "AE",
-        "RU"
-      ],
-      "mentions": 1,
-      "score": 7,
-      "title": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0JHYXJzTGUzR2lLMVFyb3VqSlZiMVJsWElueU5xV1NCek82Q1JodmJxR2VLS3dsaUxDY2lXQU9YdlRiLXZtLS1UWkhyNnM3RjcxYjVfYlhzS09xRVo4NkVxYnNGcVEzT0FUczB6YkJvQk1TRGNaZ0VweU1WZmxkcXVJenpzbUFjQXFiSXZ3X015R2paeGI1ZHBqV2MwTGRQUkJCZzRFUUYzdUlDcU96NldjRUZ4ME1zc0JOZXJfTHFxZ2J6SUxjb0dRLTBXelh6TFV4Ny1hOE1IWjlkUHVucHk5OVN4M0J1dFFzSQ?oc=5",
-      "published_at": "2027-01-01T17:48:20Z"
-    },
-    {
-      "pair": [
-        "AE",
-        "UA"
-      ],
-      "mentions": 1,
-      "score": 7,
-      "title": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0JHYXJzTGUzR2lLMVFyb3VqSlZiMVJsWElueU5xV1NCek82Q1JodmJxR2VLS3dsaUxDY2lXQU9YdlRiLXZtLS1UWkhyNnM3RjcxYjVfYlhzS09xRVo4NkVxYnNGcVEzT0FUczB6YkJvQk1TRGNaZ0VweU1WZmxkcXVJenpzbUFjQXFiSXZ3X015R2paeGI1ZHBqV2MwTGRQUkJCZzRFUUYzdUlDcU96NldjRUZ4ME1zc0JOZXJfTHFxZ2J6SUxjb0dRLTBXelh6TFV4Ny1hOE1IWjlkUHVucHk5OVN4M0J1dFFzSQ?oc=5",
-      "published_at": "2027-01-01T17:48:20Z"
-    },
-    {
-      "pair": [
         "GB",
         "IR"
       ],
@@ -418,6 +380,28 @@
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says - CNBC",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5",
       "published_at": "2026-12-31T05:39:43Z"
+    },
+    {
+      "pair": [
+        "LB",
+        "PS"
+      ],
+      "mentions": 1,
+      "score": 3,
+      "title": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy - Al-Monitor",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVZROV9idkozYTBXZnNTSmpXWnhYcVo0dGcyRHJJeG50LUQycm1UTTdBZHZWYTBocDBINzBxc3hZM0lsT09HMkd5VGhZMzN6Yld4RkdFaHF6cmJsNVdoZEgyRUtSa0MtVWw2cWF5ek5CSUJ1SGgtVDV2SnQwLU9WVjVSNjhIV2N3UlYwWnV2Y2dzNUM5MnpvMXdkeWlqMTJCS2VUMjZyVQ?oc=5",
+      "published_at": "2027-01-01T11:33:41Z"
+    },
+    {
+      "pair": [
+        "GB",
+        "US"
+      ],
+      "mentions": 1,
+      "score": 2,
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T23:42:46Z"
     }
   ],
   "headlines": [
@@ -425,7 +409,7 @@
       "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
-      "published_at": "2027-01-02T00:12:00Z",
+      "published_at": "2027-01-02T00:39:00Z",
       "countries": [
         "RU",
         "UA"
@@ -562,22 +546,6 @@
         "war"
       ],
       "score": 8
-    },
-    {
-      "title": "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR0JHYXJzTGUzR2lLMVFyb3VqSlZiMVJsWElueU5xV1NCek82Q1JodmJxR2VLS3dsaUxDY2lXQU9YdlRiLXZtLS1UWkhyNnM3RjcxYjVfYlhzS09xRVo4NkVxYnNGcVEzT0FUczB6YkJvQk1TRGNaZ0VweU1WZmxkcXVJenpzbUFjQXFiSXZ3X015R2paeGI1ZHBqV2MwTGRQUkJCZzRFUUYzdUlDcU96NldjRUZ4ME1zc0JOZXJfTHFxZ2J6SUxjb0dRLTBXelh6TFV4Ny1hOE1IWjlkUHVucHk5OVN4M0J1dFFzSQ?oc=5",
-      "published_at": "2027-01-01T17:48:20Z",
-      "countries": [
-        "AE",
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "negotiations",
-        "war"
-      ],
-      "score": 7
     },
     {
       "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
@@ -912,7 +880,7 @@
       "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - WBAL-TV",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2tFT2hGX0Z2UWE3bXowLVpGUlFzT19DRXZmVWtGWW5OZ29RTmY1WC1JMEh1cHJJY0trWU1EM1dTN1BGcnRyd0xwSjJYWklsT0FyY2FtYjZCNm5iSWtpTzctRlliYlFMVDNzaXhUWFFGZzhJVUhWSWhnMTFkOFVvdnk2UHo5ZnFXVUxReVFZdHdlenY1UEw4aVJCX00xXzg?oc=5",
-      "published_at": "2027-01-01T13:44:23Z",
+      "published_at": "2027-01-01T13:37:00Z",
       "countries": [
         "RU",
         "UA"
@@ -999,6 +967,20 @@
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlhUZGJBQ3F1MlpsbjZ1QWktNl9ZUGs1NHlwTEZmM2RNZVdzWU4yRXh4NExTMDlrOTVhQ3ViOGpHQmd5bXJfeXJuRXVZWFMyZzVELWhqSWI0bElOZTdjT3Z1WTVDbmZERWZ1SmpaWmhOMWZLMzhRYzdERWNzQ0FzREZfMmYwSmZqMUFMM19yRHNhQTJUSnBJeWlGT01VZXdMVkJ6SmZZbWtQM1dnUEJ0NFFObw?oc=5",
       "published_at": "2026-12-31T13:26:42Z",
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "keywords": [
+        "ceasefire"
+      ],
+      "score": 5
+    },
+    {
+      "title": "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamEzZllsN2d6cGx4TVFPV2dvV05SWnRZeXVpcE1XNzJZUS1saXBDb1d3M2MyQk1TS3djX2dob29oU1NvY2c4bF94RVNYS1Z3NnBUSHBNSWJIZGtweHJfREZiVnZZak1UOXN1Unp0QTVHb2N6b3lreWFZWHlBdVJnZzJzMzR4X2tnbVdFbUNR?oc=5",
+      "published_at": "2026-12-31T10:47:00Z",
       "countries": [
         "RU",
         "UA"

@@ -6,10 +6,10 @@
     "country_code": "NATO",
     "aircraft_type": "Airbus A330-243MRTT",
     "operator": "NATO Multinational MRTT Fleet (MMF)",
-    "lat": 51.292548,
-    "lon": 19.084851,
+    "lat": 51.174814,
+    "lon": 19.348145,
     "altitude_ft": 27000,
-    "last_seen_at": "2027-01-02T01:26:33.126176Z",
+    "last_seen_at": "2027-01-02T01:51:04.561000Z",
     "status": "IN_FLIGHT",
     "trail": [
       {
@@ -17,6 +17,12 @@
         "lon": 19.08485,
         "altitude_ft": 27000,
         "ts": "2027-01-02T01:26:33.126176Z"
+      },
+      {
+        "lat": 51.17481,
+        "lon": 19.34814,
+        "altitude_ft": 27000,
+        "ts": "2027-01-02T01:51:04.561000Z"
       }
     ]
   }
