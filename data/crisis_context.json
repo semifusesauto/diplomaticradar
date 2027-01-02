@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:40:27.887366Z",
+  "updated_at": "2027-01-02T05:36:38.962450Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
@@ -9,32 +9,32 @@
     {
       "country_code": "UA",
       "country": "Ukraine",
-      "mentions": 33,
-      "score": 180,
+      "mentions": 35,
+      "score": 195,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
     },
     {
       "country_code": "RU",
       "country": "Russia",
-      "mentions": 32,
-      "score": 173,
+      "mentions": 33,
+      "score": 182,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
     },
     {
       "country_code": "IR",
       "country": "Iran",
-      "mentions": 38,
-      "score": 140,
+      "mentions": 39,
+      "score": 144,
       "sample_title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
       "sample_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
     },
     {
       "country_code": "IL",
       "country": "Israel",
-      "mentions": 30,
-      "score": 106,
+      "mentions": 29,
+      "score": 102,
       "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
       "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
     },
@@ -42,7 +42,7 @@
       "country_code": "US",
       "country": "United States",
       "mentions": 22,
-      "score": 95,
+      "score": 96,
       "sample_title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "sample_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
@@ -57,18 +57,18 @@
     {
       "country_code": "FR",
       "country": "France",
-      "mentions": 4,
-      "score": 15,
-      "sample_title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
-      "sample_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5"
+      "mentions": 3,
+      "score": 16,
+      "sample_title": "Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends - France 24",
+      "sample_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnFlRmozTEN5MkdUN0doYVVfaVg5R05maVZWT1BPSDAyYXhqQnJGSjZab2VpQ3RfZzRfcF9nMkdHQTJWcHZTYW1WWXhXOGNaUUtfRzNGV1J5Tmo0VHVoXzFWUDlWRU9CdTVDMlRUX19HVEJuWUhXR1FBMm5pcnpJSnhrREJmdUxGQWZ5bllwR0w5eUhQUkRLZFpkRDBUUXhaQ1lVLUFwdkJfZw?oc=5"
     },
     {
-      "country_code": "TR",
-      "country": "Turkey",
+      "country_code": "LB",
+      "country": "Lebanon",
       "mentions": 3,
       "score": 13,
-      "sample_title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Reuters",
-      "sample_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5"
+      "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
+      "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
     },
     {
       "country_code": "CA",
@@ -79,28 +79,20 @@
       "sample_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "country_code": "LB",
-      "country": "Lebanon",
-      "mentions": 2,
-      "score": 10,
-      "sample_title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
-      "sample_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5"
-    },
-    {
       "country_code": "PS",
       "country": "Palestine",
-      "mentions": 2,
-      "score": 7,
-      "sample_title": "Turkey condemns Israel attacks on Gaza amid ceasefire - Middle East Eye",
-      "sample_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5"
+      "mentions": 3,
+      "score": 8,
+      "sample_title": "UN warns of continued killings and displacement despite Gaza ceasefire - Herald Malaysia Online",
+      "sample_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1h5VzdYSG9iZVQ2UjRWT1Z3MGU1dW54UXR1NGVjU2xOcTJKYktwR05JVXlUUjY3RlV6cWZ0QklvNU9YOWtqbERDYVN0RUpqbFMyX00zTndHc3JBM1RWWW5ZRzBid0Ztd3cycUFwbUg0WVZKaGs0ckxib3B6ckF4UlV0T1FvTG1Cc0RTSENjUWU4T1NDTXlfM3JvaUgtR3hOVDRsN1BkajZPUExrdGFqbmJOZGQ?oc=5"
     },
     {
-      "country_code": "EU",
-      "country": "European Union",
-      "mentions": 1,
-      "score": 5,
-      "sample_title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
-      "sample_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5"
+      "country_code": "TR",
+      "country": "Turkey",
+      "mentions": 2,
+      "score": 8,
+      "sample_title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Reuters",
+      "sample_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5"
     },
     {
       "country_code": "BE",
@@ -111,6 +103,14 @@
       "sample_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2J0OUlGSHZoTjNYU3ZZYjhLNS16YzZKUHo1bGNtY1RLNDlJZkxiT1h3WElvOVRZc3ZXOVhkWk8wWWJOY3hQZVZJYnF3Vm9DTTZ4V3hHZXBfdHlMYWJaU3VHT2tqT2NMaGJONkdZd2FJcGl2a3hjU19tUmYzMHJVYndzQ2x3OWlhVmtmMVVvVW1GSDBiTGxiTVRReTc2bG93VmJtSFZLNGMxa19MLUlDNEJwNF9CZ1k?oc=5"
     },
     {
+      "country_code": "EU",
+      "country": "European Union",
+      "mentions": 1,
+      "score": 5,
+      "sample_title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
+      "sample_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5"
+    },
+    {
       "country_code": "TW",
       "country": "Taiwan",
       "mentions": 1,
@@ -119,20 +119,20 @@
       "sample_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5"
     },
     {
+      "country_code": "IN",
+      "country": "India",
+      "mentions": 1,
+      "score": 4,
+      "sample_title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up - Bloomberg.com",
+      "sample_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5"
+    },
+    {
       "country_code": "GB",
       "country": "United Kingdom",
       "mentions": 1,
       "score": 2,
       "sample_title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "sample_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "country_code": "YE",
-      "country": "Yemen",
-      "mentions": 1,
-      "score": 2,
-      "sample_title": "Islamic Extremists Prolong Armed Conflict in Yemen and Sudan - Fair Observer",
-      "sample_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2FOT1EwMW9tRnJTTzd1bXRJWF9seFRrT1d3VUFFTC1Lb0dUQlhYQ0ZyaGNNeWs0ZGZKOFczMEpmMzMzZ0duSzNsaDh4NmUybXEwbVBJSUdmWHNpOWdVS09TTDJsS3Q2VzRyT29VMmVvTkp4RFEzOU12U2RQbzh0TDlLaTJReXJhZU9IajRaUzVDUDBmYWY0NEZsVWwzQW1lR1cxVS1fZUJudnljVEYtSDl2QnY?oc=5"
     }
   ],
   "active_country_pairs": [
@@ -141,8 +141,8 @@
         "RU",
         "UA"
       ],
-      "mentions": 29,
-      "score": 160,
+      "mentions": 30,
+      "score": 169,
       "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
       "published_at": "2027-01-02T00:39:00Z"
@@ -153,7 +153,7 @@
         "IR"
       ],
       "mentions": 27,
-      "score": 97,
+      "score": 98,
       "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
       "published_at": "2027-01-02T00:51:39Z"
@@ -163,8 +163,8 @@
         "IR",
         "US"
       ],
-      "mentions": 14,
-      "score": 57,
+      "mentions": 13,
+      "score": 52,
       "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
       "source_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
       "published_at": "2027-01-02T00:00:00Z"
@@ -174,8 +174,8 @@
         "IL",
         "US"
       ],
-      "mentions": 7,
-      "score": 23,
+      "mentions": 6,
+      "score": 19,
       "title": "Iran war resumes, but what does Donald Trump hope to achieve? - The Jerusalem Post",
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwOXJpUlliOUlQSkVqZ0VsTlhiaDhaZEFRUFlRVTJtYXVtX1VpY21nQUU0c0N1T3BFYUdsdDlsbml6NENIRWJQNXM0a1U3eXRvZUJWSDhJMUJRdXN1Q0g5RFlLU3FGWlNzMEE?oc=5",
       "published_at": "2027-01-02T03:46:26Z"
@@ -190,6 +190,28 @@
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "published_at": "2027-01-01T04:10:27Z"
+    },
+    {
+      "pair": [
+        "FR",
+        "RU"
+      ],
+      "mentions": 2,
+      "score": 13,
+      "title": "Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends - France 24",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnFlRmozTEN5MkdUN0doYVVfaVg5R05maVZWT1BPSDAyYXhqQnJGSjZab2VpQ3RfZzRfcF9nMkdHQTJWcHZTYW1WWXhXOGNaUUtfRzNGV1J5Tmo0VHVoXzFWUDlWRU9CdTVDMlRUX19HVEJuWUhXR1FBMm5pcnpJSnhrREJmdUxGQWZ5bllwR0w5eUhQUkRLZFpkRDBUUXhaQ1lVLUFwdkJfZw?oc=5",
+      "published_at": "2027-01-01T06:10:28Z"
+    },
+    {
+      "pair": [
+        "FR",
+        "UA"
+      ],
+      "mentions": 2,
+      "score": 13,
+      "title": "Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends - France 24",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnFlRmozTEN5MkdUN0doYVVfaVg5R05maVZWT1BPSDAyYXhqQnJGSjZab2VpQ3RfZzRfcF9nMkdHQTJWcHZTYW1WWXhXOGNaUUtfRzNGV1J5Tmo0VHVoXzFWUDlWRU9CdTVDMlRUX19HVEJuWUhXR1FBMm5pcnpJSnhrREJmdUxGQWZ5bllwR0w5eUhQUkRLZFpkRDBUUXhaQ1lVLUFwdkJfZw?oc=5",
+      "published_at": "2027-01-01T06:10:28Z"
     },
     {
       "pair": [
@@ -248,28 +270,6 @@
     },
     {
       "pair": [
-        "FR",
-        "RU"
-      ],
-      "mentions": 2,
-      "score": 10,
-      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5",
-      "published_at": "2027-01-01T21:59:01Z"
-    },
-    {
-      "pair": [
-        "FR",
-        "UA"
-      ],
-      "mentions": 2,
-      "score": 10,
-      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5",
-      "published_at": "2027-01-01T21:59:01Z"
-    },
-    {
-      "pair": [
         "IR",
         "LB"
       ],
@@ -278,17 +278,6 @@
       "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict - The Times of Israel",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
       "published_at": "2027-01-02T00:51:39Z"
-    },
-    {
-      "pair": [
-        "IL",
-        "PS"
-      ],
-      "mentions": 2,
-      "score": 7,
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire - Middle East Eye",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5",
-      "published_at": "2027-01-01T22:26:00Z"
     },
     {
       "pair": [
@@ -325,17 +314,6 @@
     },
     {
       "pair": [
-        "EU",
-        "RU"
-      ],
-      "mentions": 1,
-      "score": 5,
-      "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5",
-      "published_at": "2026-12-17T08:00:00Z"
-    },
-    {
-      "pair": [
         "BE",
         "RU"
       ],
@@ -358,25 +336,14 @@
     },
     {
       "pair": [
-        "IL",
-        "TR"
+        "EU",
+        "RU"
       ],
       "mentions": 1,
       "score": 5,
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire - Middle East Eye",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5",
-      "published_at": "2027-01-01T22:26:00Z"
-    },
-    {
-      "pair": [
-        "PS",
-        "TR"
-      ],
-      "mentions": 1,
-      "score": 5,
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire - Middle East Eye",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5",
-      "published_at": "2027-01-01T22:26:00Z"
+      "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU - Council, European Union",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORWpuN3huQl9hUTFuTFA1cGhCUXFOYjBiZHl5SW10b3lHMXh2bFNRSEFqR3c2aExSNjFhOXcwekJPb2F4eVNIS1VXM1JuTl90UVR0Wk5UQUpjQjA1Ym1aaVh3WElqc2x4M2JxOFBuWDdCYUFuQ0VRd1FkbmxJZHkxM3lMZXdxY29POFNEVlBhaUZzMGZickxoRjc3YlJGLVpkVmR3OFg5eTRKQWRFeEtvMzd5UTdLc25acDllYlFocnJYT3lKaHlyNUdaMXhMMWR0dS1FVmYzVkNMTDI3LVdMRWdqemVYeGdUUlNIYWgyYzdSZjNEMC1OdmdvNDhTRzVvNUNzTDBYZjdWTXhReGdjMWVha002bWladTBLRGsxQ0VxTGVYZVU1NGh2RExjUjlGM0xjVlVidkU?oc=5",
+      "published_at": "2026-12-17T08:00:00Z"
     },
     {
       "pair": [
@@ -399,6 +366,39 @@
       "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says - CNBC",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5",
       "published_at": "2026-12-31T05:39:43Z"
+    },
+    {
+      "pair": [
+        "IN",
+        "IR"
+      ],
+      "mentions": 1,
+      "score": 4,
+      "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up - Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5",
+      "published_at": "2027-01-02T03:45:00Z"
+    },
+    {
+      "pair": [
+        "LB",
+        "PS"
+      ],
+      "mentions": 1,
+      "score": 3,
+      "title": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy - IraqiNews",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdDBGOGx5aVBCejdoYmdoUk9CdHRFdk1aT3VLR3BZc0ZfQ29HQ185dm5CVEtrRkJIVTBXbFE3Q01ucUVrZ3BBRmFLX21DTk1ZSkZqanRGWTFILWdMUXhzY1IwZE5pUWFrZTNFX3NYU1ZUM0VhLTFoclNCbFg5dWhPang4Qi1VdVRZQnYzX184VHhjNkhxbnFJblpRanNXTXFHR2dvTUQtSlAxeXFjRExfNUxCMA?oc=5",
+      "published_at": "2027-01-02T05:29:55Z"
+    },
+    {
+      "pair": [
+        "IL",
+        "PS"
+      ],
+      "mentions": 1,
+      "score": 2,
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T22:20:53Z"
     },
     {
       "pair": [
@@ -495,6 +495,22 @@
       "score": 8
     },
     {
+      "title": "Missile alerts in Kyiv as New Year ceasefire between Ukraine and Russia ends - France 24",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnFlRmozTEN5MkdUN0doYVVfaVg5R05maVZWT1BPSDAyYXhqQnJGSjZab2VpQ3RfZzRfcF9nMkdHQTJWcHZTYW1WWXhXOGNaUUtfRzNGV1J5Tmo0VHVoXzFWUDlWRU9CdTVDMlRUX19HVEJuWUhXR1FBMm5pcnpJSnhrREJmdUxGQWZ5bllwR0w5eUhQUkRLZFpkRDBUUXhaQ1lVLUFwdkJfZw?oc=5",
+      "published_at": "2027-01-01T06:10:28Z",
+      "countries": [
+        "FR",
+        "RU",
+        "UA"
+      ],
+      "keywords": [
+        "ceasefire",
+        "missile"
+      ],
+      "score": 8
+    },
+    {
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -541,6 +557,21 @@
       "score": 8
     },
     {
+      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Newswav",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa2xrVFhvcEFFS0FlXzktQXpDX01Cb3NvcFlKSXQ1ZlV6blBZdWhVM1hWdER2U2xTVllrS25VT05IQUxTM1FvbG8zXzRNd1p2MUktRG5uRzZOUXlNdjRHaXh5b04wZ0xyblpkSldWWjVFbmdHTXlSaE4yWEtnSzRLQ3VCVVR2M0x3YWpVYnBCOExUaWg3NkJXZElET0FRbTdRYnhOX2JLdkk5cDBQX0VRSDYyOA?oc=5",
+      "published_at": "2027-01-02T04:25:00Z",
+      "countries": [
+        "IL",
+        "IR"
+      ],
+      "keywords": [
+        "escalation",
+        "conflict"
+      ],
+      "score": 7
+    },
+    {
       "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
@@ -569,6 +600,35 @@
         "drone"
       ],
       "score": 7
+    },
+    {
+      "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says - The Kyiv Independent",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2tuQk85SFJ6cDFCRVFWVTluYzNsYVNpQ3FaT0t4OEN0STNwaHBVY19GazR2ZG9ZX0Z2VDRPRDBabXpWYUNabkNYMGlNdlI3M3RGYVJ5bHJkQXRrcUpqYXNjdDhFb21uOHZ1R2hLdmRvMDhJeDk3ZU0zeW1aMmdrcUc0ODBMRWQ2cFJ4R1YwbUNFdHc1OC1SOC1LVnM3V0t3ZDU0QXlkaUdyRVBZTmxVVnR5Vy02ZjhsWmlFNWh6eUh5QXBsY2RVRQ?oc=5",
+      "published_at": "2027-01-02T05:08:41Z",
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "keywords": [
+        "ceasefire",
+        "military"
+      ],
+      "score": 6
+    },
+    {
+      "title": "Trump admits the US naval blockade wasn't working fast enough and would take too long to win the war - Fortune",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNXRaeVNNR3JIYmZ6ZDVLYjItX1E5c25tdlp3eHU5M3lfdGRtMTFFQzhxUlU2OWdrSUhiT3BPR1AwTUZFYW8tTVpXc2FJdTI1QXBBUVdXUDhMREFmZ2l0Tld3Z0x6RzhVLWtsb1dYUm1XcEFaRnNya3EtZGNmRzlGWk56Qjh2aW9kbGZfbmtyVVI2b1B4LU9GeXU5eHZ3cFdXWDl1Y3ZSWjN3NkZFQ2VV?oc=5",
+      "published_at": "2027-01-02T05:03:00Z",
+      "countries": [
+        "US"
+      ],
+      "keywords": [
+        "war",
+        "blockade"
+      ],
+      "score": 6
     },
     {
       "title": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
@@ -613,6 +673,20 @@
       "score": 6
     },
     {
+      "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires - Reuters",
+      "source": "Google News Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMktiUUZHTXg2d01pZUphWjBNV1FmYmRDNnhhamFkWWxKazNEbEJ3Yl93ckM1c2kySkh1Z2N2ZjlaWTktUGE1bjAzM1hCdkRJTmxrSDdrTVIxcVRzdUhQUGphLXdCNHhkTjZ3Y3BQRTYxaExBSzVJODROZ01ZdlVIbm5GTE5HRXJSLUp1RGJ4Z1JLRF9BdFNuTmJwWEx1ak5FVFZtNGRUQzIxTUtVLWhiOUtERmVPTU9vMkpnY2xYZw?oc=5",
+      "published_at": "2027-01-01T21:53:26Z",
+      "countries": [
+        "UA"
+      ],
+      "keywords": [
+        "ceasefire",
+        "missile"
+      ],
+      "score": 6
+    },
+    {
       "title": "US pressuring Muslim mediating countries not to hold Sunday summit in Iran — diplomat - The Times of Israel",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObTdxcUFuYmpUVHdWbmhON205Zy0zNk0zUWsteVVuY1Q1STJUc1llV0lyUXl4M0tJYXpndDZwVlYxQl9kZWdpUk0zMy1ac2p4RkNVNnJvM243YkwycjVPRG1ZVEVQM2dtaGR0MFQ0bWZwakhseEVsalpwcjdocTkzNnAxbG45V1NWUnZ3NkxTeWxWeXR3eGtLaHl1dVZuMl9SZUlZQmFVWm9Nc3ZrSVdOZnUtaWZFMldqT0xXdUpiOWhfY09SS1dnZw?oc=5",
@@ -643,7 +717,7 @@
       "score": 5
     },
     {
-      "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
       "published_at": "2027-01-02T03:52:07Z",
@@ -682,20 +756,6 @@
       ],
       "keywords": [
         "ceasefire"
-      ],
-      "score": 5
-    },
-    {
-      "title": "In Wake of President Trump’s Decision to Resume Strikes in War on Iran, Gallego Denounces the Move and Urges Return to Diplomacy - U.S. Senate (.gov)",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOekxBdXFnbi14Q2VjSHgwSEtNem9XVDlrd3psR0YyMVBOQXpNZXJaX0pKYWVjN0YzZlFZaUFGZkVacmRIZm5RbllRT0hmeGpPUTJWUHFpV3NnZm5IaWFFX1hwczBTMzJJQW11ajJlTU9RTWxnQUc2WVkxR0UzRUl1MDhZc29UQ3UxcExGZkV5R1NuVDBKQXo3NmtUcVZsR2tyck12QlFia3hNUVFyUVV1MlUza1pqQmVqcnRzNWMxa2xrcnVvWmtEU1RaekxaTkxpQUxGSG9IOVJ5cDhmZUp4cUhKdE1rbWZaN3RfYUpwWEJ2ZklacXNqSmFScUNZYmhySkl1blJQbC1PUQ?oc=5",
-      "published_at": "2027-01-02T02:27:07Z",
-      "countries": [
-        "IR",
-        "US"
-      ],
-      "keywords": [
-        "war"
       ],
       "score": 5
     },
@@ -767,21 +827,6 @@
       ],
       "keywords": [
         "truce"
-      ],
-      "score": 5
-    },
-    {
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire - Middle East Eye",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWxtTlN5TXoxSDgweHBLVU9wTXZjQjNiTUZMbl8wOVlSRjVrcDdJc1QtVmlkbi1TM1dDRjBmS2pWS3FhMFpLXzl4UzA4ZXdlcUVfd1pMMmgxbFZwczVBdjExTEZQQXhqTHhhSENRNE5XSmNudjBRMlgzSHloaGxQay1NSDVGTmpDRlRCekNRdTdoN3JDV1hNLXpLZ3NaZDZPbUFCVFRuMmlxVU0?oc=5",
-      "published_at": "2027-01-01T22:26:00Z",
-      "countries": [
-        "IL",
-        "PS",
-        "TR"
-      ],
-      "keywords": [
-        "ceasefire"
       ],
       "score": 5
     },
@@ -885,21 +930,6 @@
       "score": 5
     },
     {
-      "title": "Russia, Ukraine accuse each other of ceasefire violations - France 24",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObko5Q3V1RVRhTXBmZnBsTmItMzlxS2Y1enhkNHdvQzZXMEptaWRpQlNoZ19Ecm9HXzctWEd5R21fTFZ6MkMzWVVHVWE1RDVIcFVGMXMxUXNfSGtBQ2x6Y3U5QWhZbWZQNVA2VzZfeDBlV3JRTXZCbkI0V21tLW9zMTJWV0M5Wk1EZ2htSQ?oc=5",
-      "published_at": "2027-01-01T16:41:05Z",
-      "countries": [
-        "FR",
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 5
-    },
-    {
       "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day - The Kyiv Independent",
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2xrWEh3UTltdVR6b2x5bkxsLUd0YnRuTlVzTFE2TEFoT0JJWl85bUd0cjNxU2h5VDNKNWU3S0ViMk1iLU9waXcwYkFoTmQ5NzVtV2tudVg4eDJ3UVRjVGV0bmlYazZBeWg0cUJqMGY2Tl9PSFptWnhMYnZqQkVEVGFFenNUQ1hlZlZuZkU1RVFnWklnejA0dWpoazdMS3ZVVWs1MDhNQTJBYjVPQ2tqcTBzdk5peC1tYlZ3WjdmVVhCRzV5ZVpOU2QycldfSzVrVXVxR1I5ZjFqaFJwcTktRVRHN0FVY1gyeUE?oc=5",
@@ -961,34 +991,6 @@
       "source": "Google News Diplomacy",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamEzZllsN2d6cGx4TVFPV2dvV05SWnRZeXVpcE1XNzJZUS1saXBDb1d3M2MyQk1TS3djX2dob29oU1NvY2c4bF94RVNYS1Z3NnBUSHBNSWJIZGtweHJfREZiVnZZak1UOXN1Unp0QTVHb2N6b3lreWFZWHlBdVJnZzJzMzR4X2tnbVdFbUNR?oc=5",
       "published_at": "2026-12-31T10:47:00Z",
-      "countries": [
-        "RU",
-        "UA"
-      ],
-      "keywords": [
-        "ceasefire"
-      ],
-      "score": 5
-    },
-    {
-      "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Reuters",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
-      "published_at": "2026-12-31T10:46:36Z",
-      "countries": [
-        "RU",
-        "TR"
-      ],
-      "keywords": [
-        "sanctions"
-      ],
-      "score": 5
-    },
-    {
-      "title": "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm - NPR",
-      "source": "Google News Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0VhMGxsUlJiOGktbEh4cTYxYkk4RVFzMXE2Z1hZUkFVXzVEY0toU1ZwUDdodU1sNlA1c3ZYRUxhbC14UXNlOThDSnU5Z0lUc2s5NnUtdjVXMXI5SHdPOFJvZzk2a0ttTHoxNG1QTjltRzNwdG5nOG05aHZJc0FVTE9YdU00Wm1ZMGFfNV93eG81b0daZElZbTViSTFaXzdsZHJmWHhHNHlpUDdSeUJLSURGVGthR1pP?oc=5",
-      "published_at": "2026-12-31T10:44:09Z",
       "countries": [
         "RU",
         "UA"
