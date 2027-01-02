@@ -1,77 +1,99 @@
 {
-  "generated_at": "2027-01-02T12:44:05.434206Z",
+  "generated_at": "2027-01-02T13:13:48.034800Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T12:44:05.317496Z",
+    "updated_at": "2027-01-02T13:13:47.919268Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
       "Google News Diplomacy",
       "Google News Diplomatic Voices",
+      "Google News Cuba-US Diplomacy",
       "EU EEAS Official Statements (Google News RSS)",
       "US State Department Official Statements (Google News RSS)",
       "UK Foreign, Commonwealth & Development Office",
       "Spain Ministry Official Statements (Google News RSS)",
       "United Nations News",
       "NATO Official Statements (Google News RSS)",
-      "OSCE Official Statements (Google News RSS)"
+      "OSCE Official Statements (Google News RSS)",
+      "Historical meeting search: Iran-US relations",
+      "Historical meeting search: Russia-Ukraine conflict",
+      "Historical meeting search: US-Cuba relations"
     ],
     "hotspot_count": 20,
     "pair_count": 25,
     "top_hotspots": [
       {
+        "country_code": "US",
+        "score": 443.7000000000001
+      },
+      {
         "country_code": "IR",
-        "score": 364.1
+        "score": 394.20000000000005
       },
       {
         "country_code": "IL",
-        "score": 209.2
+        "score": 205.2
+      },
+      {
+        "country_code": "CU",
+        "score": 185.3999999999999
       },
       {
         "country_code": "RU",
-        "score": 162.49999999999994
+        "score": 168.59999999999994
       },
       {
         "country_code": "UA",
-        "score": 153.29999999999993
-      },
-      {
-        "country_code": "US",
-        "score": 121.39999999999999
-      },
-      {
-        "country_code": "NATO",
-        "score": 42.600000000000016
+        "score": 158.79999999999993
       }
     ],
     "top_country_pairs": [
       {
         "pair": [
+          "IR",
+          "US"
+        ],
+        "score": 279.59999999999997,
+        "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
+        "corroboration_count": 4
+      },
+      {
+        "pair": [
           "IL",
           "IR"
         ],
-        "score": 202.5,
-        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "score": 190.5,
+        "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
         "corroboration_count": 0
+      },
+      {
+        "pair": [
+          "CU",
+          "US"
+        ],
+        "score": 149.10000000000002,
+        "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
+        "corroboration_count": 2
       },
       {
         "pair": [
           "RU",
           "UA"
         ],
-        "score": 135.09999999999997,
+        "score": 140.59999999999997,
         "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
         "corroboration_count": 0
       },
       {
         "pair": [
-          "IR",
+          "IL",
           "US"
         ],
-        "score": 90.9,
-        "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
-        "corroboration_count": 1
+        "score": 133.5,
+        "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
+        "corroboration_count": 0
       },
       {
         "pair": [
@@ -79,24 +101,6 @@
           "SA"
         ],
         "score": 29.0,
-        "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
-        "corroboration_count": 1
-      },
-      {
-        "pair": [
-          "IR",
-          "QA"
-        ],
-        "score": 27.5,
-        "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
-        "corroboration_count": 1
-      },
-      {
-        "pair": [
-          "QA",
-          "SA"
-        ],
-        "score": 21.5,
         "title": "SAUDI ARABIA URGES END TO US-IRAN TENSIONS The Foreign Ministry of the Kingdom of Saudi Arabia releases a statement addressing the escalating tensions between the United States and Iran. The ministry urges an end to the rising tensions, a return to diplomacy, and the resumption of mediation efforts led by Qatar and Pakistan to prevent further negative consequences from the conflict. 📷: Foreign Ministry of the Kingdom of Saudi Arabia #AllYouNeedToKnow - Facebook",
         "corroboration_count": 1
       }

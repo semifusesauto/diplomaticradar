@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:11:00.818712Z",
+  "updated_at": "2027-01-02T13:13:47.919268Z",
   "sources": [
     "BBC World",
     "Al Jazeera",
@@ -239,14 +239,6 @@
       "source_type": "official_statement",
       "source_url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
       "published_at": "2027-01-01T12:00:00Z",
-      "countries": []
-    },
-    {
-      "title": "Newsroom - OSCE Newsroom",
-      "source": "OSCE Official Statements (Google News RSS)",
-      "source_type": "official_statement",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZW53NGRFMmxRM04wai1ONFhGUEtxdXBhSV9aZzZVTUFXaWdQcjhMbzJpS1JkY2phX0QzbDJGajlnaE9Jb0hWMVhEVkxhb2V2S1pFRWYzb2NteHFLdkJBSGJqM0xZdWt4ejFPbzdoaGw0c0t4QUl0U0xGb1d2S0NmVFpGcUMtS3N3d21BTXVhX3p1OW9rNDhERWtMVW9rWDBEZVFxaE9R?oc=5",
-      "published_at": "2027-01-01T17:20:36Z",
       "countries": []
     },
     {
@@ -711,9 +703,9 @@
     {
       "country_code": "US",
       "country": "United States",
-      "mentions": 163,
-      "score": 440.7000000000001,
-      "corroboration_count": 4,
+      "mentions": 161,
+      "score": 443.7000000000001,
+      "corroboration_count": 6,
       "sample_title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
       "sample_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5"
     },
@@ -721,16 +713,16 @@
       "country_code": "IR",
       "country": "Iran",
       "mentions": 94,
-      "score": 394.70000000000005,
-      "corroboration_count": 3,
+      "score": 394.20000000000005,
+      "corroboration_count": 4,
       "sample_title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
       "sample_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5"
     },
     {
       "country_code": "IL",
       "country": "Israel",
-      "mentions": 51,
-      "score": 209.2,
+      "mentions": 50,
+      "score": 205.2,
       "corroboration_count": 0,
       "sample_title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
       "sample_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5"
@@ -738,17 +730,17 @@
     {
       "country_code": "CU",
       "country": "Cuba",
-      "mentions": 114,
-      "score": 180.89999999999986,
-      "corroboration_count": 2,
+      "mentions": 113,
+      "score": 185.3999999999999,
+      "corroboration_count": 4,
       "sample_title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
       "sample_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5"
     },
     {
       "country_code": "RU",
       "country": "Russia",
-      "mentions": 44,
-      "score": 171.89999999999995,
+      "mentions": 43,
+      "score": 168.59999999999994,
       "corroboration_count": 0,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
@@ -756,8 +748,8 @@
     {
       "country_code": "UA",
       "country": "Ukraine",
-      "mentions": 42,
-      "score": 161.79999999999993,
+      "mentions": 41,
+      "score": 158.79999999999993,
       "corroboration_count": 1,
       "sample_title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "sample_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
@@ -783,8 +775,8 @@
     {
       "country_code": "EU",
       "country": "European Union",
-      "mentions": 24,
-      "score": 32.40000000000003,
+      "mentions": 25,
+      "score": 33.00000000000003,
       "corroboration_count": 0,
       "sample_title": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas - ClashReport",
       "sample_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVF9TYXRycWppUFdtM3JxOWhRZkdKYVVKUnE2M1d3Zm9nSDVWM1JaRGhuV09LSF9FaGhLR0ktcEsyOWp1NzY4VlBfTnFHdjJLVlg0ZHJPMUkwVkJSd1dvOW1MN21JUWlYOVJtNFI3NnJiQjNGV01pOTdlWTdEZnJ6SmZVdE9oTzBZQUhrRXRqb2RVN3dpNnEzMUp1cWV2LWNYQUx0U1ZsdnBpY05UOS1QM243akRYM2hobThNUlQzbw?oc=5"
@@ -810,8 +802,8 @@
     {
       "country_code": "CN",
       "country": "China",
-      "mentions": 15,
-      "score": 23.499999999999996,
+      "mentions": 16,
+      "score": 24.399999999999995,
       "corroboration_count": 0,
       "sample_title": "Xinhua News | China condemns renewed U.S.-Israel strikes on Iran: foreign ministry - Xinhua",
       "sample_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQWw1OEI5ZVFGTEVubTVOVVNNSzNsYWxSTEkwZ0NrdDlTbDF5TE1hNkx2NHZlSUZzXzdmb0w3a3F3UXNkSmdCenRQTHV5TXZmeVZLeWJ5bGdyRzVmaXF2WEFrckxXZnB3Zkl2WHZaZFpZMXdaaVFNamZHdzM?oc=5"
@@ -856,7 +848,7 @@
       "country_code": "CA",
       "country": "Canada",
       "mentions": 5,
-      "score": 10.7,
+      "score": 11.0,
       "corroboration_count": 0,
       "sample_title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
       "sample_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5"
@@ -880,13 +872,13 @@
       "sample_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "country_code": "IN",
-      "country": "India",
-      "mentions": 2,
-      "score": 7.8,
+      "country_code": "FR",
+      "country": "France",
+      "mentions": 4,
+      "score": 8.6,
       "corroboration_count": 0,
-      "sample_title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up - Bloomberg",
-      "sample_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5"
+      "sample_title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
+      "sample_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5"
     }
   ],
   "active_country_pairs": [
@@ -895,9 +887,9 @@
         "IR",
         "US"
       ],
-      "mentions": 62,
-      "score": 277.09999999999997,
-      "corroboration_count": 3,
+      "mentions": 63,
+      "score": 279.59999999999997,
+      "corroboration_count": 4,
       "title": "Indonesia Calls for Negotiations After US-Iran War Over Nuclear - Jakarta Globe",
       "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOWRNa3NqUzdnMUFrUWwzY2p2d0xyUHlibVRjckZEOUcyeGFrTU5lU2lsMXR0X3l1YXAtMGVYNVZ3clg0LU1EbFY4djg4aElmbTNHY0ZuN1Z6SzZDYWZCek5wam1aaWhkZVB3bVBIcHByTlhOVzJfSnU3Q2xKM1o3VW5NUUpnT2NIQl9Fb1ZxMjZUdjZYblE?oc=5",
       "published_at": "2027-01-02T12:45:00Z",
@@ -916,8 +908,8 @@
         "IL",
         "IR"
       ],
-      "mentions": 43,
-      "score": 194.5,
+      "mentions": 42,
+      "score": 190.5,
       "corroboration_count": 0,
       "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
       "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
@@ -937,9 +929,9 @@
         "CU",
         "US"
       ],
-      "mentions": 90,
-      "score": 145.60000000000002,
-      "corroboration_count": 1,
+      "mentions": 88,
+      "score": 149.10000000000002,
+      "corroboration_count": 2,
       "title": "Cuba Says Drones at US-Bombed Military Complex Were for Defensive Purposes - The Diplomatic Insight",
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYWxkZWw1QkZlRUFyNnc3MFFTaWVkcnZZMFp5UWxDZ1pMUHFuOUVPb0JkdXNYRTdfNDgzSUp6c0xKTExIODhuYkNDMXVia282b2RyYzdvZEVZR040Wm1iVVZCUGdMVHl0MmFLa2dlaV92TkNBR3VBN2xnamV4bGIzbUNzUVlsM2J6MzhKa1lUVUFhb0U?oc=5",
       "published_at": "2027-01-02T07:46:38Z",
@@ -957,8 +949,8 @@
         "RU",
         "UA"
       ],
-      "mentions": 32,
-      "score": 143.59999999999997,
+      "mentions": 31,
+      "score": 140.59999999999997,
       "corroboration_count": 0,
       "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
       "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
@@ -978,8 +970,8 @@
         "IL",
         "US"
       ],
-      "mentions": 31,
-      "score": 137.5,
+      "mentions": 30,
+      "score": 133.5,
       "corroboration_count": 0,
       "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded - Anadolu Ajansı",
       "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
@@ -1229,6 +1221,42 @@
     },
     {
       "pair": [
+        "CN",
+        "CU"
+      ],
+      "mentions": 10,
+      "score": 14.499999999999998,
+      "corroboration_count": 0,
+      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+      "published_at": "2027-01-02T12:00:10Z",
+      "countries": [
+        "CN",
+        "CU",
+        "US"
+      ],
+      "keywords": []
+    },
+    {
+      "pair": [
+        "CN",
+        "US"
+      ],
+      "mentions": 11,
+      "score": 14.299999999999997,
+      "corroboration_count": 0,
+      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
+      "published_at": "2027-01-02T12:00:10Z",
+      "countries": [
+        "CN",
+        "CU",
+        "US"
+      ],
+      "keywords": []
+    },
+    {
+      "pair": [
         "IR",
         "LB"
       ],
@@ -1275,24 +1303,6 @@
     },
     {
       "pair": [
-        "CN",
-        "CU"
-      ],
-      "mentions": 9,
-      "score": 13.599999999999998,
-      "corroboration_count": 0,
-      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
-      "published_at": "2027-01-02T12:00:10Z",
-      "countries": [
-        "CN",
-        "CU",
-        "US"
-      ],
-      "keywords": []
-    },
-    {
-      "pair": [
         "AE",
         "IR"
       ],
@@ -1314,24 +1324,6 @@
       "keywords": [
         "missile"
       ]
-    },
-    {
-      "pair": [
-        "CN",
-        "US"
-      ],
-      "mentions": 10,
-      "score": 13.399999999999997,
-      "corroboration_count": 0,
-      "title": "US pressure in South China Sea won’t ease despite Cuba strikes: leading scholar - South China Morning Post",
-      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTnk1M1VmS0ZZZ0UxcDVMM05oQm40Q0gtUXF4cVNqbVYwcU9hMUZpQTJHNVhvTkxHYXp1MlZUQmhuRFFEcFhtVDRTbW9sb3hTNUNVZkVsWHV5VXlQQ0xhZExMa3p6UVZZNnpYa2tpbDNoekowNDNnS19nV3FCQlNicEMwNFcxNXdEckxoU3R0V3JwZDlJZUtueENqRDVDY0doU3NRbWJqSzNZbEVLQ0IwS1dxTW40dzZPUzB2SEJrUVViMGJaTDladWMwR242VXpLRG0xUWF1WEvSAdgBQVVfeXFMTzZpUUtONld3ZGVkZ3NadnpIanhhVzNHaUU2Tm9EYlZQWUV6SlhQUFMzX3lFLXc0emVydGwxendHSk5pSmVlbjQ2OER6NG5YR0pfeGltOFlNSlpZZ2NIaHY5Q1FNRnV0RHNnY1FtdlNScU1YTDB1OVluaXpuR1lxaUJ2R3NWZnNQVnNHYmpoWkRVelA2c3dkZ0d5MTBndFBGMzBqVGtkVE82MFVqOEJ3aTVVMDZsa1NfVFVsZElkYjBDNEVDcW1aYWpWTF9iZTJ0ekJfbjFLN2Jy?oc=5",
-      "published_at": "2027-01-02T12:00:10Z",
-      "countries": [
-        "CN",
-        "CU",
-        "US"
-      ],
-      "keywords": []
     },
     {
       "pair": [
@@ -1397,46 +1389,41 @@
     },
     {
       "pair": [
-        "RU",
+        "CA",
         "US"
       ],
-      "mentions": 3,
-      "score": 10.6,
+      "mentions": 4,
+      "score": 10.4,
       "corroboration_count": 0,
-      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T06:01:22Z",
+      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+      "published_at": "2027-01-01T23:59:00Z",
       "countries": [
-        "CU",
-        "RU",
-        "UA",
+        "CA",
         "US"
       ],
       "keywords": [
-        "invasion",
-        "strike"
+        "talks",
+        "tariff"
       ]
     },
     {
       "pair": [
-        "UA",
-        "US"
+        "EU",
+        "RU"
       ],
-      "mentions": 2,
-      "score": 10.0,
+      "mentions": 4,
+      "score": 10.2,
       "corroboration_count": 0,
-      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-02T06:01:22Z",
+      "title": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas - ClashReport",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVF9TYXRycWppUFdtM3JxOWhRZkdKYVVKUnE2M1d3Zm9nSDVWM1JaRGhuV09LSF9FaGhLR0ktcEsyOWp1NzY4VlBfTnFHdjJLVlg0ZHJPMUkwVkJSd1dvOW1MN21JUWlYOVJtNFI3NnJiQjNGV01pOTdlWTdEZnJ6SmZVdE9oTzBZQUhrRXRqb2RVN3dpNnEzMUp1cWV2LWNYQUx0U1ZsdnBpY05UOS1QM243akRYM2hobThNUlQzbw?oc=5",
+      "published_at": "2027-01-02T10:35:00Z",
       "countries": [
-        "CU",
-        "RU",
-        "UA",
-        "US"
+        "EU",
+        "RU"
       ],
       "keywords": [
-        "invasion",
-        "strike"
+        "sanctions"
       ]
     }
   ],
@@ -1452,8 +1439,8 @@
       "lon": 51.6081,
       "role": "mediator",
       "airport": "OTHH",
-      "score": 56,
-      "signal_score": 51,
+      "score": 58,
+      "signal_score": 53,
       "precedent_score": 0,
       "archive_score": 5,
       "confidence": "medium",
@@ -1502,14 +1489,6 @@
         },
         {
           "relation": "archive_search",
-          "title": "Qatar Says Doha Forum Meeting Includes Iran, Saudi Arabia, Egypt, Turkey, and Pakistan: how 17 outlets framed it - NewsCord",
-          "source": "Historical meeting search: Iran-US relations",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeF9IazFTcWpEWkNjanp4MGcyS01Pck1XdUJhc3EzejBPSzNOWXptS3VEd2k5LUFDQ3l6Q1dyNm5uQWZUSTBCT2M0TmZha3dWSU85c3ZuMGcyOWw2cGpjVFE5VkY2TEpadUpMLTBvYWVDTlFCTmlHM0ZoZXoxTzdfWTl6UGphQ1ZnNDdhdVdpZjZKY0JSaEY4N2JQM1N1ZDFKZG04MWh3d015VXZ1NWpTMkI0NkpVRDZub3Q5MVFxZzJzdGVHdTVLUHRaTFFyV2ZENDFLelRmMjB5dHlyNm5XQzhyeEFOZlhoZFE?oc=5",
-          "date": "2026-12-06T08:00:00Z",
-          "verified": false
-        },
-        {
-          "relation": "archive_search",
           "title": "Qatar seeks to revive US-Iran talks as Doha warns against escalation - Middle East Online",
           "source": "Historical meeting search: Iran-US relations",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOai1mdXRzc3pDUlp3NnZic0lOVW9XYkhDdk1WUXZwUUthT19XeG0xM053THV4Wl9mNXoyRHhRUVRwZ3R1d09HZ1ZDMFRTM3dKbHM3TkM2NmFTWTliTnlRV0VQcF91ZjM5dzEtdFE3QUdVOGxNR3FsY2trOW5YMjgyZTNGYlQ1Y05ULUQtMjlXZVNNLVl2cFVpSUotbUU?oc=5",
@@ -1522,6 +1501,14 @@
           "source": "Historical meeting search: Iran-US relations",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeENsbWFHUXEwRHNQWEp5Um1LWkJzTHRNM2ZTNV9VUS12ZGw1Z2h3NG16ZVJlOFdNSVZJLTF3YUM1cmhobTJfbDJaNDRiX2IwQjZMdW5BcE5za1NXWC16cHBBY212SkFnNlgtYldsZlFpbUo2RU1yemhpQ0ZXSWY1VXJQT1R2cmRoVTRULUIwb1BLQTJfRUxNYTVPX2Nad2l4X0laZ2VzbTRvWDFxSmhpTkFnZw?oc=5",
           "date": "2026-11-06T08:00:00Z",
+          "verified": false
+        },
+        {
+          "relation": "archive_search",
+          "title": "Iran details two-day US deal plan on Nov 2 after Doha talks - Nation Thailand",
+          "source": "Historical meeting search: Iran-US relations",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3WFVoVld5cElwV1pLU0QxVy12X0NEb0tRUUNCVUdIQ2txd0tTSlA1SlpXU3NRdU5JU2tPTEF0emZSVFBualFyd0ZENkotak5tQThmdnBwUWhjckFOYlVF?oc=5",
+          "date": "2026-11-02T08:00:00Z",
           "verified": false
         }
       ],
@@ -1545,8 +1532,8 @@
       "lon": -76.867,
       "role": "party_host",
       "airport": "KADW",
-      "score": 47,
-      "signal_score": 47,
+      "score": 49,
+      "signal_score": 49,
       "precedent_score": 0,
       "archive_score": 0,
       "confidence": "medium",
@@ -1597,8 +1584,8 @@
       "lon": -82.4091,
       "role": "party_host",
       "airport": "MUHA",
-      "score": 47,
-      "signal_score": 47,
+      "score": 49,
+      "signal_score": 49,
       "precedent_score": 0,
       "archive_score": 0,
       "confidence": "medium",
@@ -1649,8 +1636,8 @@
       "lon": 16.5697,
       "role": "neutral",
       "airport": "LOWW",
-      "score": 41,
-      "signal_score": 36,
+      "score": 43,
+      "signal_score": 38,
       "precedent_score": 0,
       "archive_score": 5,
       "confidence": "low",
@@ -1741,8 +1728,8 @@
       "lon": 58.2844,
       "role": "mediator",
       "airport": "OOMS",
-      "score": 37,
-      "signal_score": 36,
+      "score": 39,
+      "signal_score": 38,
       "precedent_score": 0,
       "archive_score": 1,
       "confidence": "low",
@@ -1801,8 +1788,8 @@
       "lon": 6.109,
       "role": "neutral",
       "airport": "LSGG",
-      "score": 36,
-      "signal_score": 36,
+      "score": 38,
+      "signal_score": 38,
       "precedent_score": 0,
       "archive_score": 0,
       "confidence": "low",
@@ -1852,8 +1839,8 @@
       "lon": -99.0721,
       "role": "mediator",
       "airport": "MMMX",
-      "score": 32,
-      "signal_score": 32,
+      "score": 34,
+      "signal_score": 34,
       "precedent_score": 0,
       "archive_score": 0,
       "confidence": "low",
