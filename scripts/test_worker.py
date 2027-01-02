@@ -172,6 +172,145 @@ def run_tests():
         now.isoformat().replace("+00:00", "Z"),
     )
     assert expired_baseline["testicao"]["Geneva"]["count"] == 1
+    brussels = worker.HOST_HUBS["Brussels"]
+    host_visit_flight = {
+        "icao24": "hostvisitor",
+        "country_code": "TR",
+        "country": "Turkey",
+        "lat": brussels["lat"],
+        "lon": brussels["lon"],
+        "on_ground": True,
+    }
+    host_baseline = {
+        "hostvisitor": {
+            "Brussels": {
+                "count": 3,
+                "last_seen": now.isoformat().replace("+00:00", "Z"),
+            }
+        }
+    }
+    worker.update_hub_baseline(
+        host_baseline,
+        [host_visit_flight],
+        now,
+        now.isoformat().replace("+00:00", "Z"),
+    )
+    assert host_baseline["hostvisitor"]["Brussels"]["count"] == 4
+    assert host_visit_flight["baseline_hub"] == "Brussels"
+    assert host_visit_flight["novel_hub"] is False
+    hot_host_visit = worker.detect_unannounced_host_visits(
+        [host_visit_flight],
+        crisis_context={
+            "active_country_pairs": [
+                {
+                    "pair": ["EU", "TR"],
+                    "score": 22,
+                    "title": "EU and Turkey hold unannounced talks",
+                    "source_url": "https://example.com/hot-pair",
+                }
+            ],
+            "official_statements": [],
+        },
+        baseline=host_baseline,
+        now=now,
+    )[0]
+    assert hot_host_visit["type"] == "unannounced_host_visit"
+    assert hot_host_visit["severity"] == "HIGH"
+    assert hot_host_visit["virtual_pair"] == ["TR", "EU"]
+    assert hot_host_visit["host_hub"] == "Brussels"
+    assert hot_host_visit["is_hot_pair"] is True
+    assert hot_host_visit["official_silence_48h"] is True
+
+    non_hot_baseline = {
+        "hostvisitor": {
+            "Brussels": {
+                "count": 4,
+                "last_seen": now.isoformat().replace("+00:00", "Z"),
+            }
+        }
+    }
+    non_hot_host_visit = worker.detect_unannounced_host_visits(
+        [host_visit_flight],
+        crisis_context={"active_country_pairs": [], "official_statements": []},
+        baseline=non_hot_baseline,
+        now=now,
+    )[0]
+    assert non_hot_host_visit["severity"] == "MEDIUM"
+    assert non_hot_host_visit["novel_hub"] is False
+
+    novel_host_flight = dict(host_visit_flight, icao24="novelvisitor", country_code="IL")
+    novel_host_baseline = worker.update_hub_baseline(
+        {},
+        [novel_host_flight],
+        now,
+        now.isoformat().replace("+00:00", "Z"),
+    )
+    novel_host_visit = worker.detect_unannounced_host_visits(
+        [novel_host_flight],
+        crisis_context={"active_country_pairs": [], "official_statements": []},
+        baseline=novel_host_baseline,
+        now=now,
+    )[0]
+    assert novel_host_visit["severity"] == "HIGH"
+    assert novel_host_visit["novel_hub"] is True
+
+    eu_host_flight = dict(host_visit_flight, icao24="euvisitor", country_code="FR")
+    eu_no_trigger = worker.detect_unannounced_host_visits(
+        [eu_host_flight],
+        crisis_context={"active_country_pairs": [], "official_statements": []},
+        baseline={
+            "euvisitor": {
+                "Brussels": {
+                    "count": 4,
+                    "last_seen": now.isoformat().replace("+00:00", "Z"),
+                }
+            }
+        },
+        now=now,
+    )
+    assert eu_no_trigger == []
+
+    official_host_visit = worker.detect_unannounced_host_visits(
+        [host_visit_flight],
+        crisis_context={
+            "active_country_pairs": [
+                {"pair": ["EU", "TR"], "score": 22, "title": "Talks"}
+            ],
+            "official_statements": [
+                {
+                    "source_type": "official_statement",
+                    "countries": ["NATO"],
+                    "published_at": (now - timedelta(hours=2)).isoformat(),
+                }
+            ],
+        },
+        baseline=host_baseline,
+        now=now,
+    )
+    assert official_host_visit == []
+
+    washington_visitor = {
+        "icao24": "washvisitor",
+        "country_code": "TR",
+        "country": "Turkey",
+        "lat": worker.HOST_HUBS["Washington"]["lat"],
+        "lon": worker.HOST_HUBS["Washington"]["lon"],
+    }
+    washington_no_trigger = worker.detect_unannounced_host_visits(
+        [washington_visitor],
+        crisis_context={"active_country_pairs": [], "official_statements": []},
+        baseline={
+            "washvisitor": {
+                "Washington": {
+                    "count": 4,
+                    "last_seen": now.isoformat().replace("+00:00", "Z"),
+                }
+            }
+        },
+        now=now,
+    )
+    assert washington_no_trigger == []
+
     session_iso = now.isoformat().replace("+00:00", "Z")
     ground_session = worker.update_flight_sessions(
         {},
@@ -424,6 +563,23 @@ def run_tests():
         alerts = state["matches_and_anomalies"]
         assert len(state["active_flights"]) == 5
         assert len(state["parked_flights"]) == 2
+        host_visit_alerts = [
+            alert for alert in alerts if alert["type"] == "unannounced_host_visit"
+        ]
+        assert len(host_visit_alerts) == 2
+        assert all(
+            alert["official_status"] == "official_silence_48h"
+            and alert["host_hub"] == "Brussels"
+            and alert["novel_hub"] is True
+            for alert in host_visit_alerts
+        )
+        host_visit_history = [
+            alert
+            for alert in state["alert_history"]
+            if alert["type"] == "unannounced_host_visit"
+        ]
+        assert len(host_visit_history) == 2
+        assert all(alert["virtual_pair"] and alert["host_hub"] == "Brussels" for alert in host_visit_history)
         assert next(f for f in state["parked_flights"] if f["country_code"] == "US")["trail"]
         dark_flight = next(f for f in state["parked_flights"] if f["country_code"] == "CA")
         assert dark_flight["went_dark_near_hub"] is True

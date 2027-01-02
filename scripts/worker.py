@@ -81,6 +81,39 @@ NEUTRAL_HUBS = [
     {"name": "Singapore", "country_code": "SG", "lat": 1.3521, "lon": 103.8198},
 ]
 
+HOST_HUBS = {
+    "Brussels": {
+        "airports": ["EBBR"],
+        "lat": 50.9014,
+        "lon": 4.4844,
+        "hosts": ["EU", "NATO", "BE"],
+    },
+    "Washington": {
+        "airports": ["KADW", "KIAD"],
+        "lat": 38.8108,
+        "lon": -76.8670,
+        "hosts": ["US"],
+    },
+    "Paris": {
+        "airports": ["LFPB"],
+        "lat": 48.9694,
+        "lon": 2.4414,
+        "hosts": ["FR"],
+    },
+    "London": {
+        "airports": ["EGWU"],
+        "lat": 51.5530,
+        "lon": -0.4182,
+        "hosts": ["GB"],
+    },
+}
+HOST_HUB_RADIUS_KM = 100.0
+EU_COUNTRY_CODES = {
+    "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE",
+    "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT",
+    "RO", "SK", "SI", "ES", "SE",
+}
+
 
 def haversine(lat1, lon1, lat2, lon2):
     """Calcula la distancia en km entre dos coordenadas geográficas."""
@@ -330,6 +363,33 @@ def find_neutral_hub(lat, lon):
     return nearest
 
 
+def find_host_hub(lat, lon, approaching_hub=None):
+    approach_name = str(approaching_hub or "").strip().casefold()
+    if approach_name:
+        for name, hub in HOST_HUBS.items():
+            if approach_name == name.casefold() or approach_name in {
+                airport.casefold() for airport in hub["airports"]
+            }:
+                distance = (
+                    haversine(lat, lon, hub["lat"], hub["lon"])
+                    if isinstance(lat, (int, float)) and isinstance(lon, (int, float))
+                    else None
+                )
+                return {"name": name, **hub, "distance_km": distance}
+
+    if not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)):
+        return None
+
+    nearest = None
+    for name, hub in HOST_HUBS.items():
+        distance = haversine(lat, lon, hub["lat"], hub["lon"])
+        if distance < HOST_HUB_RADIUS_KM and (
+            nearest is None or distance < nearest["distance_km"]
+        ):
+            nearest = {"name": name, **hub, "distance_km": distance}
+    return nearest
+
+
 def update_hub_baseline(baseline, flights, now, now_iso):
     baseline = baseline if isinstance(baseline, dict) else {}
 
@@ -349,7 +409,12 @@ def update_hub_baseline(baseline, flights, now, now_iso):
 
     for flight in flights:
         flight["novel_hub"] = False
-        hub_name = flight.get("approaching_hub")
+        host_hub = find_host_hub(
+            flight.get("lat"),
+            flight.get("lon"),
+            flight.get("approaching_hub"),
+        )
+        hub_name = host_hub["name"] if host_hub else flight.get("approaching_hub")
         if not hub_name:
             hub = find_neutral_hub(flight.get("lat"), flight.get("lon"))
             hub_name = hub["name"] if hub else None
@@ -510,6 +575,135 @@ def apply_novel_hub(alert, flights):
     if novel_flight:
         alert["novel_hub_name"] = novel_flight.get("baseline_hub")
         alert["severity"] = increase_severity(alert.get("severity"))
+
+
+def detect_unannounced_host_visits(flights, crisis_context=None, baseline=None, now=None):
+    now = now or datetime.now(timezone.utc)
+    crisis_context = crisis_context or {}
+    baseline = baseline or {}
+    hot_pairs = {}
+    for entry in crisis_context.get("active_country_pairs", []):
+        pair = entry.get("pair", [])
+        if (
+            isinstance(pair, (list, tuple))
+            and len(pair) == 2
+            and all(isinstance(country, str) for country in pair)
+        ):
+            hot_pairs[frozenset(country.upper() for country in pair)] = entry
+
+    alerts = []
+    for flight in flights:
+        country_code = flight.get("country_code")
+        if not isinstance(country_code, str) or len(country_code) != 2:
+            continue
+        country_code = country_code.upper()
+        hub = find_host_hub(
+            flight.get("lat"),
+            flight.get("lon"),
+            flight.get("approaching_hub"),
+        )
+        if not hub:
+            continue
+
+        hosts = [host.upper() for host in hub["hosts"]]
+        if country_code in hosts:
+            continue
+
+        virtual_pairs = [
+            [country_code, host]
+            for host in hosts
+            if country_code != host
+        ]
+        matching_hot_pairs = [
+            (pair, hot_pairs[frozenset(pair)])
+            for pair in virtual_pairs
+            if frozenset(pair) in hot_pairs
+        ]
+        hot_match = max(
+            matching_hot_pairs,
+            key=lambda match: match[1].get("score", 0) or 0,
+            default=None,
+        )
+        is_hot_pair = hot_match is not None
+
+        statements_countries = [country_code, *hosts]
+        official_statement = find_recent_official_statement(
+            statements_countries,
+            crisis_context,
+            now=now,
+        )
+        official_silence = official_statement is None
+        if not official_silence:
+            continue
+
+        icao24 = (flight.get("icao24") or "").lower()
+        aircraft_baseline = baseline.get(icao24)
+        if not isinstance(aircraft_baseline, dict):
+            aircraft_baseline = {}
+        hub_baseline = aircraft_baseline.get(hub["name"], {})
+        if not isinstance(hub_baseline, dict):
+            hub_baseline = {}
+        baseline_seen = parse_context_timestamp(hub_baseline.get("last_seen"))
+        count = hub_baseline.get("count")
+        recent_baseline = bool(
+            baseline_seen
+            and 0 <= (now - baseline_seen).total_seconds() <= 90 * 24 * 60 * 60
+        )
+        novel_hub = (
+            isinstance(count, int)
+            and 1 <= count <= 2
+            and recent_baseline
+        )
+        non_eu_brussels = (
+            hub["name"] == "Brussels"
+            and country_code not in EU_COUNTRY_CODES
+        )
+        if not (is_hot_pair or novel_hub or non_eu_brussels):
+            continue
+
+        virtual_pair = hot_match[0] if hot_match else virtual_pairs[0]
+        host_code = virtual_pair[1]
+        country_name = flight.get("country") or country_code
+        hub_slug = re.sub(r"[^a-z0-9]+", "-", hub["name"].lower()).strip("-")
+        alert = {
+            "id": f"unannounced-host-visit-{icao24}-{hub_slug}",
+            "type": "unannounced_host_visit",
+            "severity": "HIGH" if is_hot_pair or novel_hub else "MEDIUM",
+            "title": (
+                f"Posible visita no anunciada de {country_name} "
+                f"a sede de {host_code}"
+            ),
+            "city": hub["name"],
+            "host_hub": hub["name"],
+            "host_codes": hosts,
+            "host_airports": hub["airports"],
+            "virtual_pair": virtual_pair,
+            "virtual_pairs": virtual_pairs,
+            "is_hot_pair": is_hot_pair,
+            "official_silence_48h": True,
+            "official_status": "official_silence_48h",
+            "official_statement_status": "silent_48h",
+            "icao24_list": [icao24],
+            "aircraft_count": 1,
+            "parked_count": 0,
+            "countries": [country_code],
+            "country_code": country_code,
+            "lat": flight.get("lat", hub["lat"]),
+            "lon": flight.get("lon", hub["lon"]),
+            "distance_km": round(hub["distance_km"], 1) if hub["distance_km"] is not None else None,
+            "novel_hub": novel_hub,
+            "baseline_hub": hub["name"],
+            "matched_crisis_pair": virtual_pair if is_hot_pair else None,
+            "context_score": hot_match[1].get("score") if hot_match else None,
+            "context_headline": hot_match[1].get("title") if hot_match else None,
+            "source_url": hot_match[1].get("source_url") if hot_match else None,
+            "corroboration_count": (
+                hot_match[1].get("corroboration_count", 0) if hot_match else 0
+            ),
+        }
+        alerts.append(alert)
+
+    return alerts
 
 
 def detect_anomalies(flights, crisis_context=None, now=None):
@@ -996,6 +1190,15 @@ def update_alert_history(prev_history, current_alerts, now, now_iso):
                 "corroboration_count",
                 "novel_hub",
                 "novel_hub_name",
+                "baseline_hub",
+                "host_hub",
+                "host_codes",
+                "host_airports",
+                "virtual_pair",
+                "virtual_pairs",
+                "is_hot_pair",
+                "official_silence_48h",
+                "distance_km",
                 "went_dark_near_hub",
                 "dark_reason",
             ):
@@ -1026,6 +1229,15 @@ def update_alert_history(prev_history, current_alerts, now, now_iso):
                     "corroboration_count": alert.get("corroboration_count", 0),
                     "novel_hub": alert.get("novel_hub", False),
                     "novel_hub_name": alert.get("novel_hub_name"),
+                    "baseline_hub": alert.get("baseline_hub"),
+                    "host_hub": alert.get("host_hub"),
+                    "host_codes": alert.get("host_codes"),
+                    "host_airports": alert.get("host_airports"),
+                    "virtual_pair": alert.get("virtual_pair"),
+                    "virtual_pairs": alert.get("virtual_pairs"),
+                    "is_hot_pair": alert.get("is_hot_pair"),
+                    "official_silence_48h": alert.get("official_silence_48h"),
+                    "distance_km": alert.get("distance_km"),
                     "note": alert.get("note"),
                     "first_seen_at": now_iso,
                     "last_seen_at": now_iso,
@@ -1168,10 +1380,16 @@ def main():
             matches.append(match)
 
     anomalies = detect_anomalies(tracked_flights, crisis_context=crisis_context, now=now)
+    host_visit_alerts = detect_unannounced_host_visits(
+        active_flights,
+        crisis_context=crisis_context,
+        baseline=baseline,
+        now=now,
+    )
 
     severity_rank = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3}
     all_alerts = sorted(
-        matches + anomalies,
+        matches + anomalies + host_visit_alerts,
         key=lambda a: (severity_rank.get(a.get("severity", "LOW"), 4), a.get("type", "")),
     )
 
@@ -1223,6 +1441,7 @@ def main():
         f"OK -> Guardado {STATE_PATH} "
         f"({len(active_flights)} activos, {len(parked_flights)} parked, "
         f"{len(matches)} matches, {backchannels} backchannels, {regular_anomalies} anomalías, "
+        f"{len(host_visit_alerts)} visitas a sedes, "
         f"{len(updated_history)} en historial)"
     )
 

@@ -304,6 +304,11 @@
             border-left-color: var(--accent-red);
         }
 
+        .card.unannounced_host_visit {
+            border-left-color: #d2a8ff;
+            background: linear-gradient(90deg, rgba(163, 113, 247, 0.1) 0%, var(--bg-card) 48%);
+        }
+
         .card.backchannel_alert {
             border-left-color: var(--accent-critical);
             background: linear-gradient(90deg, rgba(255, 45, 117, 0.1) 0%, var(--bg-card) 48%);
@@ -578,6 +583,12 @@
         .marker-alert.anomaly {
             background: rgba(248, 81, 73, 0.4);
             border-color: var(--accent-red);
+        }
+
+        .marker-alert.unannounced_host_visit {
+            background: rgba(163, 113, 247, 0.45);
+            border-color: #d2a8ff;
+            box-shadow: 0 0 14px rgba(163, 113, 247, 0.7);
         }
 
         .marker-alert.backchannel_alert {
@@ -1060,6 +1071,7 @@
                         <option value="backchannel_alert">Backchannels</option>
                         <option value="summit_match">Summit Matches</option>
                         <option value="hub_approach">Aproximaciones a hubs</option>
+                        <option value="unannounced_host_visit">Visitas no anunciadas</option>
                         <option value="anomaly">Anomalías</option>
                     </select>
                 </div>
@@ -1855,6 +1867,10 @@
                 const src = item.source_url ? ` News: ${item.source_url}` : "";
                 return `[Backchannel Alert | ${sev}] ${item.title || location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km with no public summit on ${dateStr}.${reason} Source: ADSB.lol (ODbL 1.0).${src} Official aircraft presence does not confirm passenger identity.`;
             }
+            if (item.type === "unannounced_host_visit") {
+                const pair = (item.virtual_pair || []).join("–");
+                return `[Unannounced host visit | ${sev}] ${item.title} (${location}) — par virtual ${pair}; official silence: ${item.official_status}; aircraft ${icaos || "N/D"} on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Presence alone does not confirm a meeting.`;
+            }
             return `[Anomaly | ${sev}] Unscheduled convergence near ${location} — ${item.aircraft_count} official aircraft (${countries}${icaos ? `; ICAO24: ${icaos}` : ""}) within 100 km on ${dateStr}. Source: ADSB.lol (ODbL 1.0). Official aircraft presence does not confirm passenger identity.`;
         }
 
@@ -2197,14 +2213,17 @@
                     const isMatch = item.type === "summit_match";
                     const isBackchannel = item.type === "backchannel_alert";
                     const isHubApproach = item.type === "hub_approach";
+                    const isHostVisit = item.type === "unannounced_host_visit";
                     const locationLabel = item.city || `Coords ${formatCoords(item.lat, item.lon)}`;
-                    const titleLabel = item.title || (isBackchannel
+                    const titleLabel = item.title || (isHostVisit
+                        ? `Posible visita no anunciada a sede de ${item.virtual_pair && item.virtual_pair[1] || item.host_hub}`
+                        : (isBackchannel
                         ? `Possible Backchannel (${locationLabel})`
-                        : `Convergencia no programada (${locationLabel})`);
+                        : `Convergencia no programada (${locationLabel})`));
                     const countriesLabel = (item.countries || []).join(", ") || "—";
                     const icaoList = (item.icao24_list || []).map((c) => `<code>${escapeHtml(c)}</code>`).join(" ");
-                    const typeIcon = isMatch ? "🟢 " : (isBackchannel ? "🕵️ " : (isHubApproach ? "🛬 " : "🔴 "));
-                    const typeLabel = isMatch ? "Summit Match" : (isBackchannel ? "Backchannel Alert" : (isHubApproach ? "Aproximación a hub" : "Anomalía"));
+                    const typeIcon = isHostVisit ? "🏛️ " : (isMatch ? "🟢 " : (isBackchannel ? "🕵️ " : (isHubApproach ? "🛬 " : "🔴 ")));
+                    const typeLabel = isHostVisit ? "Visita no anunciada a sede" : (isMatch ? "Summit Match" : (isBackchannel ? "Backchannel Alert" : (isHubApproach ? "Aproximación a hub" : "Anomalía")));
                     const linkLabel = isMatch
                         ? (item.official_statement ? "Comunicado ↗" : "Agenda ↗")
                         : "Ver noticia ↗";
@@ -2224,6 +2243,7 @@
                         ${item.corroboration_count ? `<br/>Corroboraciones: ${escapeHtml(item.corroboration_count)}` : ""}
                         ${item.official_silence_bonus ? `<br/>Silencio oficial (+${escapeHtml(item.official_silence_bonus)})` : ""}
                         ${item.official_status ? `<br/>Estado oficial: <b>${escapeHtml(item.official_status)}</b>` : ""}
+                        ${isHostVisit ? `<br/>Par virtual: <b>${escapeHtml((item.virtual_pair || []).join("–"))}</b> · Sede anfitriona: <b>${escapeHtml(item.host_hub || locationLabel)}</b>` : ""}
                         ${item.novel_hub ? `<br/><b>Primera visita reciente en 90 días</b>` : ""}
                         ${item.hub ? `<br/>Hub neutral: <b>${escapeHtml(item.hub)}</b>` : ""}
                         ${item.context_reason ? `<br/><span style="color:#ff8fb8;">${escapeHtml(item.context_reason)}</span>` : (item.note ? `<br/><span>${escapeHtml(item.note)}</span>` : "")}
@@ -2250,6 +2270,7 @@
                             ${item.corroboration_count ? `<br/>Corroboraciones: ${escapeHtml(item.corroboration_count)}` : ""}
                             ${item.official_silence_bonus ? `<br/>Silencio oficial (+${escapeHtml(item.official_silence_bonus)})` : ""}
                             ${item.official_status ? `<br/>Estado oficial: <b>${escapeHtml(item.official_status)}</b>` : ""}
+                            ${isHostVisit ? `<br/>Par virtual: <b>${escapeHtml((item.virtual_pair || []).join("–"))}</b> · Sede anfitriona: <b>${escapeHtml(item.host_hub || locationLabel)}</b>` : ""}
                             ${item.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
                             ${item.hub ? `<br/><span class="hub-tag">Hub neutral: ${escapeHtml(item.hub)}</span>` : ""}
                             ${!isBackchannel && item.note ? `<br/>${escapeHtml(item.note)}` : ""}
@@ -2534,7 +2555,7 @@
                     const sev = (h.severity || "LOW").toUpperCase();
                     const titleLabel = h.title || h.city || `Coords ${formatCoords(h.lat, h.lon)}`;
                     const card = document.createElement("div");
-                    card.className = `card history-card sev-${escapeHtml(sev)}`;
+                    card.className = `card history-card ${h.type === "unannounced_host_visit" ? "unannounced_host_visit" : ""} sev-${escapeHtml(sev)}`;
                     card.innerHTML = `
                         <div class="card-top">
                             <div class="card-title" style="font-size:0.8rem;">${escapeHtml(titleLabel)}</div>
@@ -2544,6 +2565,7 @@
                             ${escapeHtml((h.countries || []).join(", ") || "—")} · ${escapeHtml(h.aircraft_count || 0)} aeronave(s)<br/>
                             ${escapeHtml(formatTime(h.first_seen_at))} → ${escapeHtml(formatTime(h.last_seen_at))}
                             ${h.official_status ? `<br/>Estado oficial: ${escapeHtml(h.official_status)}` : ""}
+                            ${h.type === "unannounced_host_visit" ? `<br/>Par virtual: <b>${escapeHtml((h.virtual_pair || []).join("–"))}</b> · Sede anfitriona: <b>${escapeHtml(h.host_hub || h.city || "N/D")}</b>` : ""}
                             ${h.novel_hub ? `<br/><strong>Primera visita reciente en 90 días</strong>` : ""}
                         </div>
                         <div class="card-actions">
