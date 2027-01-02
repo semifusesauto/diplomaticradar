@@ -1,36 +1,36 @@
 {
-  "generated_at": "2027-01-02T08:37:17.316843Z",
+  "generated_at": "2027-01-02T09:30:17.242069Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T08:37:17.184551Z",
+    "updated_at": "2027-01-02T09:30:17.105535Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
       "Google News Diplomacy"
     ],
-    "hotspot_count": 19,
+    "hotspot_count": 20,
     "pair_count": 25,
     "top_hotspots": [
       {
         "country_code": "IR",
-        "score": 206
-      },
-      {
-        "country_code": "UA",
-        "score": 190
+        "score": 209
       },
       {
         "country_code": "RU",
-        "score": 185
+        "score": 180
+      },
+      {
+        "country_code": "UA",
+        "score": 176
       },
       {
         "country_code": "IL",
-        "score": 136
+        "score": 137
       },
       {
         "country_code": "US",
-        "score": 84
+        "score": 82
       },
       {
         "country_code": "CN",
