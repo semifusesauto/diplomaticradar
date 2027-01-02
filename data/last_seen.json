@@ -1,1 +1,23 @@
-{}
+{
+  "480c45": {
+    "icao24": "480c45",
+    "registration": "T-059",
+    "country": "NATO",
+    "country_code": "NATO",
+    "aircraft_type": "Airbus A330-243MRTT",
+    "operator": "NATO Multinational MRTT Fleet (MMF)",
+    "lat": 51.292548,
+    "lon": 19.084851,
+    "altitude_ft": 27000,
+    "last_seen_at": "2027-01-02T01:26:33.126176Z",
+    "status": "IN_FLIGHT",
+    "trail": [
+      {
+        "lat": 51.29255,
+        "lon": 19.08485,
+        "altitude_ft": 27000,
+        "ts": "2027-01-02T01:26:33.126176Z"
+      }
+    ]
+  }
+}

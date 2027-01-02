@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T01:01:03.493267Z",
+  "generated_at": "2027-01-02T01:26:33.126176Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T01:01:00.810864Z",
+    "updated_at": "2027-01-02T01:26:32.993387Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
@@ -14,15 +14,15 @@
     "top_hotspots": [
       {
         "country_code": "UA",
-        "score": 246
+        "score": 241
       },
       {
         "country_code": "RU",
-        "score": 236
+        "score": 231
       },
       {
         "country_code": "IL",
-        "score": 64
+        "score": 66
       },
       {
         "country_code": "IR",
@@ -30,7 +30,7 @@
       },
       {
         "country_code": "US",
-        "score": 61
+        "score": 60
       },
       {
         "country_code": "CN",
@@ -40,22 +40,6 @@
   },
   "active_flights": [
     {
-      "icao24": "7386c0",
-      "registration": "4X-ISR",
-      "callsign": "AYAL",
-      "country": "Israel",
-      "country_code": "IL",
-      "aircraft_type": "Boeing 767-338ER",
-      "operator": "State of Israel (Wing of Zion)",
-      "lat": 31.793549,
-      "lon": 33.998482,
-      "altitude_ft": 29750,
-      "on_ground": false,
-      "speed_kt": 346,
-      "track": 311.48,
-      "matched_events": []
-    },
-    {
       "icao24": "480c45",
       "registration": "T-059",
       "callsign": "MMF19",
@@ -63,29 +47,29 @@
       "country_code": "NATO",
       "aircraft_type": "Airbus A330-243MRTT",
       "operator": "NATO Multinational MRTT Fleet (MMF)",
-      "lat": 51.313161,
-      "lon": 17.626668,
-      "altitude_ft": 26000,
+      "lat": 51.292548,
+      "lon": 19.084851,
+      "altitude_ft": 27000,
       "on_ground": false,
-      "speed_kt": 418,
-      "track": 91.76,
-      "matched_events": []
+      "speed_kt": 356,
+      "track": 262.62,
+      "status": "IN_FLIGHT",
+      "last_seen_at": "2027-01-02T01:26:33.126176Z",
+      "matched_events": [],
+      "trail": [
+        {
+          "lat": 51.29255,
+          "lon": 19.08485,
+          "altitude_ft": 27000,
+          "ts": "2027-01-02T01:26:33.126176Z"
+        }
+      ]
     }
   ],
+  "parked_flights": [],
   "matches_and_anomalies": [],
+  "alert_history": [],
   "active_events": [
-    {
-      "id": "eu-council-2027-01-01",
-      "title": "EU Policy Coordination Meeting (Test Event)",
-      "organization": "Council of the EU",
-      "city": "Brussels",
-      "country_code": "BE",
-      "lat": 50.8503,
-      "lon": 4.3517,
-      "date_start": "2027-01-01T00:00:00Z",
-      "date_end": "2027-01-03T23:59:59Z",
-      "source_url": "https://www.consilium.europa.eu/"
-    },
     {
       "id": "nato-hq-brussels-2027",
       "title": "NATO Headquarters — North Atlantic Council (Recurring Hub)",
