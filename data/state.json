@@ -1,40 +1,40 @@
 {
-  "generated_at": "2027-01-02T03:39:58.873666Z",
+  "generated_at": "2027-01-02T04:40:27.988508Z",
   "attribution": "Flight positions via ADSB.lol (ODbL 1.0)",
   "disclaimer": "Official aircraft presence does not confirm the identity of passengers on board.",
   "crisis_summary": {
-    "updated_at": "2027-01-02T03:39:58.572971Z",
+    "updated_at": "2027-01-02T04:40:27.887366Z",
     "sources": [
       "BBC World",
       "Al Jazeera",
       "Google News Diplomacy"
     ],
-    "hotspot_count": 15,
+    "hotspot_count": 16,
     "pair_count": 25,
     "top_hotspots": [
       {
         "country_code": "UA",
-        "score": 202
+        "score": 180
       },
       {
         "country_code": "RU",
-        "score": 201
+        "score": 173
       },
       {
         "country_code": "IR",
-        "score": 110
+        "score": 140
       },
       {
         "country_code": "IL",
-        "score": 83
+        "score": 106
       },
       {
         "country_code": "US",
-        "score": 79
+        "score": 95
       },
       {
-        "country_code": "FR",
-        "score": 28
+        "country_code": "CN",
+        "score": 26
       }
     ]
   },
@@ -47,14 +47,14 @@
       "country_code": "QA",
       "aircraft_type": "Boeing 747-8i",
       "operator": "Qatar Amiri Flight",
-      "lat": 34.15416,
-      "lon": -1.269986,
+      "lat": 36.417709,
+      "lon": 7.913704,
       "altitude_ft": 33000,
       "on_ground": false,
-      "speed_kt": 473,
-      "track": 48.43,
+      "speed_kt": 495,
+      "track": 91.97,
       "status": "IN_FLIGHT",
-      "last_seen_at": "2027-01-02T03:39:58.873666Z",
+      "last_seen_at": "2027-01-02T04:40:27.988508Z",
       "matched_events": [],
       "trail": [
         {
@@ -62,6 +62,12 @@
           "lon": -1.26999,
           "altitude_ft": 33000,
           "ts": "2027-01-02T03:39:58.873666Z"
+        },
+        {
+          "lat": 36.41771,
+          "lon": 7.9137,
+          "altitude_ft": 33000,
+          "ts": "2027-01-02T04:40:27.988508Z"
         }
       ]
     },
@@ -73,14 +79,14 @@
       "country_code": "NATO",
       "aircraft_type": "Airbus A330-243MRTT",
       "operator": "NATO Multinational MRTT Fleet (MMF)",
-      "lat": 51.216303,
-      "lon": 18.289836,
+      "lat": 51.294718,
+      "lon": 19.134032,
       "altitude_ft": 27000,
       "on_ground": false,
-      "speed_kt": 336,
+      "speed_kt": 334,
       "track": 261.39,
       "status": "IN_FLIGHT",
-      "last_seen_at": "2027-01-02T03:39:58.873666Z",
+      "last_seen_at": "2027-01-02T04:40:27.988508Z",
       "matched_events": [],
       "trail": [
         {
@@ -112,6 +118,12 @@
           "lon": 18.28984,
           "altitude_ft": 27000,
           "ts": "2027-01-02T03:39:58.873666Z"
+        },
+        {
+          "lat": 51.29472,
+          "lon": 19.13403,
+          "altitude_ft": 27000,
+          "ts": "2027-01-02T04:40:27.988508Z"
         }
       ]
     }

@@ -6,10 +6,10 @@
     "country_code": "QA",
     "aircraft_type": "Boeing 747-8i",
     "operator": "Qatar Amiri Flight",
-    "lat": 34.15416,
-    "lon": -1.269986,
+    "lat": 36.417709,
+    "lon": 7.913704,
     "altitude_ft": 33000,
-    "last_seen_at": "2027-01-02T03:39:58.873666Z",
+    "last_seen_at": "2027-01-02T04:40:27.988508Z",
     "status": "IN_FLIGHT",
     "trail": [
       {
@@ -17,6 +17,12 @@
         "lon": -1.26999,
         "altitude_ft": 33000,
         "ts": "2027-01-02T03:39:58.873666Z"
+      },
+      {
+        "lat": 36.41771,
+        "lon": 7.9137,
+        "altitude_ft": 33000,
+        "ts": "2027-01-02T04:40:27.988508Z"
       }
     ]
   },
@@ -27,10 +33,10 @@
     "country_code": "NATO",
     "aircraft_type": "Airbus A330-243MRTT",
     "operator": "NATO Multinational MRTT Fleet (MMF)",
-    "lat": 51.216303,
-    "lon": 18.289836,
+    "lat": 51.294718,
+    "lon": 19.134032,
     "altitude_ft": 27000,
-    "last_seen_at": "2027-01-02T03:39:58.873666Z",
+    "last_seen_at": "2027-01-02T04:40:27.988508Z",
     "status": "IN_FLIGHT",
     "trail": [
       {
@@ -62,6 +68,12 @@
         "lon": 18.28984,
         "altitude_ft": 27000,
         "ts": "2027-01-02T03:39:58.873666Z"
+      },
+      {
+        "lat": 51.29472,
+        "lon": 19.13403,
+        "altitude_ft": 27000,
+        "ts": "2027-01-02T04:40:27.988508Z"
       }
     ]
   }
